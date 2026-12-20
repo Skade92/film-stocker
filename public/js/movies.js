@@ -41,6 +41,31 @@ function splitGenres(genreStr) {
     .filter(Boolean);
 }
 
+// ---------- Filtre de genres simplifié ----------
+// Les genres détaillés restent affichés sur les affiches et dans la fiche film ;
+// le menu déroulant, lui, ne propose que ces grandes catégories.
+// Pour ajouter un genre à une catégorie, il suffit de l'ajouter dans la liste.
+const GENRE_GROUPS = {
+  'Action':          ['Action', 'Arts martiaux', 'Super-héros', 'Catastrophe', 'Espionnage', 'Guerre'],
+  'Aventure':        ['Aventure', 'Fantastique'],
+  'Science-Fiction': ['Science-Fiction', 'Post-Apocalypse'],
+  'Humour':          ['Comédie', 'Humour', 'Sitcom', 'Comédie dramatique', 'Comédie musicale', 'Comédie romantique'],
+  'Enfantin':        ['Enfantin', 'Animation', 'Famille'],
+  'Amour':           ['Romance', 'Comédie romantique'],
+  'Thriller':        ['Thriller', 'Policier', 'Horreur'],
+  'Drame':           ['Drame', 'Histoire', 'Biopic', 'Sport'],
+};
+const OTHER_GROUP = 'Autres'; // filet de sécurité : genres pas encore classés
+
+// Renvoie les catégories d'un film (un film peut en avoir plusieurs).
+function genreGroupsOf(movie) {
+  const genres = splitGenres(movie.genre);
+  const groups = Object.keys(GENRE_GROUPS).filter(group =>
+    genres.some(g => GENRE_GROUPS[group].includes(g))
+  );
+  return groups.length ? groups : [OTHER_GROUP];
+}
+
 async function loadAllMovies() {
   if (!MOVIES_LOADED) {
     MOVIES_LOADED = fetch('/data/movies.json')
@@ -76,7 +101,7 @@ function filterMovies({ search, type, genre, platform, sortBy = 'name', sortDir 
   const filtered = ALL_MOVIES.filter(m => {
     if (platform && !(m.platforms || []).includes(platform)) return false;
     if (type && m.type !== type) return false;
-    if (genre && !splitGenres(m.genre).includes(genre)) return false;
+    if (genre && !genreGroupsOf(m).includes(genre)) return false;
     if (searchNorm && !normalizeSearch(m.name).includes(searchNorm)) return false;
     return true;
   });
@@ -337,9 +362,10 @@ function renderMovieGrid(container, movies) {
 function populateFilterOptions(typeSelect, genreSelect, movies) {
   const source = movies || ALL_MOVIES;
   const types = Array.from(new Set(source.map(m => m.type).filter(Boolean))).sort((a, b) => a.localeCompare(b, 'fr'));
-  const genreSet = new Set();
-  source.forEach(m => splitGenres(m.genre).forEach(g => genreSet.add(g)));
-  const genres = Array.from(genreSet).sort((a, b) => a.localeCompare(b, 'fr'));
+  // Catégories dans l'ordre défini plus haut, uniquement celles qui ont au moins un film
+  const usedGroups = new Set();
+  source.forEach(m => genreGroupsOf(m).forEach(g => usedGroups.add(g)));
+  const genres = [...Object.keys(GENRE_GROUPS), OTHER_GROUP].filter(g => usedGroups.has(g));
 
   if (typeSelect) {
     const current = typeSelect.value;

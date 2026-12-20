@@ -67,7 +67,7 @@
 
     document.addEventListener('DOMContentLoaded', async () => {
       await loadAllMovies();
-      populateFilterOptions(typeFilter, genreFilter, ALL_MOVIES.filter(m => m.platform === 'DVD'));
+      populateFilterOptions(typeFilter, genreFilter, ALL_MOVIES.filter(m => (m.platforms || []).includes('DVD')));
       applyFilters();
     });
   </script>
