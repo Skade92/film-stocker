@@ -637,7 +637,7 @@ function movieModalHtml(m) {
   return `
     <button class="modal__close" onclick="closeMovieModal()" aria-label="Fermer">✕</button>
     <div class="modal__top">
-      <div class="modal__poster${canPlay ? ' modal__poster--play' : ''}"${canPlay ? ` data-trailer="${escapeHtml(m.trailer_url)}" tabindex="0" role="button" aria-label="Lancer la bande-annonce de ${escapeHtml(m.name)}"` : ''}>${poster}${canPlay ? '<span class="modal__play" aria-hidden="true">▶</span>' : ''}</div>
+      <div class="modal__poster${canPlay ? ' modal__poster--play' : ''}"${canPlay ? ` data-trailer="${escapeHtml(m.trailer_url)}" tabindex="0" role="button" aria-label="Lancer la bande-annonce de ${escapeHtml(m.name)}"` : ''}>${poster}</div>
       <div>
         <h2 class="modal__title">${escapeHtml(m.name)}</h2>
         <div class="modal__tags">
