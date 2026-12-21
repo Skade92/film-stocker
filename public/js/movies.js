@@ -353,7 +353,7 @@ function renderMovieGrid(container, movies) {
 
   container.innerHTML = movies.map(movieCardHtml).join('');
   container.querySelectorAll('.movie-card').forEach(card => {
-    const open = () => openMovieModal(Number(card.dataset.id));
+    const open = () => openMovieModal(Number(card.dataset.id), card);
     card.addEventListener('click', open);
     card.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
   });
@@ -389,30 +389,122 @@ function ensureModalMount() {
   overlay = document.createElement('div');
   overlay.id = 'movie-modal-overlay';
   overlay.className = 'modal-overlay hidden';
-  overlay.innerHTML = `<div class="modal" id="movie-modal-content"></div>`;
+  // Le fond flou reprend l'affiche du film ouvert (fichier déjà présent, aucune nouvelle image)
+  overlay.innerHTML = `<img class="modal-backdrop" alt="" aria-hidden="true"><div class="modal" id="movie-modal-content"></div>`;
   overlay.addEventListener('click', (e) => {
     if (e.target === overlay) closeMovieModal();
   });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeMovieModal();
+    if (e.key !== 'Escape') return;
+    if (isTrailerOpen()) closeTrailer(); else closeMovieModal();
   });
   document.body.appendChild(overlay);
   return overlay;
 }
 
 function closeMovieModal() {
+  closeTrailer();
   const overlay = document.getElementById('movie-modal-overlay');
   if (overlay) overlay.classList.add('hidden');
 }
 
-async function openMovieModal(id) {
+// ---------- Bande-annonce en pop-up (lecteur YouTube intégré) ----------
+
+function hasTrailer(m) {
+  return /^https?:\/\//i.test(m.trailer_url || '');
+}
+
+// Extrait l'identifiant d'une vidéo YouTube (watch?v=, youtu.be/, /embed/, /shorts/)
+function youtubeIdOf(url) {
+  try {
+    const u = new URL(url);
+    const host = u.hostname.replace(/^www\./, '');
+    let id = null;
+    if (host === 'youtu.be') id = u.pathname.slice(1);
+    else if (host.endsWith('youtube.com')) {
+      id = u.searchParams.get('v');
+      if (!id) {
+        const m = u.pathname.match(/^\/(?:embed|shorts|live)\/([^/?]+)/);
+        if (m) id = m[1];
+      }
+    }
+    return id && /^[\w-]{11}$/.test(id) ? id : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function openTrailer(url, title) {
+  const id = youtubeIdOf(url);
+  if (!id) { window.open(url, '_blank', 'noopener'); return; } // lien non-YouTube : nouvel onglet
+  closeTrailer();
+  const box = document.getElementById('movie-modal-content');
+  const player = document.createElement('div');
+  player.className = 'modal__player';
+  player.innerHTML =
+    `<div class="modal__player-head"><button type="button" class="btn">← Retour à la fiche</button><strong>${escapeHtml(title || '')}</strong></div>` +
+    `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Bande-annonce" ` +
+    `allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>` +
+    `<a target="_blank" rel="noopener" href="${escapeHtml(url)}">La vidéo ne se lance pas ? Ouvrir sur YouTube ↗</a>`;
+  player.querySelector('button').addEventListener('click', closeTrailer);
+  box.appendChild(player);
+  box.classList.add('playing');
+  document.getElementById('movie-modal-overlay').scrollTop = 0;
+}
+
+function closeTrailer() {
+  const player = document.querySelector('.modal__player');
+  if (!player) return;
+  player.parentElement.classList.remove('playing');
+  player.remove(); // coupe la vidéo
+}
+
+function isTrailerOpen() {
+  return !!document.querySelector('.modal__player');
+}
+
+// Effet d'ouverture : la fiche sort de l'affiche cliquée en pivotant
+function flyFrom(box, source) {
+  if (!source || !box.animate || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const a = source.getBoundingClientRect();
+  const b = box.getBoundingClientRect();
+  const dx = a.left + a.width / 2 - (b.left + b.width / 2);
+  const dy = a.top + a.height / 2 - (b.top + b.height / 2);
+  box.animate([
+    { transform: `perspective(1400px) translate(${dx}px, ${dy}px) rotateY(-90deg) scale(${a.width / b.width})`, opacity: .3 },
+    { transform: 'perspective(1400px) translate(0, 0) rotateY(0deg) scale(1)', opacity: 1 },
+  ], { duration: 550, easing: 'cubic-bezier(.2,.8,.2,1)' });
+}
+
+async function openMovieModal(id, source) {
   const overlay = ensureModalMount();
   const content = document.getElementById('movie-modal-content');
   await loadAllMovies();
   const movie = ALL_MOVIES.find(m => m.id === id);
   overlay.classList.remove('hidden');
   overlay.scrollTop = 0;
+  content.classList.remove('playing');
   content.innerHTML = movie ? movieModalHtml(movie) : `<div class="modal__body">Film introuvable.</div>`;
+
+  flyFrom(content, source);
+
+  // Fond flou : l'affiche du film, floutée, derrière la fiche
+  const backdrop = overlay.querySelector('.modal-backdrop');
+  backdrop.onerror = () => backdrop.classList.remove('on');
+  if (movie && movie.image_url) {
+    backdrop.src = movie.image_url;
+    backdrop.classList.add('on');
+  } else {
+    backdrop.removeAttribute('src');
+    backdrop.classList.remove('on');
+  }
+
+  // Bande-annonce : bouton doré + clic sur l'affiche
+  content.querySelectorAll('[data-trailer]').forEach(el => {
+    const play = () => openTrailer(el.dataset.trailer, movie.name);
+    el.addEventListener('click', play);
+    if (el.tagName !== 'BUTTON') el.addEventListener('keydown', e => { if (e.key === 'Enter') play(); });
+  });
 
   content.querySelectorAll('.related-card').forEach(card => {
     const open = () => openMovieModal(Number(card.dataset.id));
@@ -440,6 +532,7 @@ function movieModalHtml(m) {
     : posterPlaceholder(m.name);
 
   const genres = splitGenres(m.genre);
+  const canPlay = hasTrailer(m);
   const related = getRelatedMovies(m);
   const relatedHtml = related.length ? `
     <div class="modal__related">
@@ -453,7 +546,7 @@ function movieModalHtml(m) {
   return `
     <button class="modal__close" onclick="closeMovieModal()" aria-label="Fermer">✕</button>
     <div class="modal__top">
-      <div class="modal__poster">${poster}</div>
+      <div class="modal__poster${canPlay ? ' modal__poster--play' : ''}"${canPlay ? ` data-trailer="${escapeHtml(m.trailer_url)}" tabindex="0" role="button" aria-label="Lancer la bande-annonce de ${escapeHtml(m.name)}"` : ''}>${poster}${canPlay ? '<span class="modal__play" aria-hidden="true">▶</span>' : ''}</div>
       <div>
         <h2 class="modal__title">${escapeHtml(m.name)}</h2>
         <div class="modal__tags">
@@ -463,7 +556,7 @@ function movieModalHtml(m) {
         </div>
         <div class="modal__info">
           <div><strong>Durée :</strong> ${escapeHtml(m.length || 'Non renseignée')}</div>
-          ${m.trailer_url ? `<div class="modal__trailer-row"><a class="btn btn-gold btn-trailer" href="${escapeHtml(m.trailer_url)}" target="_blank" rel="noopener">▶ Voir la bande-annonce</a></div>` : ''}
+          ${canPlay ? `<div class="modal__trailer-row"><button type="button" class="btn btn-gold btn-trailer" data-trailer="${escapeHtml(m.trailer_url)}">▶ Voir la bande-annonce</button></div>` : ''}
         </div>
       </div>
     </div>
