@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CinéClub — Accueil</title>
-<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/style.css?v=7">
 <style>
   #random-btn { padding: .6rem 1rem; border-radius: 10px; border: 1px solid rgba(245,197,66,.6); background: transparent;
     color: inherit; font: inherit; cursor: pointer; transition: background .2s, transform .2s; }
@@ -45,51 +45,106 @@
     </div>
   </main>
 
+  <dialog id="surprise">
+    <h2>🎲 Surprends-moi</h2>
+    <p>Coche autant de filtres que tu veux, ou aucun pour tout garder.</p>
+    <fieldset><legend>Type</legend><div class="chips" id="s-type"></div></fieldset>
+    <fieldset><legend>Genre</legend><div class="chips" id="s-genre"></div></fieldset>
+    <fieldset><legend>Plateforme</legend><div class="chips" id="s-platform"></div></fieldset>
+    <div id="s-duration-slot"></div>
+    <p id="s-empty" hidden>Aucun film avec ces filtres, essaie autre chose.</p>
+    <button type="button" id="s-go">Trouver un film</button>
+    <button type="button" id="s-close">Annuler</button>
+  </dialog>
+
   <footer class="footer">CinéClub — collection privée, entre nous.</footer>
 
   <script src="/js/nav.js"></script>
-  <script src="/js/movies.js"></script>
+  <script src="/js/movies.js?v=7"></script>
   <script>
     const grid = document.getElementById('movie-grid');
     const searchInput = document.getElementById('search-input');
-    const typeFilter = document.getElementById('type-filter');
-    const genreFilter = document.getElementById('genre-filter');
-    const platformFilter = document.getElementById('platform-filter');
+    let typeFilter = document.getElementById('type-filter');
+    let genreFilter = document.getElementById('genre-filter');
+    let durationFilter;
+    let platformFilter = document.getElementById('platform-filter');
     const sortSelect = document.getElementById('sort-select');
     const subtitle = document.getElementById('count-subtitle');
     let debounceTimer;
-    let currentMovies = [];
 
     function applyFilters() {
       const [sortBy, sortDir] = sortSelect.value.split('-');
       const movies = filterMovies({
         search: searchInput.value.trim(),
-        type: typeFilter.value,
-        genre: genreFilter.value,
-        platform: platformFilter.value,
+        type: typeFilter.values,
+        genre: genreFilter.values,
+        platform: platformFilter.values,
+        maxMinutes: durationFilter && durationFilter.minutes,
         sortBy,
         sortDir,
       });
-      currentMovies = movies;
       subtitle.textContent = `${movies.length} film${movies.length > 1 ? 's' : ''} dans la collection`;
       renderMovieGrid(grid, movies);
     }
 
-    [typeFilter, genreFilter, platformFilter, sortSelect].forEach(el => el.addEventListener('change', applyFilters));
+    sortSelect.addEventListener('change', applyFilters);
     searchInput.addEventListener('input', () => {
       clearTimeout(debounceTimer);
       debounceTimer = setTimeout(applyFilters, 200);
     });
 
-    document.getElementById('random-btn').addEventListener('click', () => {
-      if (!currentMovies.length) return;
-      const m = currentMovies[Math.floor(Math.random() * currentMovies.length)];
-      openMovieModal(m.id, document.getElementById('random-btn'));
+    const surprise = document.getElementById('surprise');
+    const byId = id => document.getElementById(id);
+    const pairs = [['s-type', 'type-filter'], ['s-genre', 'genre-filter'], ['s-platform', 'platform-filter']];
+
+    byId('random-btn').addEventListener('click', () => {
+      if (!ALL_MOVIES.length) return;
+      // mêmes choix que la barre de filtres, pré-cochés avec la sélection actuelle
+      pairs.forEach(([id, filterId]) => {
+        const from = byId(filterId);
+        byId(id).innerHTML = from.choices.map(o =>
+          `<label><input type="checkbox" value="${escapeHtml(o.value)}"${from.values.includes(o.value) ? ' checked' : ''}><span>${escapeHtml(o.label)}</span></label>`
+        ).join('');
+      });
+      sDuration.minutes = durationFilter.minutes;
+      updateCount();
+      surprise.showModal();
+    });
+    // résultats de la fenêtre, recalculés à chaque changement
+    const matches = () => filterMovies({ type: checked('s-type'), genre: checked('s-genre'),
+      platform: checked('s-platform'), maxMinutes: sDuration.minutes });
+    function updateCount() {
+      const n = matches().length;
+      byId('s-go').textContent = n > 1 ? `Trouver parmi ${n} films` : n ? 'Voir le seul film trouvé' : 'Aucun film trouvé';
+      byId('s-go').disabled = !n;
+      byId('s-empty').hidden = !!n;
+    }
+    const sDuration = makeDurationSlider('s-duration', updateCount);
+    byId('s-duration-slot').appendChild(sDuration);
+    surprise.addEventListener('change', updateCount);
+    byId('s-close').addEventListener('click', () => surprise.close());
+    surprise.addEventListener('click', e => { if (e.target === surprise) surprise.close(); });
+
+    const checked = id => Array.from(byId(id).querySelectorAll('input:checked'), i => i.value);
+
+    byId('s-go').addEventListener('click', () => {
+      const found = matches();
+      if (!found.length) return;
+      // ordre mélangé une fois : les flèches parcourent tous les résultats sans répétition
+      const ids = found.map(m => m.id);
+      for (let i = ids.length - 1; i > 0; i--) {
+        const k = Math.floor(Math.random() * (i + 1));
+        [ids[i], ids[k]] = [ids[k], ids[i]];
+      }
+      surprise.close();
+      // « Nouveau filtre » rouvre la fenêtre avec les cases encore cochées
+      openMovieModal(ids[0], byId('random-btn'), { ids, onNewFilter: () => surprise.showModal() });
     });
 
     document.addEventListener('DOMContentLoaded', async () => {
       await loadAllMovies();
       populateFilterOptions(typeFilter, genreFilter);
+      [typeFilter, genreFilter, platformFilter, durationFilter] = setupFilters([typeFilter, genreFilter, platformFilter], searchInput, applyFilters);
       applyFilters();
     });
   </script>

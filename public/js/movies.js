@@ -93,15 +93,59 @@ function normalizeSearch(str) {
     .toLowerCase();
 }
 
+// ---------- Durée (curseur « durée maximum ») ----------
+
+const DURATION_MIN = 60;
+const DURATION_MAX = 180; // curseur tout à droite = pas de limite
+
+// "1h49min", "2h", "1 h 05", "45min" -> minutes (null si non renseignée)
+function minutesOf(length) {
+  const s = String(length || '').toLowerCase().replace(/\s/g, '');
+  const h = s.match(/(\d+)h(\d*)/);
+  if (h) return Number(h[1]) * 60 + Number(h[2] || 0);
+  const m = s.match(/(\d+)m/);
+  return m ? Number(m[1]) : null;
+}
+
+function makeDurationSlider(id, onChange) {
+  const box = document.createElement('label');
+  box.className = 'duration';
+  box.id = id;
+  box.innerHTML = `<span></span><input type="range" min="${DURATION_MIN}" max="${DURATION_MAX}" step="5" value="${DURATION_MAX}" aria-label="Durée maximum">`;
+  const input = box.querySelector('input');
+  const refresh = () => {
+    const v = Number(input.value);
+    const active = v < DURATION_MAX;
+    const text = active ? `${Math.floor(v / 60)} h ${String(v % 60).padStart(2, '0')} max` : 'toutes';
+    box.querySelector('span').textContent = `Durée : ${text}`;
+    input.setAttribute('aria-valuetext', text);
+    box.classList.toggle('duration--active', active);
+  };
+  // .minutes : limite choisie, ou null sans limite
+  Object.defineProperty(box, 'minutes', {
+    get: () => Number(input.value) < DURATION_MAX ? Number(input.value) : null,
+    set: v => { input.value = Number(v) || DURATION_MAX; refresh(); },
+  });
+  input.addEventListener('input', () => { refresh(); onChange(); });
+  refresh();
+  return box;
+}
+
 // Un film peut être sur plusieurs plateformes (ex: "disque dur" + "DVD") :
 // il doit apparaître dans les résultats dès que l'une de ses plateformes
 // correspond au filtre choisi.
-function filterMovies({ search, type, genre, platform, sortBy = 'name', sortDir = 'asc' } = {}) {
+function filterMovies({ search, type, genre, platform, maxMinutes, sortBy = 'name', sortDir = 'asc' } = {}) {
   const searchNorm = search ? normalizeSearch(search) : '';
+  // Chaque filtre accepte une valeur seule ou une liste (« Surprends-moi »).
+  // Dans un même filtre : l'un OU l'autre ; entre filtres : tous à la fois.
+  const list = v => [].concat(v || []).filter(Boolean);
+  const types = list(type), genres = list(genre), platforms = list(platform);
   const filtered = ALL_MOVIES.filter(m => {
-    if (platform && !(m.platforms || []).includes(platform)) return false;
-    if (type && m.type !== type) return false;
-    if (genre && !genreGroupsOf(m).includes(genre)) return false;
+    if (platforms.length && !platforms.some(p => (m.platforms || []).includes(p))) return false;
+    if (types.length && !types.includes(m.type)) return false;
+    if (genres.length && !genreGroupsOf(m).some(g => genres.includes(g))) return false;
+    // avec une limite, les films sans durée renseignée sont écartés
+    if (maxMinutes && !(minutesOf(m.length) <= maxMinutes && minutesOf(m.length))) return false;
     if (searchNorm && !normalizeSearch(m.name).includes(searchNorm)) return false;
     return true;
   });
@@ -353,7 +397,7 @@ function renderMovieGrid(container, movies) {
 
   container.innerHTML = movies.map(movieCardHtml).join('');
   container.querySelectorAll('.movie-card').forEach(card => {
-    const open = () => openMovieModal(Number(card.dataset.id), card);
+    const open = () => openMovieModal(Number(card.dataset.id), card, { ids: movies.map(m => m.id) });
     card.addEventListener('click', open);
     card.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
   });
@@ -383,6 +427,23 @@ function populateFilterOptions(typeSelect, genreSelect, movies) {
 
 // ---------- Modal fiche film ----------
 
+// Liste parcourue par les flèches : { ids, onNewFilter (« Surprends-moi » seulement) }
+let MODAL_CONTEXT = null;
+let MODAL_ID = null;
+
+function stepMovie(delta) {
+  const ids = MODAL_CONTEXT ? MODAL_CONTEXT.ids : [];
+  const i = ids.indexOf(MODAL_ID);
+  if (i < 0 || ids.length < 2) return;
+  openMovieModal(ids[(i + delta + ids.length) % ids.length], null, MODAL_CONTEXT); // boucle aux extrémités
+}
+
+function updateModalNav() {
+  const ids = MODAL_CONTEXT ? MODAL_CONTEXT.ids : [];
+  const show = ids.length > 1 && ids.includes(MODAL_ID);
+  document.querySelectorAll('.modal-nav').forEach(b => { b.hidden = !show; });
+}
+
 function ensureModalMount() {
   let overlay = document.getElementById('movie-modal-overlay');
   if (overlay) return overlay;
@@ -390,11 +451,40 @@ function ensureModalMount() {
   overlay.id = 'movie-modal-overlay';
   overlay.className = 'modal-overlay hidden';
   // Le fond flou reprend l'affiche du film ouvert (fichier déjà présent, aucune nouvelle image)
-  overlay.innerHTML = `<img class="modal-backdrop" alt="" aria-hidden="true"><div class="modal" id="movie-modal-content"></div>`;
+  overlay.innerHTML = `<div class="modal" id="movie-modal-content"></div>
+    <button type="button" class="modal-nav modal-nav--prev" aria-label="Film précédent">‹</button>
+    <button type="button" class="modal-nav modal-nav--next" aria-label="Film suivant">›</button>`;
+  overlay.querySelector('.modal-nav--prev').addEventListener('click', () => stepMovie(-1));
+  overlay.querySelector('.modal-nav--next').addEventListener('click', () => stepMovie(1));
+  // Sur téléphone : glisser vers la gauche = film suivant, vers la droite = précédent
+  let start = null;
+  overlay.addEventListener('touchstart', e => {
+    // pas dans la rangée « même saga », qui défile déjà horizontalement
+    start = e.touches.length === 1 && !e.target.closest('.related-row') && !isTrailerOpen()
+      ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null;
+  }, { passive: true });
+  overlay.addEventListener('touchend', e => {
+    if (!start) return;
+    const dx = e.changedTouches[0].clientX - start.x;
+    const dy = e.changedTouches[0].clientY - start.y;
+    start = null;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return; // simple défilement
+    const before = MODAL_ID;
+    stepMovie(dx < 0 ? 1 : -1);
+    const box = document.getElementById('movie-modal-content');
+    if (MODAL_ID !== before && box.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      box.animate([{ transform: `translateX(${dx < 0 ? 40 : -40}px)`, opacity: .4 }, { transform: 'none', opacity: 1 }],
+        { duration: 220, easing: 'ease-out' });
+    }
+  }, { passive: true });
   overlay.addEventListener('click', (e) => {
     if (e.target === overlay) closeMovieModal();
   });
   document.addEventListener('keydown', (e) => {
+    // rien si la fiche est fermée ou si la fenêtre « Surprends-moi » est au premier plan
+    if (overlay.classList.contains('hidden') || document.querySelector('dialog[open]')) return;
+    if (!isTrailerOpen() && e.key === 'ArrowLeft') stepMovie(-1);
+    if (!isTrailerOpen() && e.key === 'ArrowRight') stepMovie(1);
     if (e.key !== 'Escape') return;
     if (isTrailerOpen()) closeTrailer(); else closeMovieModal();
   });
@@ -445,7 +535,10 @@ function openTrailer(url, title) {
     `<div class="modal__player-head"><button type="button" class="btn">← Retour à la fiche</button><strong>${escapeHtml(title || '')}</strong></div>` +
     `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Bande-annonce" ` +
     `allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>` +
-    `<a target="_blank" rel="noopener" href="${escapeHtml(url)}">La vidéo ne se lance pas ? Ouvrir sur YouTube ↗</a>`;
+    `<p class="modal__player-note">Si la vidéo ne se lance pas, regardez-la sur YouTube.</p>` +
+    `<a class="yt-btn" target="_blank" rel="noopener" href="${escapeHtml(url)}">` +
+    `<svg viewBox="0 0 28 20" width="34" height="24" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#f00"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>` +
+    `Regarder sur YouTube</a>`;
   player.querySelector('button').addEventListener('click', closeTrailer);
   box.appendChild(player);
   box.classList.add('playing');
@@ -476,28 +569,26 @@ function flyFrom(box, source) {
   ], { duration: 550, easing: 'cubic-bezier(.2,.8,.2,1)' });
 }
 
-async function openMovieModal(id, source) {
+async function openMovieModal(id, source, context) {
+  if (context) MODAL_CONTEXT = context; // sans contexte (saga) : on garde la liste en cours
+  MODAL_ID = id;
   const overlay = ensureModalMount();
   const content = document.getElementById('movie-modal-content');
   await loadAllMovies();
   const movie = ALL_MOVIES.find(m => m.id === id);
   overlay.classList.remove('hidden');
   overlay.scrollTop = 0;
+  content.scrollTop = 0;
   content.classList.remove('playing');
   content.innerHTML = movie ? movieModalHtml(movie) : `<div class="modal__body">Film introuvable.</div>`;
 
-  flyFrom(content, source);
-
-  // Fond flou : l'affiche du film, floutée, derrière la fiche
-  const backdrop = overlay.querySelector('.modal-backdrop');
-  backdrop.onerror = () => backdrop.classList.remove('on');
-  if (movie && movie.image_url) {
-    backdrop.src = movie.image_url;
-    backdrop.classList.add('on');
-  } else {
-    backdrop.removeAttribute('src');
-    backdrop.classList.remove('on');
+  updateModalNav();
+  if (movie && MODAL_CONTEXT && MODAL_CONTEXT.onNewFilter) {
+    content.insertAdjacentHTML('afterbegin', '<div class="modal__surprise"><button type="button" class="btn">🎲 Nouveau filtre</button></div>');
+    content.querySelector('.modal__surprise button').addEventListener('click', MODAL_CONTEXT.onNewFilter);
   }
+
+  flyFrom(content, source);
 
   // Bande-annonce : bouton doré + clic sur l'affiche
   content.querySelectorAll('[data-trailer]').forEach(el => {
@@ -556,6 +647,7 @@ function movieModalHtml(m) {
         </div>
         <div class="modal__info">
           <div><strong>Durée :</strong> ${escapeHtml(m.length || 'Non renseignée')}</div>
+          ${m.intrigue ? `<p class="modal__intrigue">${escapeHtml(m.intrigue)}</p>` : ''}
           ${canPlay ? `<div class="modal__trailer-row"><button type="button" class="btn btn-gold btn-trailer" data-trailer="${escapeHtml(m.trailer_url)}">▶ Voir la bande-annonce</button></div>` : ''}
         </div>
       </div>
@@ -563,3 +655,90 @@ function movieModalHtml(m) {
     ${relatedHtml}
   `;
 }
+
+// ---------- Filtres à choix multiple (barre d'outils) ----------
+
+// Remplace un <select> par un menu à cases à cocher qui garde le même id.
+// `.values` = valeurs cochées, `.choices` = toutes les options.
+function makeMultiSelect(select, onChange) {
+  const [all, ...options] = Array.from(select.options);
+  const box = document.createElement('details');
+  box.className = 'multi';
+  box.id = select.id;
+  box.innerHTML = `<summary></summary><div class="multi__list">${options.map(o =>
+    `<label><input type="checkbox" value="${escapeHtml(o.value)}"><span>${escapeHtml(o.textContent)}</span></label>`
+  ).join('')}</div>`;
+  const checked = () => Array.from(box.querySelectorAll('input:checked'));
+  const refresh = () => {
+    const names = checked().map(i => i.nextElementSibling.textContent);
+    box.querySelector('summary').textContent = names.length ? names.join(', ') : all.textContent;
+    box.classList.toggle('multi--active', names.length > 0);
+  };
+  Object.defineProperty(box, 'values', { get: () => checked().map(i => i.value) });
+  box.choices = options.map(o => ({ value: o.value, label: o.textContent }));
+  box.select = wanted => {
+    box.querySelectorAll('input').forEach(i => { i.checked = wanted.includes(i.value); });
+    refresh();
+  };
+  box.clear = () => { checked().forEach(i => { i.checked = false; }); box.open = false; refresh(); };
+  box.addEventListener('change', () => { refresh(); onChange(); });
+  refresh();
+  select.replaceWith(box);
+  return box;
+}
+
+// Transforme les filtres, ajoute le curseur de durée et « Réinitialiser »,
+// et garde les choix dans l'adresse de la page (rechargement et partage par lien).
+function setupFilters(selects, searchInput, onChange) {
+  const sortSelect = document.getElementById('sort-select');
+  const keyOf = { 'type-filter': 'type', 'genre-filter': 'genre', 'platform-filter': 'plateforme' };
+  const reset = document.createElement('button');
+  reset.type = 'button';
+  reset.className = 'btn';
+  reset.textContent = 'Réinitialiser les filtres';
+  let boxes = [];
+  let duration = null;
+
+  const update = () => {
+    reset.hidden = !searchInput.value && !duration.minutes && !boxes.some(b => b.values.length);
+    const params = new URLSearchParams();
+    if (searchInput.value.trim()) params.set('q', searchInput.value.trim());
+    boxes.forEach(b => b.values.forEach(v => params.append(keyOf[b.id], v)));
+    if (duration.minutes) params.set('duree', duration.minutes);
+    if (sortSelect.value !== 'name-asc') params.set('tri', sortSelect.value);
+    const query = params.toString();
+    history.replaceState(null, '', location.pathname + (query ? '?' + query : ''));
+  };
+  const changed = () => { update(); onChange(); };
+
+  boxes = selects.map(s => makeMultiSelect(s, changed));
+  duration = makeDurationSlider('duration-filter', changed);
+  boxes[boxes.length - 1].after(duration);
+
+  // reprise des choix présents dans l'adresse
+  const saved = new URLSearchParams(location.search);
+  searchInput.value = saved.get('q') || '';
+  boxes.forEach(b => b.select(saved.getAll(keyOf[b.id])));
+  duration.minutes = saved.get('duree');
+  if (saved.get('tri') === 'name-desc') sortSelect.value = 'name-desc';
+
+  searchInput.addEventListener('input', update);
+  sortSelect.addEventListener('change', update);
+  reset.addEventListener('click', () => {
+    searchInput.value = '';
+    boxes.forEach(b => b.clear());
+    duration.minutes = null;
+    changed();
+  });
+  searchInput.parentElement.appendChild(reset);
+  update();
+  return [...boxes, duration];
+}
+
+// Un clic ailleurs ou Échap referme les menus
+document.addEventListener('click', e => {
+  document.querySelectorAll('.multi[open]').forEach(d => { if (!d.contains(e.target)) d.open = false; });
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') document.querySelectorAll('.multi[open]').forEach(d => { d.open = false; });
+});
