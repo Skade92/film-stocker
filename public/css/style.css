@@ -735,7 +735,8 @@ label {
 
 .modal__poster--play { position: relative; cursor: pointer; }
 /* ---------- Bande-annonce dans la fiche ---------- */
-.modal.playing > .modal__top, .modal.playing > .modal__related { display: none; }
+.modal.playing > .modal__top, .modal.playing > .modal__related, .modal.playing > .modal__cast { display: none; }
+.modal.actor-view > .modal__top, .modal.actor-view > .modal__related, .modal.actor-view > .modal__cast, .modal.actor-view > .modal__surprise { display: none; }
 .modal__player { padding: 20px; display: grid; gap: 12px; }
 .modal__player-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding-right: 48px; }
 .modal__player iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius); background: #000; }
@@ -842,4 +843,90 @@ label {
   #surprise .duration { margin-top: 10px; }
   #surprise #s-go { margin-top: 12px; }
   #surprise #s-close { margin-top: 8px; padding: 9px; }
+}
+
+/* ---------- Distribution (dans la modale) ---------- */
+.modal__cast { padding: 22px 32px 0; }
+.cast-row {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+.cast-card {
+  flex: 0 0 92px;
+  width: 92px;
+  text-align: center;
+}
+.cast-card__photo {
+  position: relative;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: linear-gradient(160deg, #2a2432, #171319);
+  border: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cast-card__photo::before {
+  content: attr(data-initials);
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--text-dim);
+}
+.cast-card__photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+.cast-card__character {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+  margin: 8px 0 0;
+  line-height: 1.25;
+}
+.cast-card__actor {
+  font-size: 11.5px;
+  color: var(--text-dim);
+  margin: 2px 0 0;
+  line-height: 1.25;
+}
+@media (max-width: 780px) {
+  .modal__cast { padding: 18px 20px 0; }
+}
+
+/* ---------- Vue « acteur » (dans la modale) ---------- */
+.cast-card { cursor: pointer; }
+.cast-card:hover .cast-card__photo,
+.cast-card:focus-visible .cast-card__photo { border-color: var(--gold-dim); }
+.modal__actor { padding: 20px 32px 30px; }
+.modal__actor-head { padding-right: 48px; margin-bottom: 18px; }
+.actor-profile { display: flex; align-items: center; gap: 22px; margin-bottom: 26px; }
+.actor-profile__photo { flex: 0 0 120px; width: 120px; height: 120px; }
+.actor-profile__photo::before { font-size: 30px; }
+.actor-profile__name { margin: 0 0 6px; }
+.actor-profile__role { margin: 0 0 4px; color: var(--text); }
+.actor-profile__role strong { color: var(--gold); }
+.actor-profile__count { margin: 0; color: var(--text-dim); font-size: 14px; }
+.actor-films { display: flex; flex-wrap: wrap; gap: 16px; }
+.actor-films .related-card { flex: 0 0 112px; width: 112px; }
+.actor-film--current .related-card__poster { border-color: var(--gold-dim); }
+.actor-film__role {
+  font-size: 11px;
+  color: var(--gold-dim);
+  margin: 2px 0 0;
+  text-align: center;
+  line-height: 1.25;
+}
+@media (max-width: 780px) {
+  .modal__actor { padding: 16px 20px 24px; }
+  .actor-profile { gap: 16px; }
+  .actor-profile__photo { flex-basis: 88px; width: 88px; height: 88px; }
+  .actor-films .related-card { flex-basis: 96px; width: 96px; }
 }

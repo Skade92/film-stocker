@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Arsène Lupin, gentleman cambrioleur",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Barbapapa - De fabuleuses barbaventures",
+    "raison": "TMDB n'a pas de distribution pour ce film"
+  },
+  {
+    "name": "Barbie Espion",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Cars 3",
+    "raison": "TMDB n'a pas de distribution pour ce film"
+  },
+  {
+    "name": "Dauphins - Les Danseurs de l'Océan",
+    "raison": "TMDB n'a pas de distribution pour ce film"
+  },
+  {
+    "name": "Diego - Mission artique",
+    "raison": "durée trop différente, non appliqué",
+    "propose": {
+      "titre_tmdb": "Diego",
+      "tmdb_id": 1571404,
+      "duree_tmdb": 25,
+      "duree_fichier": "52min"
+    }
+  },
+  {
+    "name": "En pleine tempête",
+    "raison": "durée trop différente, non appliqué",
+    "propose": {
+      "titre_tmdb": "À la dérive",
+      "tmdb_id": 429300,
+      "duree_tmdb": 96,
+      "duree_fichier": "1h49min"
+    }
+  },
+  {
+    "name": "L'âge de glace et la chasse aux oeufs",
+    "raison": "durée trop différente, non appliqué",
+    "propose": {
+      "titre_tmdb": "L’Âge de glace : La Grande Chasse aux œufs",
+      "tmdb_id": 387893,
+      "duree_tmdb": 25,
+      "duree_fichier": "1h13min"
+    }
+  },
+  {
+    "name": "La maison de mickey - Daisy perd ses moutons",
+    "raison": "durée trop différente, non appliqué",
+    "propose": {
+      "titre_tmdb": "La Maison De Mickey - Super Aventure",
+      "tmdb_id": 298915,
+      "duree_tmdb": 46,
+      "duree_fichier": "23min"
+    }
+  },
+  {
+    "name": "La Princesse Au Petit Pois",
+    "raison": "TMDB n'a pas de distribution pour ce film"
+  },
+  {
+    "name": "Le Pari",
+    "raison": "TMDB n'a pas de distribution pour ce film"
+  },
+  {
+    "name": "Lucile, amour et rock and roll",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Mickey de cristal",
+    "raison": "TMDB n'a pas de distribution pour ce film"
+  },
+  {
+    "name": "Mickey et dingo le chevalier",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Mickey et le singe de dingo",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Mickey sauve le Père Noël",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Oui-Oui et le gâteau d'anniversaire géant",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Scooby Doo et le pilote fantôme",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Une Histoire Magique",
+    "raison": "TMDB n'a pas de distribution pour ce film"
+  },
+  {
+    "name": "Venom 2",
+    "raison": "durée trop différente, non appliqué",
+    "propose": {
+      "titre_tmdb": "Venom : Let There Be Carnage",
+      "tmdb_id": 580489,
+      "duree_tmdb": 97,
+      "duree_fichier": "1h52min"
+    }
+  }
+]

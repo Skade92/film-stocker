@@ -460,7 +460,7 @@ function ensureModalMount() {
   let start = null;
   overlay.addEventListener('touchstart', e => {
     // pas dans la rangée « même saga », qui défile déjà horizontalement
-    start = e.touches.length === 1 && !e.target.closest('.related-row') && !isTrailerOpen()
+    start = e.touches.length === 1 && !e.target.closest('.related-row, .cast-row') && !isTrailerOpen()
       ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null;
   }, { passive: true });
   overlay.addEventListener('touchend', e => {
@@ -546,14 +546,88 @@ function openTrailer(url, title) {
 }
 
 function closeTrailer() {
-  const player = document.querySelector('.modal__player');
-  if (!player) return;
-  player.parentElement.classList.remove('playing');
-  player.remove(); // coupe la vidéo
+  // ferme la bande-annonce ou la vue « acteur » (et coupe la vidéo)
+  document.querySelectorAll('.modal__player, .modal__actor').forEach(el => el.remove());
+  const box = document.getElementById('movie-modal-content');
+  if (box) box.classList.remove('playing', 'actor-view');
 }
 
 function isTrailerOpen() {
-  return !!document.querySelector('.modal__player');
+  return !!document.querySelector('.modal__player, .modal__actor');
+}
+
+// ---------- Vue « acteur » : ses films dans la collection ----------
+
+let ACTOR_INDEX = null;
+
+// nom normalisé de l'acteur -> [{ movie, character, photo }]
+function getActorIndex() {
+  if (ACTOR_INDEX) return ACTOR_INDEX;
+  ACTOR_INDEX = new Map();
+  ALL_MOVIES.forEach(m => {
+    (m.cast || []).forEach(c => {
+      const key = normalizeSearch(c.a);
+      if (!key) return;
+      if (!ACTOR_INDEX.has(key)) ACTOR_INDEX.set(key, []);
+      ACTOR_INDEX.get(key).push({ movie: m, character: c.c || '', photo: c.p || '' });
+    });
+  });
+  return ACTOR_INDEX;
+}
+
+function actorFilmCardHtml(entry, currentId) {
+  const m = entry.movie;
+  const poster = m.image_url
+    ? `<img src="${escapeHtml(m.image_url)}" alt="Affiche de ${escapeHtml(m.name)}" loading="lazy" onerror="this.parentElement.innerHTML='${posterPlaceholder(m.name).replace(/'/g, "\\'")}'">`
+    : posterPlaceholder(m.name);
+  return `
+    <div class="related-card actor-film${m.id === currentId ? ' actor-film--current' : ''}" data-id="${m.id}" tabindex="0" role="button" aria-label="Voir la fiche de ${escapeHtml(m.name)}">
+      <div class="related-card__poster">${poster}</div>
+      <p class="related-card__title">${escapeHtml(m.name)}</p>
+      ${entry.character ? `<p class="actor-film__role">${escapeHtml(entry.character)}</p>` : ''}
+    </div>
+  `;
+}
+
+function actorViewHtml(name, entries, currentMovie) {
+  const photo = (entries.find(e => e.photo) || {}).photo;
+  const initials = name.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+  const here = entries.find(e => e.movie.id === currentMovie.id);
+  const sorted = [...entries].sort((a, b) => a.movie.name.localeCompare(b.movie.name, 'fr'));
+  const count = entries.length;
+  return `
+    <div class="modal__actor-head"><button type="button" class="btn">← Retour à la fiche</button></div>
+    <div class="actor-profile">
+      <div class="cast-card__photo actor-profile__photo" data-initials="${escapeHtml(initials)}">${photo ? `<img src="${TMDB_PHOTO_BASE}${escapeHtml(photo)}" alt="${escapeHtml(name)}" onerror="this.remove()">` : ''}</div>
+      <div>
+        <h2 class="modal__title actor-profile__name">${escapeHtml(name)}</h2>
+        ${here && here.character ? `<p class="actor-profile__role">Dans « ${escapeHtml(currentMovie.name)} » : <strong>${escapeHtml(here.character)}</strong></p>` : ''}
+        <p class="actor-profile__count">${count} film${count > 1 ? 's' : ''} dans la collection</p>
+      </div>
+    </div>
+    <p class="modal__section-title">Ses films ici</p>
+    <div class="actor-films">${sorted.map(e => actorFilmCardHtml(e, currentMovie.id)).join('')}</div>
+  `;
+}
+
+function openActor(name, currentMovie) {
+  const entries = getActorIndex().get(normalizeSearch(name));
+  if (!entries || !entries.length) return;
+  closeTrailer();
+  const box = document.getElementById('movie-modal-content');
+  const view = document.createElement('div');
+  view.className = 'modal__actor';
+  view.innerHTML = actorViewHtml(name, entries, currentMovie);
+  view.querySelector('.modal__actor-head button').addEventListener('click', closeTrailer);
+  view.querySelectorAll('.actor-film').forEach(card => {
+    const open = () => openMovieModal(Number(card.dataset.id));
+    card.addEventListener('click', open);
+    card.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
+  });
+  box.appendChild(view);
+  box.classList.add('actor-view');
+  document.getElementById('movie-modal-overlay').scrollTop = 0;
+  box.scrollTop = 0;
 }
 
 // Effet d'ouverture : la fiche sort de l'affiche cliquée en pivotant
@@ -579,7 +653,7 @@ async function openMovieModal(id, source, context) {
   overlay.classList.remove('hidden');
   overlay.scrollTop = 0;
   content.scrollTop = 0;
-  content.classList.remove('playing');
+  content.classList.remove('playing', 'actor-view');
   content.innerHTML = movie ? movieModalHtml(movie) : `<div class="modal__body">Film introuvable.</div>`;
 
   updateModalNav();
@@ -602,6 +676,13 @@ async function openMovieModal(id, source, context) {
     card.addEventListener('click', open);
     card.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
   });
+
+  // Distribution : clic sur un acteur = ses films de la collection
+  content.querySelectorAll('.cast-card[data-actor]').forEach(card => {
+    const open = () => openActor(card.dataset.actor, movie);
+    card.addEventListener('click', open);
+    card.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
+  });
 }
 
 function relatedMovieCardHtml(m) {
@@ -613,6 +694,34 @@ function relatedMovieCardHtml(m) {
     <div class="related-card" data-id="${m.id}" tabindex="0" role="button" aria-label="Voir la fiche de ${escapeHtml(m.name)}">
       <div class="related-card__poster">${poster}</div>
       <p class="related-card__title">${escapeHtml(m.name)}</p>
+    </div>
+  `;
+}
+
+const TMDB_PHOTO_BASE = 'https://image.tmdb.org/t/p/w185';
+
+function castMemberHtml(c) {
+  const initials = (c.a || '?').split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
+  const photo = c.p
+    ? `<img src="${TMDB_PHOTO_BASE}${escapeHtml(c.p)}" alt="${escapeHtml(c.a)}" loading="lazy" onerror="this.remove()">`
+    : '';
+  return `
+    <div class="cast-card" data-actor="${escapeHtml(c.a)}" tabindex="0" role="button" aria-label="Voir les films de ${escapeHtml(c.a)}">
+      <div class="cast-card__photo" data-initials="${escapeHtml(initials)}">${photo}</div>
+      ${c.c ? `<p class="cast-card__character">${escapeHtml(c.c)}</p>` : ''}
+      <p class="cast-card__actor">${escapeHtml(c.a)}</p>
+    </div>
+  `;
+}
+
+function castHtml(m) {
+  if (!Array.isArray(m.cast) || !m.cast.length) return '';
+  return `
+    <div class="modal__cast">
+      <p class="modal__section-title">Distribution</p>
+      <div class="cast-row">
+        ${m.cast.map(castMemberHtml).join('')}
+      </div>
     </div>
   `;
 }
@@ -652,6 +761,7 @@ function movieModalHtml(m) {
         </div>
       </div>
     </div>
+    ${castHtml(m)}
     ${relatedHtml}
   `;
 }
