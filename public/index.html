@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CinéClub — Accueil</title>
 <link rel="stylesheet" href="/css/style.css">
+<style>
+  #random-btn { padding: .6rem 1rem; border-radius: 10px; border: 1px solid rgba(245,197,66,.6); background: transparent;
+    color: inherit; font: inherit; cursor: pointer; transition: background .2s, transform .2s; }
+  #random-btn:hover { background: rgba(245,197,66,.15); transform: translateY(-1px); }
+  .movie-pulse { animation: moviePulse 1.6s ease 2; position: relative; z-index: 1; }
+  @keyframes moviePulse { 0%,100% { box-shadow: 0 0 0 0 rgba(245,197,66,0); } 50% { box-shadow: 0 0 0 6px rgba(245,197,66,.55); } }
+</style>
 </head>
 <body data-page="home">
   <div id="nav-placeholder"></div>
@@ -32,6 +39,7 @@
         <option value="name-asc">Nom (A → Z)</option>
         <option value="name-desc">Nom (Z → A)</option>
       </select>
+      <button type="button" id="random-btn">🎲 Surprends-moi</button>
     </div>
 
     <div class="movie-grid" id="movie-grid">
@@ -52,17 +60,38 @@
     const sortSelect = document.getElementById('sort-select');
     const subtitle = document.getElementById('count-subtitle');
     let debounceTimer;
+    let currentMovies = [];
+
+    // 5 simplified genres -> keywords matched (accent-insensitive) against each film's genre text
+    const GENRE_GROUPS = {
+      'Action':    ['action', 'arts martiaux', 'guerre', 'espionnage', 'super-heros', 'catastrophe', 'policier', 'thriller'],
+      'Fantaisie': ['fantastique', 'science-fiction', 'post-apocalypse'],
+      'Humour':    ['comedie', 'humour', 'sitcom'],
+      'Amour':     ['romance', 'romantique'],
+      'Aventure':  ['aventure']
+    };
+    const norm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const inGroup = (m, key) => {
+      const g = norm(Array.isArray(m.genre) ? m.genre.join(' / ') : m.genre);
+      return GENRE_GROUPS[key].some(k => g.includes(k));
+    };
+    function setupGenreOptions() {
+      genreFilter.innerHTML = '<option value="">Tous les genres</option>' +
+        Object.keys(GENRE_GROUPS).map(k => `<option value="${k}">${k}</option>`).join('');
+    }
 
     function applyFilters() {
       const [sortBy, sortDir] = sortSelect.value.split('-');
-      const movies = filterMovies({
+      let movies = filterMovies({
         search: searchInput.value.trim(),
         type: typeFilter.value,
-        genre: genreFilter.value,
+        genre: '',
         platform: platformFilter.value,
         sortBy,
         sortDir,
       });
+      if (genreFilter.value) movies = movies.filter(m => inGroup(m, genreFilter.value));
+      currentMovies = movies;
       subtitle.textContent = `${movies.length} film${movies.length > 1 ? 's' : ''} dans la collection`;
       renderMovieGrid(grid, movies);
     }
@@ -73,9 +102,22 @@
       debounceTimer = setTimeout(applyFilters, 200);
     });
 
+    document.getElementById('random-btn').addEventListener('click', () => {
+      if (!currentMovies.length) return;
+      const idx = Math.floor(Math.random() * currentMovies.length);
+      const card = grid.children[idx];
+      if (card) {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        card.classList.remove('movie-pulse'); void card.offsetWidth; card.classList.add('movie-pulse');
+      } else {
+        searchInput.value = currentMovies[idx].name; applyFilters();
+      }
+    });
+
     document.addEventListener('DOMContentLoaded', async () => {
       await loadAllMovies();
       populateFilterOptions(typeFilter, genreFilter);
+      setupGenreOptions();
       applyFilters();
     });
   </script>
