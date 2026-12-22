@@ -215,7 +215,10 @@ const FRANCHISES = [
   { key: 'baby-boss', aliases: ['baby boss'] },
   { key: 'balto', aliases: ['balto'] },
   { key: 'transporter', aliases: ['transporter', 'transporteur'] },
-  { key: 'james-bond', aliases: ['james bond', '007'] },
+  {
+    key: 'james-bond', aliases: ['james bond', '007', 'bons baisers de russie', 'goldfinger', 'operation tonnerre', 'on ne vit que deux fois', 'au service secret de sa majeste', 'les diamants sont eternels', 'vivre et laisser mourir', 'homme au pistolet d or', 'espion qui m aimait', 'moonraker', 'rien que pour vos yeux', 'octopussy', 'dangereusement votre', 'tuer n est pas jouer', 'permis de tuer', 'golden eyes', 'demain ne meurt jamais', 'le monde ne suffit pas', 'meurs un autre jour', 'casino royale', 'quantum of solace', 'skyfall'],
+    order: ['dr no', 'bons baisers de russie', 'goldfinger', 'operation tonnerre', 'on ne vit que deux fois', 'au service secret de sa majeste', 'les diamants sont eternels', 'vivre et laisser mourir', 'homme au pistolet d or', 'espion qui m aimait', 'moonraker', 'rien que pour vos yeux', 'octopussy', 'dangereusement votre', 'tuer n est pas jouer', 'permis de tuer', 'golden eyes', 'demain ne meurt jamais', 'le monde ne suffit pas', 'meurs un autre jour', 'casino royale', 'quantum of solace', 'skyfall'],
+  },
   { key: 'mission-impossible', aliases: ['mission impossible'] },
   { key: 'jack-reacher', aliases: ['jack reacher'] },
   { key: 'fast-furious', aliases: ['fast and furious', 'fast furious'] },
