@@ -930,3 +930,7 @@ label {
   .actor-profile__photo { flex-basis: 88px; width: 88px; height: 88px; }
   .actor-films .related-card { flex-basis: 96px; width: 96px; }
 }
+
+/* Titre anglais sous le titre du film */
+.modal__subtitle { margin: -6px 0 12px; font-size: 14px; color: var(--text-dim); }
+@media (max-width: 780px) { .modal__subtitle { text-align: center; } }

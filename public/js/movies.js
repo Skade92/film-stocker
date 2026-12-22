@@ -93,6 +93,24 @@ function normalizeSearch(str) {
     .toLowerCase();
 }
 
+// Recherche de film : tolère accents, majuscules, apostrophes et tirets
+// (« spider man » trouve « Spider-Man », « philosophers stone » trouve « Philosopher's Stone »).
+function normalizeTitle(str) {
+  return (str || '')
+    .toLowerCase()
+    .replace(/œ/g, 'oe').replace(/æ/g, 'ae')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/&/g, ' and ')
+    .replace(/['’`]/g, '')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+// Titres sous lesquels on peut retrouver un film : français, anglais (title_en), titre d'origine (title_orig)
+function searchableTitles(m) {
+  return [m.name, m.title_en, m.title_orig].filter(Boolean).map(normalizeTitle);
+}
+
 // ---------- Durée (curseur « durée maximum ») ----------
 
 const DURATION_MIN = 60;
@@ -135,7 +153,7 @@ function makeDurationSlider(id, onChange) {
 // il doit apparaître dans les résultats dès que l'une de ses plateformes
 // correspond au filtre choisi.
 function filterMovies({ search, type, genre, platform, maxMinutes, sortBy = 'name', sortDir = 'asc' } = {}) {
-  const searchNorm = search ? normalizeSearch(search) : '';
+  const searchNorm = search ? normalizeTitle(search) : '';
   // Chaque filtre accepte une valeur seule ou une liste (« Surprends-moi »).
   // Dans un même filtre : l'un OU l'autre ; entre filtres : tous à la fois.
   const list = v => [].concat(v || []).filter(Boolean);
@@ -146,7 +164,7 @@ function filterMovies({ search, type, genre, platform, maxMinutes, sortBy = 'nam
     if (genres.length && !genreGroupsOf(m).some(g => genres.includes(g))) return false;
     // avec une limite, les films sans durée renseignée sont écartés
     if (maxMinutes && !(minutesOf(m.length) <= maxMinutes && minutesOf(m.length))) return false;
-    if (searchNorm && !normalizeSearch(m.name).includes(searchNorm)) return false;
+    if (searchNorm && !searchableTitles(m).some(t => t.includes(searchNorm))) return false;
     return true;
   });
 
@@ -749,6 +767,7 @@ function movieModalHtml(m) {
       <div class="modal__poster${canPlay ? ' modal__poster--play' : ''}"${canPlay ? ` data-trailer="${escapeHtml(m.trailer_url)}" tabindex="0" role="button" aria-label="Lancer la bande-annonce de ${escapeHtml(m.name)}"` : ''}>${poster}</div>
       <div>
         <h2 class="modal__title">${escapeHtml(m.name)}</h2>
+        ${m.title_en && normalizeTitle(m.title_en) !== normalizeTitle(m.name) ? `<p class="modal__subtitle">🇬🇧 ${escapeHtml(m.title_en)}</p>` : ''}
         <div class="modal__tags">
           ${m.type ? `<span class="tag tag-gold">${escapeHtml(m.type)}</span>` : ''}
           ${genres.map(g => `<span class="tag">${escapeHtml(g)}</span>`).join('')}

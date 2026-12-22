@@ -106,15 +106,6 @@
     "raison": "correspondance peu sûre"
   },
   {
-    "name": "Barbapapa - De fabuleuses barbaventures",
-    "tmdb_id": 521075,
-    "tmdb_media": "movie",
-    "titre_tmdb": "Barbapapa - De fabuleuses barbaventures",
-    "duree_fichier": "2h05min",
-    "duree_tmdb": 125,
-    "raison": "distribution vide"
-  },
-  {
     "name": "Barbie dans l'espace",
     "raison": "introuvable sur TMDB"
   },
@@ -176,15 +167,6 @@
     "raison": "correspondance peu sûre"
   },
   {
-    "name": "Cars 3",
-    "tmdb_id": 424689,
-    "tmdb_media": "movie",
-    "titre_tmdb": "Cars 3",
-    "duree_fichier": "1h42",
-    "duree_tmdb": 37,
-    "raison": "distribution vide"
-  },
-  {
     "name": "Casper",
     "tmdb_id": 31170,
     "tmdb_media": "movie",
@@ -228,15 +210,6 @@
     "duree_fichier": "1h43",
     "duree_tmdb": 70,
     "raison": "correspondance peu sûre"
-  },
-  {
-    "name": "Dauphins - Les Danseurs de l'Océan",
-    "tmdb_id": 420592,
-    "tmdb_media": "movie",
-    "titre_tmdb": "National Geographic : Dauphins, les danseurs de l'océan",
-    "duree_fichier": "1h28min",
-    "duree_tmdb": 52,
-    "raison": "distribution vide"
   },
   {
     "name": "Death Train",
@@ -584,15 +557,6 @@
     "raison": "introuvable sur TMDB"
   },
   {
-    "name": "La Princesse Au Petit Pois",
-    "tmdb_id": 183143,
-    "tmdb_media": "movie",
-    "titre_tmdb": "La Princesse au petit pois",
-    "duree_fichier": "1h21min",
-    "duree_tmdb": 82,
-    "raison": "distribution vide"
-  },
-  {
     "name": "Labyrinthe",
     "tmdb_id": 13597,
     "tmdb_media": "movie",
@@ -666,24 +630,6 @@
   {
     "name": "Le monde de Narnia - Ch3",
     "raison": "introuvable sur TMDB"
-  },
-  {
-    "name": "Le Pari",
-    "tmdb_id": 1072280,
-    "tmdb_media": "movie",
-    "titre_tmdb": "Le pari",
-    "duree_fichier": "1h37",
-    "duree_tmdb": 53,
-    "raison": "distribution vide"
-  },
-  {
-    "name": "Le Royaume",
-    "tmdb_id": 15370,
-    "tmdb_media": "movie",
-    "titre_tmdb": "Le Royaume des chats",
-    "duree_fichier": "1h50",
-    "duree_tmdb": 75,
-    "raison": "correspondance peu sûre"
   },
   {
     "name": "Le Secret de Terabithia",
@@ -763,15 +709,6 @@
     "duree_fichier": "1h34",
     "duree_tmdb": 95,
     "raison": "correspondance peu sûre"
-  },
-  {
-    "name": "Mickey de cristal",
-    "tmdb_id": 623568,
-    "tmdb_media": "movie",
-    "titre_tmdb": "La Maison de Mickey - Le légendaire Mickey de Cristal",
-    "duree_fichier": "23min",
-    "duree_tmdb": 126,
-    "raison": "distribution vide"
   },
   {
     "name": "Mickey et dingo le chevalier",
@@ -952,15 +889,6 @@
     "raison": "correspondance peu sûre"
   },
   {
-    "name": "Séisme",
-    "tmdb_id": 159627,
-    "tmdb_media": "movie",
-    "titre_tmdb": "Séisme imminent",
-    "duree_fichier": "1h45",
-    "duree_tmdb": 92,
-    "raison": "correspondance peu sûre"
-  },
-  {
     "name": "Shrek 2",
     "tmdb_id": 809,
     "tmdb_media": "movie",
@@ -1016,15 +944,6 @@
     "titre_tmdb": "Star Wars, épisode II - L'Attaque des clones",
     "duree_fichier": "2h22min",
     "duree_tmdb": 132,
-    "raison": "correspondance peu sûre"
-  },
-  {
-    "name": "Tel Père Telle Fille",
-    "tmdb_id": 40419,
-    "tmdb_media": "movie",
-    "titre_tmdb": "Tel père, telle fille",
-    "duree_fichier": "1h38min",
-    "duree_tmdb": 85,
     "raison": "correspondance peu sûre"
   },
   {
@@ -1099,15 +1018,6 @@
     "raison": "correspondance peu sûre"
   },
   {
-    "name": "Une Histoire Magique",
-    "tmdb_id": 479076,
-    "tmdb_media": "movie",
-    "titre_tmdb": "Une histoire magique",
-    "duree_fichier": "50min",
-    "duree_tmdb": 48,
-    "raison": "distribution vide"
-  },
-  {
     "name": "Venom 2",
     "tmdb_id": 87704,
     "tmdb_media": "movie",
@@ -1137,5 +1047,191 @@
     "duree_fichier": "1h56",
     "duree_tmdb": 88,
     "raison": "correspondance peu sûre"
+  },
+  {
+    "name": "Arsène Lupin, gentleman cambrioleur",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Barbie Espion",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Diego - A la rescousse du Jaguar",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Diego - Mission artique",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "L'âge de glace et la chasse aux oeufs",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "La maison de mickey - Daisy perd ses moutons",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Le Royaume",
+    "tmdb_id": 15370,
+    "tmdb_media": "movie",
+    "titre_tmdb": "Le Royaume des chats",
+    "duree_fichier": "1h50",
+    "duree_tmdb": 75,
+    "raison": "correspondance peu sûre"
+  },
+  {
+    "name": "Lucile, amour et rock and roll",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Mickey et dingo le chevalier",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Mickey et le singe de dingo",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Mickey sauve le Père Noël",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Oui-Oui et le gâteau d'anniversaire géant",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Scooby Doo et le pilote fantôme",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Séisme",
+    "tmdb_id": 159627,
+    "tmdb_media": "movie",
+    "titre_tmdb": "Séisme imminent",
+    "duree_fichier": "1h45",
+    "duree_tmdb": 92,
+    "raison": "correspondance peu sûre"
+  },
+  {
+    "name": "Tel Père Telle Fille",
+    "tmdb_id": 40419,
+    "tmdb_media": "movie",
+    "titre_tmdb": "Tel père, telle fille",
+    "duree_fichier": "1h38min",
+    "duree_tmdb": 85,
+    "raison": "correspondance peu sûre"
+  },
+  {
+    "name": "Arsène Lupin, gentleman cambrioleur",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Barbapapa - De fabuleuses barbaventures",
+    "tmdb_id": 521075,
+    "tmdb_media": "movie",
+    "titre_tmdb": null,
+    "duree_fichier": "2h05min",
+    "duree_tmdb": null,
+    "raison": "distribution vide"
+  },
+  {
+    "name": "Barbie Espion",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Cars 3",
+    "tmdb_id": 424689,
+    "tmdb_media": "movie",
+    "titre_tmdb": null,
+    "duree_fichier": "1h42",
+    "duree_tmdb": null,
+    "raison": "distribution vide"
+  },
+  {
+    "name": "Dauphins - Les Danseurs de l'Océan",
+    "tmdb_id": 420592,
+    "tmdb_media": "movie",
+    "titre_tmdb": null,
+    "duree_fichier": "1h28min",
+    "duree_tmdb": null,
+    "raison": "distribution vide"
+  },
+  {
+    "name": "Diego - A la rescousse du Jaguar",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Diego - Mission artique",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "L'âge de glace et la chasse aux oeufs",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "La maison de mickey - Daisy perd ses moutons",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "La Princesse Au Petit Pois",
+    "tmdb_id": 183143,
+    "tmdb_media": "movie",
+    "titre_tmdb": null,
+    "duree_fichier": "1h21min",
+    "duree_tmdb": null,
+    "raison": "distribution vide"
+  },
+  {
+    "name": "Le Pari",
+    "tmdb_id": 1072280,
+    "tmdb_media": "movie",
+    "titre_tmdb": null,
+    "duree_fichier": "1h37",
+    "duree_tmdb": null,
+    "raison": "distribution vide"
+  },
+  {
+    "name": "Lucile, amour et rock and roll",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Mickey de cristal",
+    "tmdb_id": 623568,
+    "tmdb_media": "movie",
+    "titre_tmdb": null,
+    "duree_fichier": "23min",
+    "duree_tmdb": null,
+    "raison": "distribution vide"
+  },
+  {
+    "name": "Mickey et dingo le chevalier",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Mickey et le singe de dingo",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Mickey sauve le Père Noël",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Oui-Oui et le gâteau d'anniversaire géant",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Scooby Doo et le pilote fantôme",
+    "raison": "introuvable sur TMDB"
+  },
+  {
+    "name": "Une Histoire Magique",
+    "tmdb_id": 479076,
+    "tmdb_media": "movie",
+    "titre_tmdb": null,
+    "duree_fichier": "50min",
+    "duree_tmdb": null,
+    "raison": "distribution vide"
   }
 ]

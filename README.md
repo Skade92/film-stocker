@@ -1,186 +1,161 @@
 # CinéClub
 
-Un petit site privé pour lister et suivre votre collection de films (DVD + disque dur) :
-accueil avec toute la collection, page DVD, page disque dur, fiche détaillée par film
-(durée, type, genres, plateforme, bande-annonce), comptes utilisateurs, "vu" + note sur 10,
-page de profil avec statistiques, et ajout de films par n'importe quel membre connecté.
+Un petit site pour parcourir une collection de films, séries et dessins animés (DVD + disque dur) :
+environ 690 titres avec affiche, durée, genres, résumé, bande-annonce et distribution.
 
-Prévu pour un petit groupe (~7 personnes), pas pour du grand public.
+C'est un site **100 % statique** : du HTML, du CSS et du JavaScript, sans serveur, sans base de
+données et sans comptes. Toutes les données sont dans un seul fichier, `public/data/movies.json`,
+et le site est publié sur Netlify à chaque envoi sur GitHub.
 
-## Structure
+## Ce que fait le site
+
+- **Recherche** par titre français **ou anglais** (« frozen » trouve *La Reine des neiges*).
+  Les accents, apostrophes et tirets sont tolérés (« spider man » trouve *Spider-Man*).
+- **Filtres** : type (Film, Dessin Animé, Série, Spectacle), genre, plateforme (DVD, disque dur,
+  YouTube, Prime Video) et durée maximum. Le menu des genres regroupe les genres détaillés en
+  8 catégories : Action, Aventure, Science-Fiction, Humour, Enfantin, Amour, Thriller, Drame.
+- **🎲 Surprends-moi** : une fenêtre où l'on coche des filtres, puis un film au hasard s'ouvre.
+- **Fiche d'un film** : affiche, titre anglais, durée, genres, plateformes, résumé,
+  bande-annonce lue directement dans la fiche (bouton « Retour à la fiche »), distribution, et films
+  « dans la même saga ».
+  Les flèches ← → du clavier passent au film précédent / suivant, `Échap` ferme la fiche.
+- **Pages acteur** : un clic sur un acteur de la distribution affiche ses autres films de la collection.
+
+## Structure du projet
 
 ```
-cineclub/
-  public/               → le site (HTML/CSS/JS, aucun outil de build nécessaire)
-  netlify/functions/    → l'API, sous forme de fonction Netlify (Express + Turso)
-  scripts/seed-turso.js → script à lancer UNE FOIS pour créer les tables et importer les films
-  data/movies_seed.json → les 681 films fournis (DVD + disque dur)
-  netlify.toml          → configuration du déploiement Netlify
-
-  server/               → ancienne version "tout-en-un" (Node/Express + SQLite en fichier local)
-                           gardée pour tester rapidement en local ou pour un déploiement
-                           sur Render/Railway à la place de Netlify (voir plus bas).
+film-stocker/
+  public/                      → le site (c'est ce dossier qui est publié)
+    index.html                 → la page d'accueil, avec tous les filtres
+    dvd.html, diskdur.html     → anciennes pages, plus liées depuis le site (peuvent être supprimées)
+    css/style.css              → le style
+    js/movies.js               → toute la logique : chargement, recherche, filtres, fiche, acteurs
+    js/nav.js                  → la barre du haut
+    data/movies.json           → LES DONNÉES : un objet par film
+    img/posters/               → les affiches (un fichier .png par film)
+  scripts/                     → scripts Node qui complètent movies.json via TMDB (voir plus bas)
+  check_trailers.py            → repère les bandes-annonces payantes ou illisibles
+  fix_trailers.py              → les remplace automatiquement
+  fix_posters.py               → répare les noms de fichiers d'affiches
+  netlify.toml                 → dit à Netlify de publier le dossier public/
 ```
 
-## ⚠️ Pourquoi Netlify a besoin d'une base de données à part
+## Les données : `public/data/movies.json`
 
-Netlify héberge très bien les fichiers du site (`public/`) et peut exécuter du code ponctuel
-(`netlify/functions/`), mais ne fait pas tourner de serveur en continu et ne garde pas de
-fichier de base de données entre deux requêtes. On utilise donc **Turso**, une base de
-données en ligne gratuite, compatible SQLite (donc très proche de ce qu'on utilisait avant).
+Une liste d'objets, un par film. Exemple :
 
-## Publier sur Netlify — étapes complètes
+```json
+{
+  "name": "Les Indestructibles",
+  "length": "1h55min",
+  "type": "Dessin Animé",
+  "genre": "Animation / Famille / Action",
+  "platforms": ["DVD", "disque dur"],
+  "id": 690,
+  "image_url": "/img/posters/Les indestructibles.png",
+  "trailer_url": "https://www.youtube.com/watch?v=XXXXXXXXXXX",
+  "intrigue": "Un court résumé en français.",
+  "tmdb_id": 9806,
+  "tmdb_media": "movie",
+  "cast": [{ "a": "Nom de l'acteur", "c": "Personnage", "p": "/photo.jpg" }],
+  "title_en": "The Incredibles"
+}
+```
 
-### 1. Créer la base de données Turso (gratuite)
+| Champ | Rôle |
+|---|---|
+| `name` | Titre affiché (en français) |
+| `length` | Durée, au format `1h42min` (sert au filtre de durée) |
+| `type` | `Film`, `Dessin Animé`, `Série` ou `Spectacle` |
+| `genre` | Genres séparés par ` / ` (regroupés automatiquement en 8 catégories dans le menu) |
+| `platforms` | Liste parmi `DVD`, `disque dur`, `YouTube`, `Prime video` |
+| `id` | Numéro unique du film (le plus grand existant + 1 pour un nouveau film) |
+| `image_url` | Chemin de l'affiche, par exemple `/img/posters/Nom du film.png` |
+| `trailer_url` | Lien YouTube de la bande-annonce (sans lien, le bouton n'apparaît pas) |
+| `intrigue` | Résumé |
+| `tmdb_id`, `tmdb_media` | Identifiant du film sur TMDB (`movie` ou `tv`), utilisé par les scripts |
+| `cast` | Distribution : `a` = acteur, `c` = personnage, `p` = photo |
+| `title_en`, `title_orig` | Titre anglais et titre d'origine (si différent), pour la recherche |
 
-1. Allez sur https://turso.tech et créez un compte gratuit (le plan gratuit suffit largement
-   pour 7 utilisateurs).
-2. Une fois connecté, créez une base de données (bouton "Create Database" sur le tableau de
-   bord, ou via leur CLI si vous préférez).
-3. Récupérez deux informations depuis le tableau de bord de votre base :
-   - l'**URL de connexion** (commence par `libsql://...`)
-   - un **jeton d'authentification** (bouton "Create Token" ou "Generate Token")
+Les films sont regroupés en « sagas » d'après leur nom (par exemple *Harry Potter 1*, *Harry Potter 2*…),
+pour la rubrique « Dans la même saga ».
 
-### 2. Importer vos 681 films dans Turso (une seule fois, en local)
+## Ajouter un film
 
-Sur votre ordinateur, avec Node.js installé :
+1. Ajoute l'affiche dans `public/img/posters/` (par exemple `Nom du film.png`).
+2. Ajoute un objet dans `public/data/movies.json` avec au minimum `name`, `length`, `type`, `genre`,
+   `platforms`, un `id` neuf et `image_url`. Attention à la virgule entre deux films, et pas de
+   virgule après le dernier.
+3. Vérifie que le fichier est valide : `python3 -m json.tool public/data/movies.json > /dev/null && echo OK`
+4. Pour compléter le reste automatiquement (bande-annonce, distribution, titre anglais), lance les
+   scripts de la section suivante, toujours depuis la racine `film-stocker/`.
+
+## Les scripts
+
+Les scripts Node (version 18 ou plus) utilisent une clé gratuite de [TMDB](https://www.themoviedb.org/settings/api).
+Le plus simple est le **jeton d'accès en lecture** (la longue chaîne), accepté par tous les scripts :
 
 ```bash
-cd scripts
-npm install
-TURSO_DATABASE_URL="libsql://votre-base.turso.io" TURSO_AUTH_TOKEN="votre-jeton" node seed-turso.js
+cd film-stocker
+TMDB_API_KEY=ton_jeton node scripts/NOM_DU_SCRIPT.mjs
 ```
 
-Ça crée les tables et importe les 681 films. Vous ne referez cette étape qu'une fois
-(le script refuse de réimporter si des films sont déjà présents).
+| Script | Ce qu'il fait |
+|---|---|
+| `scripts/fetch-tmdb.mjs` | Pour les films sans `image_url`, cherche l'affiche et la bande-annonce sur TMDB |
+| `scripts/fetch-cast.mjs` | Ajoute la distribution (8 acteurs maximum) aux films qui n'en ont pas ; les cas douteux vont dans `scripts/cast-a-verifier.json` |
+| `scripts/fix-cast.mjs` | Complète ou corrige les distributions ; ce qui reste à faire à la main va dans `scripts/cast-restants.json` |
+| `scripts/verify-tmdb-ids.mjs` | **À lancer en premier.** Vérifie que chaque `tmdb_id` est bien le bon film (titre français + durée), corrige ce qui est sûr et liste le reste dans `scripts/titres-a-verifier.json` (avec les candidats). `--simulation` n'écrit rien, `--force` revérifie tout. Les films validés reçoivent `"tmdb_verifie": true` |
+| `scripts/fetch-english-titles.mjs` | Ajoute `title_en` / `title_orig` pour la recherche en anglais ; ignore les films déjà faits (`--force` pour tout refaire) ; refuse les films dont l'id ne colle pas ; les films sans `tmdb_id` vont dans `scripts/titres-a-verifier.json` |
 
-### 3. Mettre le projet sur GitHub
+Les scripts Python (sans clé, depuis `film-stocker/`) :
 
-Comme précédemment : créez un dépôt sur github.com et envoyez-y tout le contenu du dossier
-`cineclub` (glisser-déposer les fichiers via l'interface web de GitHub fonctionne très bien).
+| Script | Ce qu'il fait |
+|---|---|
+| `python3 check_trailers.py` | Liste les bandes-annonces payantes ou illisibles dans `trailers_a_changer.txt` |
+| `python3 fix_trailers.py` | Les remplace (résultat dans `trailers_remplaces.txt`, sauvegarde dans `movies_sauvegarde.json`) |
+| `python3 fix_posters.py` | Renomme les affiches dont le nom ne correspond pas à `movies.json` (voir « Bon à savoir ») |
 
-### 4. Créer le site sur Netlify
+Chaque script qui modifie `movies.json` en fait d'abord une sauvegarde `.bak`.
 
-1. Sur https://app.netlify.com : **Add new site** → **Import an existing project** →
-   connectez votre dépôt GitHub `cineclub`.
-2. Netlify détecte automatiquement `netlify.toml` (dossier public = `public`, fonctions =
-   `netlify/functions`) — vous n'avez normalement rien à changer dans les réglages de build.
-3. Avant de déployer, allez dans **Site configuration → Environment variables** et ajoutez :
-   - `TURSO_DATABASE_URL` : la même URL qu'à l'étape 1
-   - `TURSO_AUTH_TOKEN` : le même jeton qu'à l'étape 1
-   - `JWT_SECRET` : une longue phrase secrète inventée (sécurise les connexions)
-   - `REGISTER_CODE` : le code que vous donnerez à vos ~7 proches pour créer un compte
-     (changez-le, ne gardez pas la valeur par défaut)
-4. Cliquez sur **Deploy site**. Après une ou deux minutes, Netlify vous donne un lien du type
-   `https://nom-au-hasard.netlify.app` — c'est le lien à partager. Vous pouvez le renommer
-   (plus lisible) dans **Site configuration → Change site name**.
+## Voir le site en local avant de publier
 
-C'est tout : la fonction se charge d'installer ses propres dépendances (`@libsql/client`,
-`express`, etc. listées dans `netlify/functions/package.json`) automatiquement au déploiement.
-
-### Tester en local avant de publier (optionnel)
-
-Avec la CLI Netlify (`npm install -g netlify-cli`), depuis la racine du projet :
+Le site charge `movies.json` avec `fetch`, ce qui ne marche pas en ouvrant `index.html` d'un double-clic.
+Il faut un petit serveur local :
 
 ```bash
-netlify dev
+cd film-stocker/public
+python3 -m http.server 8001
 ```
 
-en ayant au préalable créé un fichier `.env` à la racine avec `TURSO_DATABASE_URL`,
-`TURSO_AUTH_TOKEN`, `JWT_SECRET`, `REGISTER_CODE`, et `COOKIE_SECURE=false` (uniquement pour
-ce mode local, à ne pas mettre sur Netlify).
+Puis ouvre http://localhost:8001 (`Cmd+Shift+R` pour forcer le rechargement). `Ctrl+C` arrête le serveur.
 
-## Alternative : lancer la version "tout-en-un" en local (dossier `server/`)
+## Publier
 
-Pratique pour bidouiller vite fait sans toucher à Turso :
+Le site est relié à un dépôt GitHub, et Netlify republie tout seul à chaque envoi sur la branche `main`
+(`netlify.toml` indique de publier le dossier `public/`, sans étape de build ni variable d'environnement).
 
 ```bash
-cd server
-npm install
-npm start
+cd film-stocker
+git status
+git add public/data/movies.json public/js/movies.js   # les fichiers modifiés, par leur nom
+git commit -m "Description du changement"
+git pull --no-rebase --no-edit
+git push
 ```
 
-Puis ouvrez http://localhost:3000 — les films sont importés automatiquement dans un fichier
-SQLite local au premier lancement. Cette version peut aussi être publiée sur Render ou
-Railway si vous changez d'avis sur Netlify (voir les instructions données précédemment).
+Si le dépôt appartient à un autre compte GitHub que celui enregistré sur le Mac, indique le bon compte
+dans l'adresse : `git remote set-url origin https://NOM_DU_COMPTE@github.com/NOM_DU_COMPTE/film-stocker.git`.
 
-## Créer un compte
+## Bon à savoir
 
-Pour garder le site privé, la création de compte demande un "code d'invitation".
-Par défaut c'est `cineclub2026` — **changez-le** via la variable d'environnement
-`REGISTER_CODE` (voir plus bas), et donnez le nouveau code seulement aux ~7 personnes
-concernées.
-
-## Déployer le dossier `server/` à la place de Netlify (Render / Railway)
-
-Ces options utilisent la version "tout-en-un" (`server/`) avec sa propre base SQLite en
-fichier — pas besoin de Turso dans ce cas, mais pas compatible avec Netlify.
-
-### Option A — Render (recommandé pour cette version, gratuit)
-
-1. Créez un compte sur https://render.com et un dépôt Git (GitHub, GitLab…) avec ce projet.
-   (Sur github.com : "New repository", puis suivez les instructions pour pousser ce dossier.)
-2. Sur Render : **New +** → **Web Service** → connectez votre dépôt.
-3. Configurez :
-   - **Root Directory** : `server`
-   - **Build Command** : `npm install`
-   - **Start Command** : `npm start`
-   - **Instance Type** : Free
-4. Dans l'onglet **Environment**, ajoutez ces variables :
-   - `JWT_SECRET` : une longue phrase secrète aléatoire (obligatoire, sert à sécuriser les connexions)
-   - `REGISTER_CODE` : le code d'invitation que vous donnerez à vos proches
-5. **Important pour ne pas perdre les données** : dans l'onglet **Disks**, ajoutez un disque
-   persistant (1 Go suffit largement), monté sur `/opt/render/project/src/data`, et ajoutez
-   la variable d'environnement `DB_PATH=/opt/render/project/src/data/cineclub.db`.
-   Sans ça, la base (les comptes, les "vus", les notes) est effacée à chaque redéploiement.
-6. Cliquez sur **Create Web Service**. Au bout de quelques minutes, Render vous donne un lien
-   du type `https://cineclub-xxxx.onrender.com` — c'est le lien à partager.
-
-Note sur le plan gratuit de Render : le service "s'endort" après 15 minutes sans visite, et met
-~30 secondes à se réveiller au prochain visiteur. Pour un usage entre amis c'est généralement
-acceptable ; sinon un plan payant à quelques dollars/mois supprime ce délai.
-
-### Option B — Railway.app
-
-Fonctionne aussi très bien et est légèrement plus simple pour le disque persistant :
-1. https://railway.app → **New Project** → **Deploy from GitHub repo**.
-2. Réglez le **Root Directory** sur `server`, la commande de démarrage `npm start`.
-3. Ajoutez un **Volume** monté sur `/app/data`, avec `DB_PATH=/app/data/cineclub.db`.
-4. Ajoutez les variables `JWT_SECRET` et `REGISTER_CODE`.
-5. Railway génère un lien public `*.up.railway.app` (un petit crédit gratuit mensuel est offert,
-   au-delà c'est payant à l'usage — généralement quelques centimes par mois pour ce site).
-
-### Option C — Un petit VPS (si vous en avez déjà un)
-
-Copiez le dossier `server/` et `public/` sur le serveur, `npm install`, puis lancez le
-serveur derrière un gestionnaire de process comme `pm2` (`pm2 start index.js`) et un reverse
-proxy Nginx si vous voulez un nom de domaine et du https.
-
-## Variables d'environnement
-
-**Pour Netlify (fonction dans `netlify/functions/`) :**
-
-| Variable              | Rôle                                                          | Par défaut                  |
-|-----------------------|----------------------------------------------------------------|------------------------------|
-| `TURSO_DATABASE_URL`  | URL de votre base Turso                                        | *(obligatoire)*              |
-| `TURSO_AUTH_TOKEN`    | Jeton d'authentification Turso                                 | *(obligatoire)*              |
-| `JWT_SECRET`          | Clé secrète pour signer les connexions — **à changer**         | `change-moi-en-production-stp` |
-| `REGISTER_CODE`       | Code demandé pour créer un compte                              | `cineclub2026`               |
-| `COOKIE_SECURE`       | Mettre à `false` uniquement en local (`netlify dev`)           | `true`                       |
-
-**Pour la version `server/` (Render / Railway / VPS) :**
-
-| Variable         | Rôle                                                          | Par défaut                  |
-|------------------|----------------------------------------------------------------|------------------------------|
-| `PORT`           | Port d'écoute                                                  | `3000`                       |
-| `JWT_SECRET`     | Clé secrète pour signer les connexions — **à changer en prod** | `change-moi-en-production-stp` |
-| `REGISTER_CODE`  | Code demandé pour créer un compte                              | `cineclub2026`               |
-| `DB_PATH`        | Emplacement du fichier de base SQLite                          | `server/data/cineclub.db`    |
-
-## Pour continuer à développer le site (prochaines étapes possibles)
-
-- Ajouter la possibilité de modifier/supprimer un film déjà en collection depuis la fiche.
-- Uploader une image directement au lieu de coller un lien (nécessite un espace de stockage
-  fichier persistant, ex. Cloudinary gratuit).
-- Voir qui d'autre a vu / noté un film (actuellement seule la moyenne du groupe est affichée).
-- Un mode "à voir plus tard" (liste d'envie) en plus de "vu".
+- **Cache des visiteurs** : `index.html` charge `style.css?v=7` et `movies.js?v=7`. Quand tu modifies
+  l'un de ces deux fichiers, augmente le numéro (`?v=8`…) dans `index.html` pour que tout le monde
+  reçoive la nouvelle version.
+- **Noms d'affiches** : Netlify distingue les majuscules, pas ton Mac. Le nom du fichier dans
+  `public/img/posters/` doit être exactement celui écrit dans `image_url` (majuscules et accents compris),
+  et ne doit pas contenir de `%20`. En cas de doute : `python3 fix_posters.py`.
+- **Sauvegardes publiées** : les fichiers `.bak` de `public/data/` sont publiés avec le site, et
+  alourdissent le dépôt. Une fois le résultat d'un script vérifié, supprime-les.
+- **JSON** : une virgule en trop ou oubliée dans `movies.json` empêche tout le catalogue de s'afficher.
+  Vérifie toujours avec `python3 -m json.tool` avant d'envoyer.
