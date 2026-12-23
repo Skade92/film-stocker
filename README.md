@@ -52,6 +52,9 @@ Elle affiche le site depuis le dossier `film-stocker` du Mac, avec en plus :
 - **✎ Modifier** (sur une fiche) : titre, durée, type, catégories, bande-annonce, synopsis, plateformes, surnoms communs, allure du boîtier.
 - **Push** : montre d'abord les films ajoutés, modifiés ou supprimés (avec ce qui manque sur les fiches),
   permet de les voir, puis envoie sur GitHub après confirmation.
+- **🧹 Ménage** (app seulement) : affiches douteuses (image différente de celles de TMDB, ou deux fiches sur le
+  même film TMDB), fiches sans bande-annonce et DVD sans description de boîtier, avec correction sur place.
+  Ce qui a déjà été vérifié est gardé dans `~/.cineclub-menage.json`.
 - **🛠 Admin** : voir « Panneau admin ».
 
 Les ajouts et modifications écrivent dans `public/data/movies.json` et `public/img/posters/` : ils ne sont
