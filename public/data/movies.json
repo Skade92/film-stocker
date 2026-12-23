@@ -9126,41 +9126,36 @@
   },
   {
     "name": "Diego - Au secours du gorfou macaroni",
-    "length": "24min",
+    "length": "25min",
     "type": "Dessin Animé",
-    "genre": "Enfantin / Animation / Aventure",
+    "genre": "Animation / Enfantin / Action / Aventure",
     "platforms": [
       "disque dur"
     ],
     "id": 160,
-    "image_url": "/img/posters/Diego_Au_secours_du_gorfou_macaroni.png",
+    "image_url": "/img/posters/Diego_Au_secours_du_gorfou_macaroni_p7Y6IPzPRkZ4oHU0D8DOIIis70a.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=wOZPMjY8z1o",
-    "intrigue": "Diego se rend en Antarctique pour sauver un manchot en détresse.",
-    "tmdb_id": 1571404,
-    "tmdb_media": "movie",
+    "intrigue": "Vas-y Diego, vas-y! est une série télévisée pour enfants créée par Chris Gifferd et Valerie Walsh, et est un spin-off de Dora l'exploratrice. L'émission a été créée le 6 septembre 2005 et s'est terminée le 16 septembre 2011 sur Nickelodeon. Il a également été diffusé dans le cadre du bloc Nick Jr. sur CBS du 17 septembre 2005 au 9 septembre 2006. Le 20 décembre 2006, Nick Jr. a annoncé qu'il avait commandé vingt nouveaux épisodes en cours de production. Depuis avril 2008, l'émission est doublée en espagnol et diffusée aux États-Unis sur Univision dans le cadre de leur bloc Planeta U.",
+    "tmdb_id": 1647,
+    "tmdb_media": "tv",
     "cast": [
       {
-        "a": "Sofian Ribes",
-        "c": "",
-        "p": "/yn2HESWZEp5mKxLjJkk5VpwW98F.jpg"
+        "a": "Jake T. Austin",
+        "c": "Diego",
+        "p": "/tRqrikX123Z01WRKwAEmURcSV7V.jpg"
       },
       {
-        "a": "Malou Khebizi",
-        "c": "",
-        "p": "/u7dub7ED4vJ35ZZj84HFoS8Cwk5.jpg"
+        "a": "Rosie Perez",
+        "c": "Click",
+        "p": "/g6iJNyIhVDY5NxZU1jbKMjPnNYf.jpg"
       },
       {
-        "a": "David Ayala",
-        "c": "",
-        "p": "/g1FlhpnXANAvr80osb0rpazI5V6.jpg"
-      },
-      {
-        "a": "Darya Sheizaf",
-        "c": "",
+        "a": "Jose Zelaya",
+        "c": "Bobo Brothers",
         "p": ""
       }
     ],
-    "title_en": "Diego",
+    "title_en": "Go, Diego, Go!",
     "tmdb_verifie": true
   },
   {
@@ -10059,60 +10054,60 @@
   },
   {
     "name": "Éclipse Totale",
-    "length": "1h51min",
+    "length": "1h43min",
     "type": "Film",
-    "genre": "Drame / Biopic",
+    "genre": "Drame / Romance",
     "platforms": [
       "DVD"
     ],
     "id": 177,
-    "image_url": "/img/posters/Eclipse.png",
-    "trailer_url": "https://www.youtube.com/watch?v=bxk6z5zoutg",
-    "intrigue": "Bella doit choisir définitivement entre Edward et Jacob alors qu'une armée de nouveau-nés vampires menace Forks.",
-    "tmdb_id": 24021,
+    "image_url": "/img/posters/Eclipse_Totale_xsOk0NkUFZDZoeeQdX9QAXJAq6w.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=HiWL7DmU0_4",
+    "intrigue": "Septembre 1871. Arthur Rimbaud, jeune poète surdoué de 17 ans, quitte ses Ardennes natales pour Paris. Sur le quai de la gare de l'Est l'attend Paul Verlaine, l'une des figures de proue du Parnasse contemporain, un nouveau mouvement littéraire. Verlaine emmène Rimbaud chez lui, c'est-à-dire chez ses beaux-parents, les très respectables Mauté de Fleurville. Verlaine présente le jeune prodige de Charleville à ses amis du «Cercle des vilains bonhommes». Bientôt, la passion flambe entre les deux poètes. Verlaine change. Il multiplie les excentricités, sombre dans l'alcool et délaisse son travail de bureau...",
+    "tmdb_id": 36834,
     "tmdb_media": "movie",
     "tmdb_verifie": true,
-    "title_en": "The Twilight Saga: Eclipse",
+    "title_en": "Total Eclipse",
     "cast": [
       {
-        "a": "Kristen Stewart",
-        "c": "Bella Swan",
-        "p": "/ryhCjTGqS6G6OprbR0qUEH355lA.jpg"
+        "a": "Leonardo DiCaprio",
+        "c": "Arthur Rimbaud",
+        "p": "/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
       },
       {
-        "a": "Robert Pattinson",
-        "c": "Edward Cullen",
-        "p": "/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
+        "a": "David Thewlis",
+        "c": "Paul Verlaine",
+        "p": "/gJqz8h5AKaVvOLS0hm5Vdvel6JB.jpg"
       },
       {
-        "a": "Taylor Lautner",
-        "c": "Jacob Black",
-        "p": "/xyRXoKM7UQdijwmjpiCcLGPzcc7.jpg"
+        "a": "Romane Bohringer",
+        "c": "Mathilde Maute",
+        "p": "/xijSy3jkjSQlbN2XfD12q7OWPPR.jpg"
       },
       {
-        "a": "Bryce Dallas Howard",
-        "c": "Victoria",
-        "p": "/6yhDkPXythZavS6Wk57XQ2sg5AW.jpg"
+        "a": "Dominique Blanc",
+        "c": "Isabelle Rimbaud",
+        "p": "/yxy0yaSu7Zk7gecvjRJ55TBTze8.jpg"
       },
       {
-        "a": "Dakota Fanning",
-        "c": "Jane",
-        "p": "/hwcO08SVWkelfvgfIa5HsTMxsK8.jpg"
+        "a": "Nita Klein",
+        "c": "Rimbaud's Mother",
+        "p": ""
       },
       {
-        "a": "Billy Burke",
-        "c": "Charlie Swan",
-        "p": "/AoyN5a1TNRa4OCeylcXusQM1bD4.jpg"
+        "a": "Félicie Pasotti",
+        "c": "Isabelle, as a child",
+        "p": ""
       },
       {
-        "a": "Peter Facinelli",
-        "c": "Dr. Carlisle Cullen",
-        "p": "/mmha3A5INmromiCsN8FBSLScVpZ.jpg"
+        "a": "James Thierrée",
+        "c": "Frederic",
+        "p": "/reqkGvYZFwhhKtbZ5h6ODN9WTU3.jpg"
       },
       {
-        "a": "Elizabeth Reaser",
-        "c": "Esme Cullen",
-        "p": "/gYzfVDwWI6A955MEtX1ZqfZIuN2.jpg"
+        "a": "Emmanuelle Oppo",
+        "c": "Vitalie",
+        "p": ""
       }
     ]
   },
