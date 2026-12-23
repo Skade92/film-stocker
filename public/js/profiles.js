@@ -1,4 +1,4 @@
-// profiles.js — comptes sans mot de passe : épingles, étoiles, notes perso
+// profiles.js — comptes sans mot de passe : épingles, étoiles, notes perso, surnoms perso
 (() => {
   const NAMES = ['Clovis', 'Thais', 'Arthus', 'Isaure', 'Alix', 'Julie', 'Jean-Philippe'];
   const app = document.querySelector('script[data-token]'); // présent seulement dans l'app Mac
@@ -24,12 +24,20 @@
     : `<span class="pfp">${escapeHtml((label(id) || '?').slice(0, 1).toUpperCase())}</span>`;
   const load = async () => (known = (await call()).profiles);
   window.family = { load, label, avatar };
+  // Surnoms perso du compte choisi : la recherche (movies.js) les ajoute aux surnoms communs
+  window.myNicks = m => (known[me] && known[me].nicks && known[me].nicks[keyOf(m)]) || [];
+  const nicksChanged = () => document.dispatchEvent(new Event('nicks'));
   const stars = n => '★'.repeat(n) + '☆'.repeat(5 - n);
 
   document.head.insertAdjacentHTML('beforeend', `<style>
     .pfp{display:inline-block;width:28px;height:28px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:6px;background:var(--line);text-align:center;line-height:28px;font-weight:700}
     #account .who .pfp{display:block;width:48px;height:48px;line-height:48px;margin:0 auto 4px}
     #account label{display:block;margin:10px 0}
+    .modal__mine .chip{margin:0 6px 6px 0}
+    .modal__mine .nick-add{display:flex;gap:8px;margin:4px 0}
+    .modal__mine .nick-add input{flex:1;min-width:0;padding:8px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;font:inherit}
+    .modal__mine .nick-saga label{display:flex;align-items:center;gap:8px;margin:6px 0}
+    .modal__mine .nick-saga input{width:auto;margin:0}
     #account-btn{position:fixed;left:16px;bottom:16px;z-index:40;background:var(--bg-raised);box-shadow:0 4px 18px #000a}
     #account{width:min(900px,94vw);max-height:86vh;background:var(--bg-raised);color:var(--text);border:1px solid var(--line);border-radius:14px;padding:20px}
     #account .who{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
@@ -114,7 +122,7 @@
     dialog.querySelector('[data-back]').onclick = () => show(me);
   }
   document.getElementById('account-btn').onclick = () => show(me);
-  if (me) load().then(button).catch(() => {});
+  if (me) load().then(() => { button(); nicksChanged(); }).catch(() => {});
 
   async function mount(movie) {
     const film = keyOf(movie);
@@ -150,6 +158,74 @@
       s.onclick = () => { const n = Number(s.dataset.n) === rating ? 0 : Number(s.dataset.n); save({ rating: n }, () => { rating = n; }); };
     });
     box.querySelector('.save').onclick = () => save({ note: box.querySelector('textarea').value }, () => {});
+    paint();
+    mountNicks(box, movie);
+  }
+
+  // « Mes surnoms » : ajout et suppression, avec proposition pour le reste de la saga
+  function mountNicks(box, movie) {
+    const zone = document.createElement('div');
+    zone.innerHTML = `<p class="modal__section-title">Mes surnoms (visibles par moi seulement)</p><div class="nick-list"></div>
+      <form class="nick-add"><input maxlength="40" placeholder="Un surnom pour le retrouver" aria-label="Nouveau surnom"><button class="btn">Ajouter</button></form>
+      <div class="nick-saga"></div><p class="nick-status" role="status"></p>`;
+    box.appendChild(zone);
+    const $ = s => zone.querySelector(s);
+    const status = t => { $('.nick-status').textContent = t; };
+    const has = (list, nick) => list.some(n => normalizeTitle(n) === normalizeTitle(nick));
+
+    const paint = () => {
+      $('.nick-list').replaceChildren(...myNicks(movie).map(nick => {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'btn chip';
+        chip.textContent = nick + ' ✕';
+        chip.setAttribute('aria-label', 'Supprimer le surnom ' + nick);
+        chip.onclick = () => ask(nick, true);
+        return chip;
+      }));
+    };
+    const save = async (films, nick, remove) => {
+      status('Enregistrement…');
+      try {
+        await call({ films: films.map(keyOf), nick, remove });
+        await load();
+        $('.nick-saga').innerHTML = '';
+        $('input').value = '';
+        paint();
+        nicksChanged();
+        status(`« ${nick} » ${remove ? 'retiré' : 'ajouté'}${films.length > 1 ? ` (${films.length} films)` : ''}.`);
+      } catch (e) { status(e.message); }
+    };
+    function ask(nick, remove) {
+      // ajout : les films qui n'ont pas ce surnom ; suppression : ceux où je l'ai mis
+      const concerned = m => remove ? has(myNicks(m), nick) : !has([...(m.nicknames || []), ...myNicks(m)], nick);
+      const here = concerned(movie) ? [movie] : [];
+      const others = getRelatedMovies(movie).filter(m => m.id > 0 && concerned(m));
+      $('.nick-saga').innerHTML = '';
+      status('');
+      if (!others.length) {
+        if (here.length) save(here, nick, remove);
+        else status('Ce film a déjà ce surnom.');
+        return;
+      }
+      $('.nick-saga').innerHTML = `<p>${remove ? 'Retirer' : 'Ajouter'} « ${escapeHtml(nick)} » ${remove ? 'de' : 'à'} ces films de la saga aussi ?</p>
+        ${others.map(m => `<label><input type="checkbox" value="${m.id}" checked> ${escapeHtml(m.name)}</label>`).join('')}
+        <button type="button" class="btn btn-gold" data-a="yes">Valider avec les films cochés</button>
+        ${here.length ? '<button type="button" class="btn" data-a="one">Seulement ce film</button>' : ''}
+        <button type="button" class="btn" data-a="back">Annuler</button>`;
+      const on = (a, fn) => { const b = $(`[data-a="${a}"]`); if (b) b.onclick = fn; };
+      on('yes', () => {
+        const films = [...here, ...others.filter(m => $(`.nick-saga input[value="${m.id}"]`).checked)];
+        if (films.length) save(films, nick, remove); else status('Aucun film coché.');
+      });
+      on('one', () => save(here, nick, remove));
+      on('back', () => { $('.nick-saga').innerHTML = ''; });
+    }
+    $('form').onsubmit = e => {
+      e.preventDefault();
+      const nick = $('input').value.trim();
+      if (normalizeTitle(nick)) ask(nick, false); else status('Écris un surnom avec des lettres ou des chiffres.');
+    };
     paint();
   }
 

@@ -108,7 +108,7 @@ function normalizeTitle(str) {
 
 // Titres sous lesquels on peut retrouver un film : français, anglais (title_en), titre d'origine (title_orig)
 function searchableTitles(m) {
-  return [m.name, m.title_en, m.title_orig, ...(m.nicknames || [])].filter(Boolean).map(normalizeTitle);
+  return [m.name, m.title_en, m.title_orig, ...(m.nicknames || []), ...(window.myNicks ? myNicks(m) : [])].filter(Boolean).map(normalizeTitle);
 }
 
 // ---------- Durée (curseur « durée maximum ») ----------

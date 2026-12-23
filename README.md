@@ -3,9 +3,14 @@
 Un petit site pour parcourir une collection de films, séries et dessins animés (DVD + disque dur) :
 environ 690 titres avec affiche, durée, genres, résumé, bande-annonce et distribution.
 
-C'est un site **100 % statique** : du HTML, du CSS et du JavaScript, sans serveur, sans base de
-données et sans comptes. Toutes les données sont dans un seul fichier, `public/data/movies.json`,
-et le site est publié sur Netlify à chaque envoi sur GitHub.
+> **À tenir à jour :** à chaque changement du projet (fonctionnalité ajoutée, modifiée ou retirée,
+> fichier créé, déplacé ou supprimé), mettre ce README à jour dans la même mise à jour.
+> Cela vaut aussi pour un assistant IA à qui on confie le projet.
+
+Le site est fait de HTML, CSS et JavaScript, sans étape de build. Les fiches des films sont dans
+`public/data/movies.json`. Les comptes, les commentaires et les filmographies passent par des fonctions
+Netlify (dossier `netlify/`). Le site est publié sur Netlify à chaque envoi sur GitHub.
+Il existe aussi en app Mac, qui ajoute la gestion de la collection (voir « L'app Mac »).
 
 ## Ce que fait le site
 
@@ -22,27 +27,75 @@ et le site est publié sur Netlify à chaque envoi sur GitHub.
 - **Pages acteur** : un clic sur un acteur de la distribution affiche ses autres films de la collection.
   Le bouton « Ses plus gros films » liste jusqu'à 40 de ses films (les plus notés sur TMDB),
   avec « NON POSSÉDÉ » sur ceux qui manquent ; chaque carte ouvre sa fiche.
-- **Surnoms** : la recherche trouve aussi les films par leurs surnoms (« batman » → *The Dark Knight*).
-  Ils ne s'affichent pas ; on les gère dans l'app, bouton « ✎ Modifier » d'une fiche.
-  Quand tu ajoutes un surnom à un film d'une saga, l'app propose de l'ajouter aussi aux autres. De même quand tu en supprimes un.
+- **Durée maximum** (curseur), **tri** par nom, **Réinitialiser les filtres**. La recherche et les filtres
+  restent dans l'adresse de la page (rechargement, partage).
+- **Sur téléphone** : glisser à gauche ou à droite change de fiche ; le site peut s'ajouter à l'écran d'accueil.
+- **Sagas** : numéro du film (« film 3 sur 8 »), durée totale, et bouton « Afficher les manquants »
+  qui montre les films non possédés.
+- **Comptes, commentaires** : voir les sections plus bas.
+
+## Surnoms
+
+La recherche trouve aussi les films par leurs surnoms (« batman » → *The Dark Knight*). Il y en a deux sortes :
+
+| | Communs | Personnels |
+|---|---|---|
+| Pour qui | tout le monde | seulement le compte qui les a ajoutés |
+| Où les gérer | app Mac : fiche → « ✎ Modifier » (ou à l'ajout d'un film) | site ou app : fiche → « Mes surnoms », avec un compte choisi |
+| Enregistrés dans | `movies.json` (champ `nicknames`) | le compte, sur Netlify |
+| Visibles pour les autres après | un Push | jamais (visibles immédiatement pour soi) |
+
+Les surnoms communs ne s'affichent pas sur le site. Quand un film fait partie d'une saga, l'ajout **et**
+la suppression d'un surnom proposent de faire pareil sur les autres films de la saga, au choix.
+Un compte ne peut pas retirer un surnom commun.
+
+## L'app Mac
+
+Elle affiche le site depuis le dossier `film-stocker` du Mac, avec en plus :
+
+- **+ Ajouter un film** : recherche sur TMDB ; titre anglais, durée, type, catégories, synopsis, cast,
+  affiche et bande-annonce sont remplis tout seuls. On corrige si besoin, on coche où est le film, puis on ajoute.
+  Si le film est déjà là, seule la nouvelle plateforme est ajoutée.
+- **✎ Modifier** (sur une fiche) : titre, durée, type, catégories, bande-annonce, synopsis, plateformes, surnoms communs.
+- **Push** : montre d'abord les films ajoutés, modifiés ou supprimés (avec ce qui manque sur les fiches),
+  permet de les voir, puis envoie sur GitHub après confirmation.
+- **🛠 Admin** : voir « Panneau admin ».
+
+Les ajouts et modifications écrivent dans `public/data/movies.json` et `public/img/posters/` : ils ne sont
+en ligne qu'après un **Push**. La clé TMDB, l'adresse du site et le compte choisi sont gardés dans
+`~/.cineclub.json`, hors du dépôt. Pour (re)construire l'app : `bash app/installer.command`
+(elle arrive dans `~/Applications`). Le dossier `app/` reste sur le Mac, il n'est pas dans Git.
 
 ## Structure du projet
 
 ```
 film-stocker/
   public/                      → le site (c'est ce dossier qui est publié)
-    index.html                 → la page d'accueil, avec tous les filtres
-    dvd.html, diskdur.html     → anciennes pages, plus liées depuis le site (peuvent être supprimées)
+    index.html                 → la page, les filtres et « Surprends-moi »
     css/style.css              → le style
-    js/movies.js               → toute la logique : chargement, recherche, filtres, fiche, acteurs
+    js/movies.js               → chargement, recherche, filtres, fiche, acteurs
+    js/sagas.js                → liste des sagas, numéros, films manquants
+    js/comments.js             → commentaires et correcteur d'orthographe
+    js/profiles.js             → comptes : épingles, étoiles, notes, surnoms perso, réglages
     js/nav.js                  → la barre du haut
-    data/movies.json           → LES DONNÉES : un objet par film
-    img/posters/               → les affiches (un fichier .png par film)
-  scripts/                     → scripts Node qui complètent movies.json via TMDB (voir plus bas)
-  check_trailers.py            → repère les bandes-annonces payantes ou illisibles
-  fix_trailers.py              → les remplace automatiquement
-  fix_posters.py               → répare les noms de fichiers d'affiches
-  netlify.toml                 → dit à Netlify de publier le dossier public/
+    data/movies.json           → LES DONNÉES : un objet par film possédé
+    data/manquants.json        → fiches des films de saga non possédés (clé « Saga|numéro »)
+    img/posters/, img/icons/   → affiches et icônes
+    manifest.webmanifest       → icône et nom sur l'écran d'accueil du téléphone
+  netlify/
+    functions/profils.mjs      → comptes
+    functions/commentaires.mjs → commentaires
+    functions/admin.mjs        → panneau admin
+    functions/tmdb.mjs         → filmographies et fiches non possédées
+    shared/guard.mjs           → IP bannies et journal d'activité
+  app/                         → l'app Mac (pas dans Git)
+    app.py                     → petit serveur local, TMDB, écriture de movies.json, Push
+    add.js                     → boutons et fenêtres propres à l'app
+    installer.command          → construit CineClub.app
+  scripts/                     → complètent movies.json (voir plus bas)
+  check_trailers.py, fix_trailers.py, fix_posters.py → outils bandes-annonces et affiches
+  maj.sh                       → applique une mise à jour livrée en zip
+  netlify.toml, package.json   → réglages de publication
 ```
 
 ## Les données : `public/data/movies.json`
@@ -86,7 +139,9 @@ Une liste d'objets, un par film. Exemple :
 Les films sont regroupés en « sagas » d'après leur nom (par exemple *Harry Potter 1*, *Harry Potter 2*…),
 pour la rubrique « Dans la même saga ».
 
-## Ajouter un film
+## Ajouter un film à la main
+
+Le plus simple est le bouton « + » de l'app. Sinon :
 
 1. Ajoute l'affiche dans `public/img/posters/` (par exemple `Nom du film.png`).
 2. Ajoute un objet dans `public/data/movies.json` avec au minimum `name`, `length`, `type`, `genre`,
@@ -114,6 +169,9 @@ TMDB_API_KEY=ton_jeton node scripts/NOM_DU_SCRIPT.mjs
 | `scripts/verify-tmdb-ids.mjs` | **À lancer en premier.** Vérifie que chaque `tmdb_id` est bien le bon film (titre français + durée), corrige ce qui est sûr et liste le reste dans `scripts/titres-a-verifier.json` (avec les candidats). `--simulation` n'écrit rien, `--force` revérifie tout. Les films validés reçoivent `"tmdb_verifie": true` |
 | `scripts/fetch-english-titles.mjs` | Ajoute `title_en` / `title_orig` pour la recherche en anglais ; ignore les films déjà faits (`--force` pour tout refaire) ; refuse les films dont l'id ne colle pas ; les films sans `tmdb_id` vont dans `scripts/titres-a-verifier.json` |
 
+`scripts/tmdb-check.mjs` contient les fonctions communes à ces scripts, et `scripts/surnoms.py` a posé les
+surnoms communs de départ (à ne pas relancer : il remettrait ceux supprimés).
+
 Les scripts Python (sans clé, depuis `film-stocker/`) :
 
 | Script | Ce qu'il fait |
@@ -131,7 +189,7 @@ Il n'est pas destiné aux amis ni à des personnes extérieures : ne partagez pa
 
 ## Panneau admin (app Mac uniquement)
 
-Bouton « 🛠 Admin » : activité récente (commentaires, épingles, notes), tri par type et par personne, suppression d'un
+Bouton « 🛠 Admin » : activité récente (commentaires, épingles, notes, surnoms), tri par type et par personne, suppression d'un
 commentaire ou de tous ceux d'une IP, bannissement et débannissement, fermeture des nouveaux commentaires,
 surnoms pour les IP (onglet « IP et bannis ») et « Historique » : annuler une suppression ou un bannissement, ou l'effacer
 définitivement.
@@ -142,7 +200,7 @@ Les adresses IP des auteurs sont enregistrées et visibles seulement dans ce pan
 
 Bouton « 👤 Compte » en bas à gauche : Clovis, Thais, Arthus, Isaure, Alix, Julie, Jean-Philippe, sans mot de passe.
 Le choix est retenu sur l'appareil. Avec un compte : épingler (« À voir »), noter sur 5, écrire des notes perso et signer
-les commentaires (sans compte : « Anonyme »). On peut voir les épingles et les étoiles des autres ; les notes perso
+les commentaires (sans compte : « Anonyme »), ajouter des surnoms perso (voir « Surnoms »). On peut voir les épingles et les étoiles des autres ; les notes perso
 seulement si la personne l'autorise. « ⚙️ Réglages » : nom affiché, photo de profil, et qui peut voir tes étoiles, tes épingles et tes notes perso
 (enregistré dans le compte). Sans mot de passe, n'importe qui peut choisir n'importe quel compte : ce n'est pas
 un vrai secret. Données sur Netlify (`netlify/functions/profils.mjs`) ; la liste des prénoms est dans ce fichier
@@ -191,7 +249,8 @@ Puis ouvre http://localhost:8001 (`Cmd+Shift+R` pour forcer le rechargement). `C
 ## Publier
 
 Le site est relié à un dépôt GitHub, et Netlify republie tout seul à chaque envoi sur la branche `main`
-(`netlify.toml` indique de publier le dossier `public/`, sans étape de build ni variable d'environnement).
+(`netlify.toml` indique de publier le dossier `public/`, sans étape de build ; seule la variable `TMDB_API_KEY`
+est à régler sur Netlify).
 
 ```bash
 cd film-stocker
@@ -207,9 +266,8 @@ dans l'adresse : `git remote set-url origin https://NOM_DU_COMPTE@github.com/NOM
 
 ## Bon à savoir
 
-- **Cache des visiteurs** : `index.html` charge `style.css?v=7` et `movies.js?v=7`. Quand tu modifies
-  l'un de ces deux fichiers, augmente le numéro (`?v=8`…) dans `index.html` pour que tout le monde
-  reçoive la nouvelle version.
+- **Cache des visiteurs** : `index.html` charge les fichiers avec un numéro (`movies.js?v=11`…). Quand tu
+  modifies `style.css` ou un fichier de `js/`, augmente son numéro dans `index.html`.
 - **Noms d'affiches** : Netlify distingue les majuscules, pas ton Mac. Le nom du fichier dans
   `public/img/posters/` doit être exactement celui écrit dans `image_url` (majuscules et accents compris),
   et ne doit pas contenir de `%20`. En cas de doute : `python3 fix_posters.py`.
