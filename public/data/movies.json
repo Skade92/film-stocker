@@ -1711,17 +1711,17 @@
   },
   {
     "name": "Alvin et les chipmunks",
-    "length": "1h32min",
+    "length": "1h30min",
     "type": "Dessin Animé",
-    "genre": "Enfantin / Animation / Comédie",
+    "genre": "Comédie / Enfantin / Fantastique / Animation",
     "platforms": [
       "disque dur",
       "DVD"
     ],
     "id": 29,
-    "image_url": "/img/posters/Alvin%20et%20les%20chipmunks.png",
+    "image_url": "/img/posters/Alvin_et_les_chipmunks.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=fWhS66lX0s8",
-    "intrigue": "Trois écureuils doués pour le chant sont adoptés par un compositeur en difficulté qui les transforme en stars.",
+    "intrigue": "A l'approche de Noël, le sapin où vivent trois frères écureuils nommés Alvin, Simon et Théodore, est abattu et installé avec ses petits occupants dans le hall d'une maison de disques. Dave, chanteur-compositeur venu proposer une de ses chansons, repart sans le savoir avec dans son sac les trois joyeux rongeurs... Dave découvre rapidement que les trois écureuils ne sont pas seulement doués pour semer la panique chez lui, ils peuvent aussi parler et surtout faire de la musique ! Il leur compose alors une chanson. Le succès est immédiat, et Alvin et les Chipmunks deviennent des stars...",
     "tmdb_id": 6477,
     "tmdb_media": "movie",
     "cast": [
@@ -1747,17 +1747,17 @@
       },
       {
         "a": "Justin Long",
-        "c": "Alvin (voix)",
+        "c": "Alvin (voice)",
         "p": "/7TGXeHw4o86IBm6xknQotpludXK.jpg"
       },
       {
         "a": "Matthew Gray Gubler",
-        "c": "Simon (voix)",
+        "c": "Simon (voice)",
         "p": "/tHjIUjHFjl4Kzc4XQ7JSd1EHYSU.jpg"
       },
       {
         "a": "Jesse McCartney",
-        "c": "Theodore (voix)",
+        "c": "Theodore (voice)",
         "p": "/4Amtwnuh5eaGOMcl3NMHJXyRbrg.jpg"
       },
       {
@@ -3602,117 +3602,117 @@
   },
   {
     "name": "Babe",
-    "length": "1h31min",
+    "length": "1h36min",
     "type": "Film",
-    "genre": "Enfantin / Comédie / Aventure",
+    "genre": "Enfantin / Aventure / Comédie / Drame",
     "platforms": [
       "disque dur"
     ],
     "id": 61,
     "image_url": "/img/posters/Babe.png",
-    "trailer_url": "https://www.youtube.com/watch?v=xuvDvnJsmBE",
-    "intrigue": "Un cochonnet élevé par une chienne de berger rêve de devenir lui-même un chien de troupeau.",
-    "tmdb_id": 9598,
+    "trailer_url": "https://www.youtube.com/watch?v=ZsAAT6u6C2o",
+    "intrigue": "Après sa victoire triomphante au concours de chiens de berger, Babe vit des jours heureux à la ferme des Hoggett. Mais un jour il blesse accidentellement son fermier et l'exploitation se retrouve très vite à la merci des banquiers. Pour faire face, Mme Hoggett décide d'inscrire Babe à une nouvelle compétition qui aura lieu à la ville. Malheureusement au cours du voyage ils se retrouvent séparés et Babe, perdu au milieu d'une ville inhospitalière, trouve refuge auprès de nouveaux compagnons…",
+    "tmdb_id": 9447,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Christine Cavanaugh",
-        "c": "Babe (voix)",
-        "p": "/8fDGffuBfbMTRTALHpSQQvuzSuO.jpg"
-      },
-      {
-        "a": "Miriam Margolyes",
-        "c": "Fly (voix)",
-        "p": "/vsnCGCp0nhJTag56HP8XFhXnZo9.jpg"
-      },
-      {
-        "a": "Danny Mann",
-        "c": "Ferdinand (voix)",
-        "p": "/980QYqXIZCMn5Knx0vjROkw9vKo.jpg"
-      },
-      {
-        "a": "Hugo Weaving",
-        "c": "Rex (voix)",
-        "p": "/lSC8Et0PYi5zeQb3IpPkFje7hgR.jpg"
-      },
-      {
-        "a": "Miriam Flynn",
-        "c": "Maa (voix)",
-        "p": "/8o4nFOpCPrgJRhrUMHoouT1E9X3.jpg"
-      },
-      {
-        "a": "James Cromwell",
-        "c": "Farmer Hoggett",
-        "p": "/vpNQQbM5PtxsYmVm4oh79SGFyUK.jpg"
-      },
-      {
         "a": "Magda Szubanski",
-        "c": "Esme Hoggett",
+        "c": "Mrs. Esme Cordelia Hoggett",
         "p": "/fNb650TNqOBG6dSP9bLhoxxI9wA.jpg"
       },
       {
-        "a": "Russi Taylor",
-        "c": "Cat (voix)",
-        "p": "/r79GVF7LyBExJP7cRMob8QQZ6IU.jpg"
+        "a": "James Cromwell",
+        "c": "Farmer Arthur Hoggett",
+        "p": "/vpNQQbM5PtxsYmVm4oh79SGFyUK.jpg"
+      },
+      {
+        "a": "Mary Stein",
+        "c": "Miss Floom",
+        "p": "/fNbUgKyti0fyjbgZT0OuOKcZ444.jpg"
+      },
+      {
+        "a": "Mickey Rooney",
+        "c": "Fugly Floom, the Speechless Man in Hotel",
+        "p": "/eYuayEC3xhXQf3Z1Cy6AVMEcgZb.jpg"
+      },
+      {
+        "a": "E. G. Daily",
+        "c": "Babe (voice)",
+        "p": "/sWLXj0yvpMEsZTIsS1ReVQzGnwO.jpg"
+      },
+      {
+        "a": "Danny Mann",
+        "c": "Ferdinand / Tug / Additional Character Voices (voice)",
+        "p": "/980QYqXIZCMn5Knx0vjROkw9vKo.jpg"
+      },
+      {
+        "a": "Glenne Headly",
+        "c": "Zootie (voice)",
+        "p": "/ucndAdXmTfF6PfZx3tIMOOOOGcL.jpg"
+      },
+      {
+        "a": "Steven Wright",
+        "c": "Bob (voice)",
+        "p": "/9Q9buDjfm6uq0VE86MZ01o96lyG.jpg"
       }
     ],
-    "title_en": "Babe",
+    "title_en": "Babe: Pig in the City",
     "tmdb_verifie": true,
-    "annee": "1995"
+    "annee": "1998"
   },
   {
     "name": "Baby Boss",
     "length": "1h37min",
     "type": "Dessin Animé",
-    "genre": "Enfantin / Animation / Comédie",
+    "genre": "Animation / Comédie / Enfantin",
     "platforms": [
       "disque dur"
     ],
     "id": 62,
     "image_url": "/img/posters/Baby_Boss.png",
-    "trailer_url": "https://www.youtube.com/watch?v=932igAIz4I4",
+    "trailer_url": "https://www.youtube.com/watch?v=2DW8i9RZg00",
     "intrigue": "Un bébé en costume-cravate, véritable patron infiltré, s'allie à son grand frère pour déjouer un complot contre les bébés.",
     "tmdb_id": 295693,
     "tmdb_media": "movie",
     "cast": [
       {
         "a": "Miles Bakshi",
-        "c": "Tim (voix)",
+        "c": "Tim (voice)",
         "p": "/writlmLfEtdqhRwCuwMbmDi6qWu.jpg"
       },
       {
         "a": "Alec Baldwin",
-        "c": "Boss Baby (voix)",
+        "c": "Boss Baby (voice)",
         "p": "/hzKy7x574eeUS3wt1R3yvWBRpeR.jpg"
       },
       {
         "a": "Jimmy Kimmel",
-        "c": "Dad (voix)",
+        "c": "Dad (voice)",
         "p": "/nBe0ByVL5hpPUby6rlU6DELgJ8Z.jpg"
       },
       {
         "a": "Lisa Kudrow",
-        "c": "Mom (voix)",
+        "c": "Mom (voice)",
         "p": "/ziatnwJRiBJIcc8jlk6xoClhfOy.jpg"
       },
       {
         "a": "Steve Buscemi",
-        "c": "Francis Francis (voix)",
+        "c": "Francis Francis (voice)",
         "p": "/n0pZumkrcZrAPMoPq684RhYnjPV.jpg"
       },
       {
         "a": "Tobey Maguire",
-        "c": "Adult Tim (voix)",
+        "c": "Adult Tim / Narrator (voice)",
         "p": "/s6PwSvq6gC7PGEjIku69tPbvR8M.jpg"
       },
       {
         "a": "James McGrath",
-        "c": "Wizzie (voix)",
+        "c": "Wizzie / Elvis Impersonator (voice)",
         "p": "/kVLR3ii5zX0YcQzdB91xumTSTt6.jpg"
       },
       {
         "a": "Conrad Vernon",
-        "c": "Eugene (voix)",
+        "c": "Eugene (voice)",
         "p": "/2fhutx4eTBE6UR3eIRfYozKsUjk.jpg"
       }
     ],
@@ -3722,57 +3722,57 @@
   },
   {
     "name": "Baby boss 2",
-    "length": "1h47min",
+    "length": "1h40min",
     "type": "Dessin Animé",
-    "genre": "Enfantin / Animation / Comédie",
+    "genre": "Animation / Comédie / Aventure / Enfantin",
     "platforms": [
       "disque dur"
     ],
     "id": 63,
-    "image_url": "/img/posters/Baby_boss_2.png",
-    "trailer_url": "https://www.youtube.com/watch?v=1zzzx2WfpEQ",
+    "image_url": "/img/posters/Baby_boss_2.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=lQhxytDkqyw",
     "intrigue": "Le Baby Boss et son grand frère doivent faire équipe à nouveau pour affronter une nouvelle menace au sein de l'entreprise des bébés.",
     "tmdb_id": 459151,
     "tmdb_media": "movie",
     "cast": [
       {
         "a": "James Marsden",
-        "c": "Tim (voix)",
+        "c": "Tim (voice)",
         "p": "/gmM9kCBzMeSGmkVXJGAkm25i9pe.jpg"
       },
       {
         "a": "Alec Baldwin",
-        "c": "Boss Baby (Ted) (voix)",
+        "c": "Boss Baby (Ted) (voice)",
         "p": "/hzKy7x574eeUS3wt1R3yvWBRpeR.jpg"
       },
       {
         "a": "Amy Sedaris",
-        "c": "Tina (voix)",
+        "c": "Tina (voice)",
         "p": "/AjVjRYI1PaC11i4FqGSK1TkwOmq.jpg"
       },
       {
         "a": "Ariana Greenblatt",
-        "c": "Tabitha (voix)",
+        "c": "Tabitha (voice)",
         "p": "/uceWMFx07NSoSIEbkzXvKmQHdoN.jpg"
       },
       {
         "a": "Jeff Goldblum",
-        "c": "Dr. Armstrong (voix)",
+        "c": "Dr. Armstrong (voice)",
         "p": "/ceSmXnD0FUSTaq2WIrnZu9caL0t.jpg"
       },
       {
         "a": "Eva Longoria",
-        "c": "Carol (voix)",
+        "c": "Carol (voice)",
         "p": "/1u26GLWK1DE7gBugyI9P3OMFq4A.jpg"
       },
       {
         "a": "James McGrath",
-        "c": "Wizzie (voix)",
+        "c": "Wizzie (voice)",
         "p": "/kVLR3ii5zX0YcQzdB91xumTSTt6.jpg"
       },
       {
         "a": "Jimmy Kimmel",
-        "c": "Grandpa (Ted Sr.) (voix)",
+        "c": "Grandpa (Ted Sr.) (voice)",
         "p": "/nBe0ByVL5hpPUby6rlU6DELgJ8Z.jpg"
       }
     ],
@@ -6611,24 +6611,65 @@
   },
   {
     "name": "Cars 3",
-    "length": "1h42",
+    "length": "1h49min",
     "type": "Film",
-    "genre": "Animation / Aventure",
+    "genre": "Animation / Drame / Enfantin / Aventure / Comédie",
     "platforms": [
       "DVD"
     ],
     "id": 112,
-    "image_url": "/img/posters/Cars3.png",
-    "trailer_url": "https://www.youtube.com/watch?v=UPe4x4dhtIc",
-    "intrigue": "Dépassé par une nouvelle génération de bolides ultra-rapides, le légendaire Flash McQueen est soudainement mis sur la touche. Pour prouver qu'il a toujours sa place, il s'entraîne avec une jeune mécanicienne pleine d'idées.",
-    "tmdb_id": 424689,
+    "image_url": "/img/posters/Cars_3.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=yLzIsSsiv4U",
+    "intrigue": "Dépassé par une nouvelle génération de coureurs auto emmenés par l'arrogant Jackson Storm, le légendaire Flash McQueen est soudain mis sur le bas-côté. Pour revenir dans la course, il aura besoin de la jeune technicienne Cruz Ramirez, de l'inspiration du fabuleux Hudson Hornet et de quelques rebondissements inattendus et tours du destin.",
+    "tmdb_id": 260514,
     "tmdb_media": "movie",
-    "cast": [],
+    "cast": [
+      {
+        "a": "Owen Wilson",
+        "c": "Lightning McQueen (voice)",
+        "p": "/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg"
+      },
+      {
+        "a": "Cristela Alonzo",
+        "c": "Cruz Ramirez (voice)",
+        "p": "/h4nQQZtVbB5Oimhu73eWmTbHtI4.jpg"
+      },
+      {
+        "a": "Chris Cooper",
+        "c": "Smokey (voice)",
+        "p": "/sJKghcu9wRDIvKM0cI7kqNXYRfS.jpg"
+      },
+      {
+        "a": "Nathan Fillion",
+        "c": "Sterling (voice)",
+        "p": "/aW6vCxkUZtwb6iH2Wf88Uq0XNVv.jpg"
+      },
+      {
+        "a": "Larry the Cable Guy",
+        "c": "Mater (voice)",
+        "p": "/34pX2sQj9DddaQWRBGukSWYdXxS.jpg"
+      },
+      {
+        "a": "Armie Hammer",
+        "c": "Jackson Storm (voice)",
+        "p": "/4Z5nLW2biRjqstDMKqSaeQYAesK.jpg"
+      },
+      {
+        "a": "Ray Magliozzi",
+        "c": "Dusty (voice)",
+        "p": "/11Zm2hnOqFkh5h6vQ0XiWXptOUt.jpg"
+      },
+      {
+        "a": "Tony Shalhoub",
+        "c": "Luigi (voice)",
+        "p": "/1zfBSuAmOr1xXjNg4WzFWPm5B0Z.jpg"
+      }
+    ],
     "title_en": "Cars 3",
     "tmdb_verifie": true,
     "dvd_look": "Tranche rouge Disney Pixar, titre blanc",
     "emplacement": "2-milieu",
-    "annee": "2009"
+    "annee": "2017"
   },
   {
     "name": "Casino Royale",
@@ -6763,28 +6804,63 @@
     "name": "Catastrophe",
     "length": "1h30min",
     "type": "Film",
-    "genre": "Action",
+    "genre": "Thriller",
     "platforms": [
       "DVD"
     ],
     "id": 115,
     "image_url": "/img/posters/Catastrophe.png",
     "trailer_url": "https://www.youtube.com/watch?v=mNKkqQWC0IE",
-    "intrigue": "Une succession d'événements dramatiques bouleverse la vie des personnages principaux.",
-    "tmdb_id": 289207,
+    "intrigue": "Alors qu'il effectue un reportage sur une éruption volcanique, la vie du journaliste Russell Woods est chavirée lorsque sa femme meurt dans la tragédie. Affligé, il part en Italie afin de découvrir le petit village natal de sa femme. À cet endroit, il est suivi par une étrange petite fille, Angela, dont les villageois présument qu'elle est frappée d'une malédiction diabolique. Malgré les avertissements, Russell est intrigué par la fillette et établit un contact. Pour une raison inexplicable, il est convaincu que la jeune fille est liée, d'une façon ou d'une autre, à la mort de sa femme. Alors que les événements prennent une étrange tournure, Russell réalise que le pire reste à venir.  Quelque chose de surnaturel se produit dans le petit village et Angela en est la cause.",
+    "tmdb_id": 153695,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "William Conrad",
-        "c": "Narrator (voix)",
-        "p": "/3JgsIutm70SEfGqXTl0Gr3DQzAY.jpg"
+        "a": "Chris William Martin",
+        "c": "Russell Woods",
+        "p": "/uYIwhNIJA6p72dNgiK5NXmEtAdA.jpg"
+      },
+      {
+        "a": "Antonella Elia",
+        "c": "Sylvia Diablo",
+        "p": "/nYTgsq1HMgsxoc1LCyyZVAJ3iXY.jpg"
+      },
+      {
+        "a": "Marnie Alton",
+        "c": "Dee Woods",
+        "p": "/xydWdE6hQl9DTfIbhB0Bh61j0Ec.jpg"
+      },
+      {
+        "a": "Sara Malakul Lane",
+        "c": "Angela",
+        "p": "/ppW3Isiimrrw48Xl5mgl8SPPhlv.jpg"
+      },
+      {
+        "a": "Joseph Beattie",
+        "c": "Antonio",
+        "p": "/nAPjdqnQ9dG5ZpDbxBBuZym22f1.jpg"
+      },
+      {
+        "a": "Philip Dunbar",
+        "c": "Father Dominic",
+        "p": ""
+      },
+      {
+        "a": "Меглена Караламбова",
+        "c": "Mary",
+        "p": "/dlxD02HGUqaoLSKOPo34JkCwTpE.jpg"
+      },
+      {
+        "a": "Velichka Georgieva",
+        "c": "Mamma Mondelo",
+        "p": ""
       }
     ],
     "title_en": "Catastrophe",
     "tmdb_verifie": true,
     "dvd_look": "Tranche bleu-violet, titre blanc",
     "emplacement": "3-milieu",
-    "annee": "1977"
+    "annee": "2005"
   },
   {
     "name": "Ce Que Pensent Les Hommes",
@@ -8126,21 +8202,21 @@
     "name": "Cruella",
     "length": "2h14min",
     "type": "Film",
-    "genre": "Comédie / Drame / Policier",
+    "genre": "Comédie / Policier",
     "platforms": [
       "disque dur"
     ],
     "id": 138,
     "image_url": "/img/posters/Cruella.png",
-    "trailer_url": "https://www.youtube.com/watch?v=VKbJsznd7pg",
+    "trailer_url": "https://www.youtube.com/watch?v=NglMdBHHDqk",
     "intrigue": "Une jeune styliste rebelle de Londres se transforme peu à peu en la redoutable Cruella d'Enfer.",
     "tmdb_id": 337404,
     "tmdb_media": "movie",
     "cast": [
       {
         "a": "Emma Stone",
-        "c": "Estella",
-        "p": "/cZ8a3QvAnj2cgcgVL6g4XaqPzpL.jpg"
+        "c": "Estella / Cruella",
+        "p": "/mstXxlDqhoK0s0molsNpskJ1wLH.jpg"
       },
       {
         "a": "Emma Thompson",
@@ -8164,7 +8240,7 @@
       },
       {
         "a": "Emily Beecham",
-        "c": "Catherine",
+        "c": "Catherine / Maid",
         "p": "/u3Jgk4v7L23lKRQ9qxGJYmRkY4m.jpg"
       },
       {
@@ -8420,65 +8496,65 @@
   },
   {
     "name": "Death Train",
-    "length": "1h40",
+    "length": "1h40min",
     "type": "Film",
-    "genre": "Action",
+    "genre": "Action / Thriller",
     "platforms": [
       "DVD"
     ],
     "id": 144,
     "image_url": "/img/posters/DeathTrain.png",
-    "trailer_url": "https://www.youtube.com/watch?v=G_6RcPe_R48",
+    "trailer_url": "https://www.youtube.com/watch?v=apcusKoSgoU",
     "intrigue": "Des terroristes prennent le contrôle d'un train de marchandises européen transportant une bombe atomique. Une force d'intervention des Nations Unies est chargée d'intercepter le convoi avant qu'il n'atteigne l'Irak.",
-    "tmdb_id": 252416,
+    "tmdb_id": 20435,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Bryan Genesse",
-        "c": "Ryan",
-        "p": "/8hVMdrVd8HjkEkAoLRt8TBuPQdg.jpg"
+        "a": "Pierce Brosnan",
+        "c": "Michael 'Mike' Graham",
+        "p": "/dzXVwwJLPwiZeXOnf7YxorqVEEM.jpg"
       },
       {
-        "a": "Bentley Mitchum",
-        "c": "Weaver",
-        "p": "/7gKMXmpo5heq8dDuD3emUzSBl59.jpg"
+        "a": "Patrick Stewart",
+        "c": "Malcolm Philpott",
+        "p": "/ufqtnLh3JJjPbEgxEag3MM5nZyv.jpg"
       },
       {
-        "a": "Michael Anthony Rosas",
-        "c": "Salazar",
-        "p": ""
+        "a": "Alexandra Paul",
+        "c": "Sabrina Carver",
+        "p": "/aih7W4GZFVhX3VF0yJvhuvIUdbS.jpg"
       },
       {
-        "a": "Jaime Anstead",
-        "c": "Marina",
-        "p": "/vIa1IuEtQSTblFZ0MMLiPZQxrw0.jpg"
+        "a": "Ted Levine",
+        "c": "Alex Tierney",
+        "p": "/451KSkowLW6M2Au0wBKZZcidgGm.jpg"
       },
       {
-        "a": "George Stanchev",
-        "c": "Wizard",
-        "p": "/qG59auNFvmt5VcwhOdgkj5RIMXm.jpg"
+        "a": "Christopher Lee",
+        "c": "General Konstanin Benin",
+        "p": "/dA26fBr3t7mKqjn3OYW6kbD1LXM.jpg"
       },
       {
-        "a": "Tarri Markel",
-        "c": "Crystal",
-        "p": "/kQKH8yHmerNlLY1c0N4ipSotZSX.jpg"
+        "a": "John Abineri",
+        "c": "Dr. Karl Leitzig",
+        "p": "/wqH2tkScxpp666vPVre1BfEaGcc.jpg"
       },
       {
-        "a": "Ivaylo Geraskov",
-        "c": "Sikorski",
-        "p": "/ue3Bt2VRnS58ZEcQ0o6YgE5yq3Z.jpg"
+        "a": "Nic D'Avirro",
+        "c": "Rodenko",
+        "p": "/yXeUf9Jkh5e0FREnP0Wz1Uv3zEd.jpg"
       },
       {
-        "a": "Башар Рахал",
-        "c": "Lopez",
-        "p": "/omSykjZxR4GMJD6QnM1XYJqD99V.jpg"
+        "a": "Clarke Peters",
+        "c": "Whitlock",
+        "p": "/ouDHDpocxXgXrosF3vShAEkOjHL.jpg"
       }
     ],
     "title_en": "Death Train",
     "tmdb_verifie": true,
     "dvd_look": "Tranche noire, titre blanc",
     "emplacement": "4-bas",
-    "annee": "2003"
+    "annee": "1993"
   },
   {
     "name": "Deep Impact",
@@ -9457,7 +9533,7 @@
     "id": 163,
     "image_url": "/img/posters/Diner_de_cons.png",
     "trailer_url": "https://www.youtube.com/watch?v=wx0mwd9l93Q",
-    "intrigue": "Un éditeur invite chaque semaine un idiot à un dîner moqueur, mais son invité du soir va bouleverser sa vie.",
+    "intrigue": "Tous les mercredis, Pierre Brochant et ses amis organisent un dîner où chacun doit amener un con. Celui qui a trouvé le plus spectaculaire est déclaré vainqueur. Ce soir, Brochant exulte, il est sûr d’avoir trouvé la perle rare, un con de classe mondiale: François Pignon, comptable au ministère des Finances et passionné de modèles réduits en allumettes. Ce qu’il ignore c’est que Pignon est passé maître dans l’art de déclencher des catastrophes.",
     "tmdb_id": 9421,
     "tmdb_media": "movie",
     "cast": [
@@ -9503,7 +9579,6 @@
       }
     ],
     "title_en": "The Dinner Game",
-    "title_orig": "Le Dîner de cons",
     "tmdb_verifie": true,
     "annee": "1998"
   },
@@ -10064,7 +10139,7 @@
   },
   {
     "name": "Dumb and Dumber",
-    "length": "1h47min",
+    "length": "1h53min",
     "type": "Film",
     "genre": "Comédie",
     "platforms": [
@@ -10072,9 +10147,9 @@
     ],
     "id": 173,
     "image_url": "/img/posters/Dumb_and_Dumber.png",
-    "trailer_url": "https://www.youtube.com/watch?v=INc3rOgDy-Q",
+    "trailer_url": "https://www.youtube.com/watch?v=OyJhN2Es7Cw",
     "intrigue": "Deux amis simplets traversent le pays pour rendre une mallette à une femme, sans se douter qu'elle contient une rançon.",
-    "tmdb_id": 100042,
+    "tmdb_id": 8467,
     "tmdb_media": "movie",
     "cast": [
       {
@@ -10088,41 +10163,41 @@
         "p": "/r0mkZJZnTSJO3HJRsMW5HtszxE8.jpg"
       },
       {
-        "a": "Laurie Holden",
-        "c": "Adele",
-        "p": "/rRhtmJsZ5IiE0lYrLDmYOCiPK1P.jpg"
+        "a": "Lauren Holly",
+        "c": "Mary Swanson",
+        "p": "/uJoOKPd6resnq9qA0ChbiNIk7ob.jpg"
       },
       {
-        "a": "Rachel Melvin",
-        "c": "Penny",
-        "p": "/gRpeoKqNVvsTKnPcJzmtWzfhUS2.jpg"
+        "a": "Teri Garr",
+        "c": "Helen Swanson",
+        "p": "/iscVncnCVtM8Wl4FmcEkr6KDtRE.jpg"
       },
       {
-        "a": "Kathleen Turner",
-        "c": "Fraida",
-        "p": "/hvmMGjWKy1CGmaJzPtOtbb3fD57.jpg"
+        "a": "Charles Rocket",
+        "c": "Nicholas Andre",
+        "p": "/g2HeXDVqtGhYKBqeV4cFaZ7RbVV.jpg"
       },
       {
-        "a": "Rob Riggle",
-        "c": "Travis",
-        "p": "/hQgOp8vWxl6KPZbqzKSSL4k6G1j.jpg"
+        "a": "Karen Duffy",
+        "c": "J.P. Shay",
+        "p": "/wDhawxKUlcgBSKy6JwwYrA7W7DU.jpg"
       },
       {
-        "a": "Tembi Locke",
-        "c": "Dr. Walcott",
-        "p": "/oe9bXpFmv9udogSzy6Lk6HlwplJ.jpg"
+        "a": "Mike Starr",
+        "c": "Joe Mentaliano",
+        "p": "/hJGhV91dSUiFJ8GwGDTEEri79LX.jpg"
       },
       {
-        "a": "Paul Blackthorne",
-        "c": "Emergency Room Doctor",
-        "p": "/3OC1M0rKJO8B3JpwAeavk5EAscl.jpg"
+        "a": "Felton Perry",
+        "c": "Detective Dale",
+        "p": "/vHH6ciuv8Wc03iKqYTmz4TcWcnv.jpg"
       }
     ],
-    "title_en": "Dumb and Dumber To",
+    "title_en": "Dumb and Dumber",
     "tmdb_verifie": true,
     "dvd_look": "Tranche blanche, titre rouge",
     "emplacement": "5-bas",
-    "annee": "2014"
+    "annee": "1994"
   },
   {
     "name": "Dune",
@@ -11440,7 +11515,7 @@
     "name": "Fast & Furious 7",
     "length": "2h17min",
     "type": "Film",
-    "genre": "Action / Thriller",
+    "genre": "Action / Policier / Thriller",
     "platforms": [
       "DVD",
       "disque dur"
@@ -12471,16 +12546,16 @@
   },
   {
     "name": "Gigi",
-    "length": "N/A (Série)",
+    "length": "23min",
     "type": "Série",
-    "genre": "Enfantin / Animation",
+    "genre": "Animation / Enfantin / Science-Fiction / Fantastique",
     "platforms": [
       "disque dur"
     ],
     "id": 212,
-    "image_url": "/img/posters/Gigi.png",
+    "image_url": "/img/posters/Gigi.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=VPB1SCqGD9U",
-    "intrigue": "Une adolescente débordante d'énergie vit des aventures pleines d'humour avec sa bande de copains.",
+    "intrigue": "Gigi est une princesse magicienne qui vient du pays imaginaire de Fenarinarsa.  Ce pays est la demeure de tous les personnages imaginaires et des contes  de fées, mais il est menacé de disparition car les habitants de la  Terre ont perdu leur capacité à rêver et n'ont plus espoir en l'avenir.  Pour rétablir cet équilibre, le roi et la reine de Fenarinarsa, envoient leur fille Gigi sur Terre pour redonner leurs rêves et leurs espoirs aux humains.  Pour cela, elle dispose d'une baguette magique qui peut l'a transformer  en une jolie jeune fille qui connait pratiquement tous les métiers  existant.  Mais, Gigi n'est pas seule pour accomplir cette tâche, puisqu'elle est accompagnée de trois animaux, venant eux aussi du pays imaginaire.",
     "tmdb_id": 35871,
     "tmdb_media": "tv",
     "tmdb_verifie": true,
@@ -12507,7 +12582,8 @@
         "p": "/bLa1MWREDrt29C8uKZxewnnUedE.jpg"
       }
     ],
-    "annee": "1982"
+    "annee": "1982",
+    "title_orig": "魔法のプリンセス ミンキーモモ"
   },
   {
     "name": "Gladiator",
@@ -14903,63 +14979,63 @@
   },
   {
     "name": "Interstellar",
-    "length": "2h49",
+    "length": "2h49min",
     "type": "Film",
-    "genre": "Science-Fiction / Drame / Aventure",
+    "genre": "Aventure / Drame / Science-Fiction",
     "platforms": [
       "YouTube"
     ],
     "id": 252,
-    "image_url": "/img/posters/Interstellar.png",
-    "trailer_url": "https://www.youtube.com/watch?v=HsPP6xSzQoE",
-    "intrigue": "Alors que la Terre se meurt, un groupe d'explorateurs franchit un trou de ver récemment découvert près de Saturne afin de trouver une nouvelle planète habitable pour sauver l'humanité.",
-    "tmdb_id": 529107,
+    "image_url": "/img/posters/Interstellar.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=kTGDxqUowq4",
+    "intrigue": "Dans un futur proche, face à une Terre exsangue, un groupe d’explorateurs utilise un vaisseau interstellaire pour franchir un trou de ver permettant de parcourir des distances jusque‐là infranchissables. Leur but : trouver un nouveau foyer pour l’humanité.",
+    "tmdb_id": 157336,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Christopher Nolan",
-        "c": "Self - Director",
-        "p": "/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
-      },
-      {
-        "a": "Emma Thomas",
-        "c": "Self - Producer",
-        "p": "/utc1PS6WVWR5tknzTJqXtnD0kBp.jpg"
-      },
-      {
-        "a": "Lynda Obst",
-        "c": "Self - Producer",
-        "p": "/kw59o6SjXbkhQCHcEDMcQrvI2k8.jpg"
-      },
-      {
         "a": "Matthew McConaughey",
-        "c": "Self - 'Cooper'",
+        "c": "Cooper",
         "p": "/lCySuYjhXix3FzQdS4oceDDrXKI.jpg"
       },
       {
-        "a": "Jessica Chastain",
-        "c": "Self",
-        "p": "/lodMzLKSdrPcBry6TdoDsMN3Vge.jpg"
-      },
-      {
         "a": "Anne Hathaway",
-        "c": "Self",
+        "c": "Brand",
         "p": "/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
       },
       {
-        "a": "Hans Zimmer",
-        "c": "Self - Composer",
-        "p": "/tpQnDeHY15szIXvpnhlprufz4d.jpg"
+        "a": "Michael Caine",
+        "c": "Professor Brand",
+        "p": "/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
       },
       {
-        "a": "Lee Smith",
-        "c": "Self - Editor",
-        "p": "/zlnK1i7CqdzIFTFqfMsYLyt2Sk8.jpg"
+        "a": "Jessica Chastain",
+        "c": "Murph",
+        "p": "/lodMzLKSdrPcBry6TdoDsMN3Vge.jpg"
+      },
+      {
+        "a": "Casey Affleck",
+        "c": "Tom",
+        "p": "/304ilSygaCRWykoBWAL67TOw8g9.jpg"
+      },
+      {
+        "a": "Wes Bentley",
+        "c": "Doyle",
+        "p": "/voD93lzFZrr9xfAggwFcPRBi84i.jpg"
+      },
+      {
+        "a": "Topher Grace",
+        "c": "Getty",
+        "p": "/89sF57Br5lq8nrepS7HLzJ41QD1.jpg"
+      },
+      {
+        "a": "Mackenzie Foy",
+        "c": "Murph (10 Yrs.)",
+        "p": "/gW9BdiA9eooBWa5bzHWkV7rbTa8.jpg"
       }
     ],
-    "title_en": "Inside 'Interstellar'",
+    "title_en": "Interstellar",
     "tmdb_verifie": true,
-    "annee": "2015"
+    "annee": "2014"
   },
   {
     "name": "Intouchables",
@@ -16250,63 +16326,63 @@
   },
   {
     "name": "Kung Fu Panda",
-    "length": "N/A (Série)",
+    "length": "1h22min",
     "type": "Série",
-    "genre": "Aventure / Animation / Comédie",
+    "genre": "Action / Animation / Comédie / Enfantin",
     "platforms": [
       "disque dur"
     ],
     "id": 274,
     "image_url": "/img/posters/Kung%20Fu%20Panda.png",
-    "trailer_url": "https://www.youtube.com/watch?v=NRc-ze7Wrxw",
+    "trailer_url": "https://www.youtube.com/watch?v=yt9r0Q5za38",
     "intrigue": "Un panda maladroit rêve de devenir un grand maître du kung-fu et découvre qu'il est l'élu d'une ancienne prophétie.",
-    "tmdb_id": 129959,
-    "tmdb_media": "tv",
+    "tmdb_id": 9502,
+    "tmdb_media": "movie",
     "cast": [
       {
         "a": "Jack Black",
-        "c": "Po (voix)",
+        "c": "Po (voice)",
         "p": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
       },
       {
-        "a": "Rita Ora",
-        "c": "Wandering Blade (voix)",
-        "p": "/tti3t4tDPt0LgSfY2vBsR5rofn0.jpg"
-      },
-      {
-        "a": "Chris Geere",
-        "c": "Klaus Dumont (voix)",
-        "p": "/y5Ti23z47KY0XG7lzSLxffB0QKn.jpg"
-      },
-      {
-        "a": "Della Saba",
-        "c": "Veruca Dumont (voix)",
-        "p": "/q2ksier0nLdvKbGUzVmpblgl8NT.jpg"
-      },
-      {
-        "a": "James Hong",
-        "c": "Mr. Ping (voix)",
-        "p": "/v3lfw5aHOy0paOCx6WHiSnwzbH0.jpg"
-      },
-      {
-        "a": "Rahnuma Panthaky",
-        "c": "Rukhmini (voix)",
-        "p": "/hIMaOfQQmFnAlKy5aREXK0sGcBN.jpg"
-      },
-      {
         "a": "Dustin Hoffman",
-        "c": "Shifu (voix)",
+        "c": "Shifu (voice)",
         "p": "/yFjTzJHE6AFbwQifOlnNDzmiwlq.jpg"
       },
       {
-        "a": "Melissa Villaseñor",
-        "c": "Akna (voix)",
-        "p": "/144VoO4M5sU0Mn4lpTOYQFAgNVO.jpg"
+        "a": "Angelina Jolie",
+        "c": "Tigress (voice)",
+        "p": "/bXNxIKcJ5cNNW8QFrBPWcfTSu9x.jpg"
+      },
+      {
+        "a": "Ian McShane",
+        "c": "Tai Lung (voice)",
+        "p": "/rteBJYNgD1yGsHg2HGZAIrYHz1t.jpg"
+      },
+      {
+        "a": "Seth Rogen",
+        "c": "Mantis (voice)",
+        "p": "/nYl9bvQzaPQLzlf0wf75clLN6Hi.jpg"
+      },
+      {
+        "a": "Lucy Liu",
+        "c": "Viper (voice)",
+        "p": "/9nbtjqsx3De7hO2XDtrBQ7M9VCH.jpg"
+      },
+      {
+        "a": "David Cross",
+        "c": "Crane (voice)",
+        "p": "/aYsbAtUu5oWk1p8RY31k3w5Emul.jpg"
+      },
+      {
+        "a": "Randall Duk Kim",
+        "c": "Oogway (voice)",
+        "p": "/31T1gSUP67F2qPI3x6uLJn3Sat7.jpg"
       }
     ],
-    "title_en": "Kung Fu Panda: The Dragon Knight",
+    "title_en": "Kung Fu Panda",
     "tmdb_verifie": true,
-    "annee": "2022"
+    "annee": "2008"
   },
   {
     "name": "L'Affaire Josey Aimes",
@@ -17922,16 +17998,16 @@
   },
   {
     "name": "La cité de Dieu",
-    "length": "2h10min",
+    "length": "2h15min",
     "type": "Film",
-    "genre": "Action / Drame / Policier",
+    "genre": "Drame / Policier",
     "platforms": [
       "disque dur"
     ],
     "id": 303,
-    "image_url": "/img/posters/La_cite_de_Dieu.png",
-    "trailer_url": "https://www.youtube.com/watch?v=7K-M7lmaQQA",
-    "intrigue": "Dans une favela de Rio de Janeiro, un jeune photographe grandit au milieu de la violence des gangs.",
+    "image_url": "/img/posters/La_cite_de_Dieu.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=AVQx4cfyiE4",
+    "intrigue": "Dans une favela qui a vu le jour à Rio de Janeiro dans les années soixante, Fusée est un gamin noir, pauvre, trop fragile pour devenir hors-la-loi, mais assez malin pour ne pas se contenter d'un travail sous payé. Il grandit dans un environnement violent, mais tente de voir la réalité autrement, avec l'œil d'un artiste. Il rêve de devenir photographe professionnel. Petit Dé, un enfant de onze ans, emménage dans la Cité. Il souhaite pour sa part devenir le plus grand criminel de Rio et commence son apprentissage en rendant de menus services à la pègre locale. Il admire Tignasse et son gang, qui arraisonnent les camions et cambriolent à tout va. Tignasse donne à Petit Dé l'occasion de commettre un meurtre, le premier d'une longue série…",
     "tmdb_id": 598,
     "tmdb_media": "movie",
     "cast": [
@@ -17942,7 +18018,7 @@
       },
       {
         "a": "Leandro Firmino",
-        "c": "Zé Pequeno",
+        "c": "Zé Pequeno / Dadinho",
         "p": "/aEzWJgEzId04EP8C2UFQaF28WTW.jpg"
       },
       {
@@ -20443,7 +20519,7 @@
     ],
     "id": 346,
     "image_url": "/img/posters/La_vie_est_un_long_fleuve_tranquille.png",
-    "trailer_url": "https://www.youtube.com/watch?v=0OD23dath9g",
+    "trailer_url": "https://www.youtube.com/watch?v=xNMsGCoYFNc",
     "intrigue": "Deux familles que tout oppose découvrent que leurs enfants ont été échangés à la naissance.",
     "tmdb_id": 4271,
     "tmdb_media": "movie",
@@ -20704,16 +20780,16 @@
   },
   {
     "name": "Le Bonheur est dans le pré",
-    "length": "1h45min",
+    "length": "1h46min",
     "type": "Film",
-    "genre": "Comédie / Drame",
+    "genre": "Comédie",
     "platforms": [
       "disque dur"
     ],
     "id": 351,
-    "image_url": "/img/posters/Le_Bonheur_est_dans_le_pre.png",
+    "image_url": "/img/posters/Le_Bonheur_est_dans_le_pre.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=IAwOp9opBVw",
-    "intrigue": "Un industriel en pleine crise existentielle est pris pour un fermier disparu depuis longtemps et découvre une autre vie possible.",
+    "intrigue": "Le jour de ses 65 ans, Francis Bergeade, industriel dans la balayette et siège de toilettes, a bien cru qu'il allait mourir. Et ça serait bien fait pour ses ingrats d'employés et ses emmerdeuses de femme et fille. Mais tout a recommencé comme avant, jusqu'au jour où une coïncidence incroyable qu'il va saisir, avec la complicité de son fidèle ami Gérard. La mort n'avait pas voulu de lui, le bonheur arrivait dans le Gers en prétendant être un homme disparu, dont il est le sosie physique parfait et pour lequel un avis de recherche a été lancé par une émission télévisée.",
     "tmdb_id": 43612,
     "tmdb_media": "movie",
     "cast": [
@@ -21902,15 +21978,15 @@
   },
   {
     "name": "Le Gendarme se Marie",
-    "length": "1h25min",
+    "length": "1h32min",
     "type": "Film",
     "genre": "Comédie",
     "platforms": [
       "DVD"
     ],
     "id": 371,
-    "image_url": "/img/posters/Le_Gendarme_se_Marie.png",
-    "trailer_url": "https://www.youtube.com/watch?v=zVUyy--Luxo",
+    "image_url": "/img/posters/Le_Gendarme_se_Marie.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=nxfonBgZ7DU",
     "intrigue": "Le gendarme Cruchot doit gérer les préparatifs de son mariage tout en assurant ses fonctions à Saint-Tropez.",
     "tmdb_id": 4729,
     "tmdb_media": "movie",
@@ -29019,63 +29095,64 @@
   },
   {
     "name": "One Piece 2 - L'aventure de l'île de l'horloge",
-    "length": "1h00min",
+    "length": "55min",
     "type": "Dessin Animé",
-    "genre": "Aventure / Animation / Comédie / Fantastique",
+    "genre": "Action / Animation / Aventure",
     "platforms": [
       "disque dur"
     ],
     "id": 491,
     "image_url": "/img/posters/One_Piece_2_L_aventure_de_l_ile_de_l_horloge.png",
-    "trailer_url": "https://www.youtube.com/watch?v=J-P9K2QqqeE",
-    "intrigue": "Luffy et son équipage explorent une île mystérieuse rythmée par une horloge géante.",
+    "trailer_url": "https://www.youtube.com/watch?v=ol7YKSDc2Jc",
+    "intrigue": "Alors que tout l'équipage de Luffy se repose sur la plage, le Vogue Merry est volé ! Ils se lancent à la poursuite du bateau en mer et se font capturer par les frères Burodo mais sont immédiatement attaqués par les frères Card qui enlèvent Nami. Ils comptent l'offrir à leur chef, Bear King, dont la base est sur l'île horloge où serait aussi le Vogue Merry.",
     "tmdb_id": 23446,
     "tmdb_media": "movie",
     "cast": [
       {
         "a": "Mayumi Tanaka",
-        "c": "Monkey D. Luffy (voix)",
+        "c": "Monkey D. Luffy (voice)",
         "p": "/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
       },
       {
         "a": "Kazuya Nakai",
-        "c": "Roronoa Zoro (voix)",
+        "c": "Roronoa Zoro (voice)",
         "p": "/cOHSa0FBrG3u9P6g8A56sInkvod.jpg"
       },
       {
         "a": "Akemi Okamura",
-        "c": "Nami (voix)",
+        "c": "Nami (voice)",
         "p": "/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg"
       },
       {
         "a": "Kappei Yamaguchi",
-        "c": "Usopp (voix)",
+        "c": "Usopp (voice)",
         "p": "/mJyxKRZxLv9D7LH5KcNSkjSKYOB.jpg"
       },
       {
         "a": "Hiroaki Hirata",
-        "c": "Sanji (voix)",
+        "c": "Sanji (voice)",
         "p": "/mMWEdlssJm3TVuXW4Wb7pQeX20Z.jpg"
       },
       {
         "a": "Kenyu Horiuchi",
-        "c": "Borodo (voix)",
+        "c": "Borodo (voice)",
         "p": "/qIsrjSbtdhmmUdd3xvpDHNWRuJp.jpg"
       },
       {
         "a": "Akiko Yajima",
-        "c": "Akisu (voix)",
+        "c": "Akisu (voice)",
         "p": "/7b9jO2IYcSpBQRcmhXnlOIgwmRI.jpg"
       },
       {
         "a": "Daisuke Gouri",
-        "c": "Akisu's father (voix)",
+        "c": "Akisu's father (voice)",
         "p": "/g5OeBa8Rww8VNZiJuU7RhZxodwc.jpg"
       }
     ],
     "title_en": "One Piece: Clockwork Island Adventure",
     "tmdb_verifie": true,
-    "annee": "2001"
+    "annee": "2001",
+    "title_orig": "ワンピース ねじまき島の冒険"
   },
   {
     "name": "Opération Casse-Noisette",
@@ -30633,15 +30710,15 @@
   },
   {
     "name": "Projet Echelon",
-    "length": "1h41min",
+    "length": "1h45min",
     "type": "Film",
-    "genre": "Action / Thriller",
+    "genre": "Thriller / Policier / Drame",
     "platforms": [
       "DVD"
     ],
     "id": 518,
     "image_url": "/img/posters/Projet_Echelon.png",
-    "trailer_url": "https://www.youtube.com/watch?v=gNmnVoc0SyQ",
+    "trailer_url": "https://www.youtube.com/watch?v=ZlVK906Xzr8",
     "intrigue": "Une opération secrète impliquant un vaste réseau d'espionnage international est mise au jour.",
     "tmdb_id": 23843,
     "tmdb_media": "movie",
@@ -32825,63 +32902,63 @@
   },
   {
     "name": "Scooby Doo à Hollywood",
-    "length": "1h15min",
+    "length": "49min",
     "type": "Dessin Animé",
-    "genre": "Enfantin / Animation / Comédie",
+    "genre": "Animation / Comédie",
     "platforms": [
       "disque dur"
     ],
     "id": 554,
-    "image_url": "/img/posters/Scooby_Doo_a_Hollywood.png",
+    "image_url": "/img/posters/Scooby_Doo_a_Hollywood.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=_1ADjbS-H4o",
     "intrigue": "Scooby-Doo et sa bande débarquent à Hollywood pour résoudre un mystère sur un plateau de tournage.",
-    "tmdb_id": 392536,
+    "tmdb_id": 36972,
     "tmdb_media": "movie",
     "cast": [
       {
+        "a": "Casey Kasem",
+        "c": "Shaggy Rogers (voice)",
+        "p": "/sBKx2Da5Igy55Sjk2dnhtI3JekC.jpg"
+      },
+      {
+        "a": "Don Messick",
+        "c": "Scooby-Doo (voice)",
+        "p": "/frB2GkFxLzJkUC1NizEad1OYJQ7.jpg"
+      },
+      {
         "a": "Frank Welker",
-        "c": "Scooby-Doo (voix)",
+        "c": "Fred Jones (voice)",
         "p": "/aC37aQtsfZZDZN5y3paDTLJJHCi.jpg"
       },
       {
-        "a": "Grey DeLisle",
-        "c": "Daphne Blake (voix)",
-        "p": "/anib3yRL9GyUvTkYNHWxQPlXLUH.jpg"
+        "a": "Heather North",
+        "c": "Daphne Blake (voice)",
+        "p": "/rI0fhIxAFCOfPQn9GndwgaJdE0b.jpg"
       },
       {
-        "a": "Matthew Lillard",
-        "c": "Shaggy Rogers (voix)",
-        "p": "/mIEKAfe0iC41RDXibbTy48LtNOi.jpg"
+        "a": "Patricia Stevens",
+        "c": "Velma Dinkley (voice)",
+        "p": "/34PRziMfBunFJ84X7ClPvR8OaDX.jpg"
       },
       {
-        "a": "Kate Micucci",
-        "c": "Velma Dinkley (voix)",
-        "p": "/lgmIxZ59bnYflbkWyAfmWi0bUsT.jpg"
+        "a": "Ginny McSwain",
+        "c": "Kerry / Girl Fan / Executive Secretary (voice)",
+        "p": ""
       },
       {
-        "a": "Dee Bradley Baker",
-        "c": "Sea Creature (voix)",
-        "p": "/9oFnToDZWp0I484s7Ua1EzNQQ2m.jpg"
+        "a": "Marilyn Schreffler",
+        "c": "Cherie / Sis / Receptionist (voice)",
+        "p": "/xtZzxa7zVa8xX47uoapwKtmJPwk.jpg"
       },
       {
-        "a": "JB Blanc",
-        "c": "Atticus Fink (voix)",
-        "p": "/fHLyXboPlBDo1aoAl085YqaPjO8.jpg"
-      },
-      {
-        "a": "Christian Lanz",
-        "c": "Bryan Lakeshore (voix)",
-        "p": "/4GDmhCJvdOQHV0uRuK34XJBMiTr.jpg"
-      },
-      {
-        "a": "Scott Menville",
-        "c": "Junior (voix)",
-        "p": "/iLoApH8LbyJSKFmdgWxNR314GGa.jpg"
+        "a": "Joan Gerber",
+        "c": "Lavonne / Second Woman / Waitress (voice)",
+        "p": "/rF8g2ApsFf7qH5SEmhyJQru48JE.jpg"
       }
     ],
-    "title_en": "LEGO Scooby-Doo! Haunted Hollywood",
+    "title_en": "Scooby Goes Hollywood",
     "tmdb_verifie": true,
-    "annee": "2016"
+    "annee": "1979"
   },
   {
     "name": "Scooby Doo au pays des pharaons",
@@ -33562,16 +33639,16 @@
   },
   {
     "name": "Séisme",
-    "length": "1h45",
+    "length": "1h32min",
     "type": "Film",
-    "genre": "Catastrophe / Action",
+    "genre": "Drame / Action",
     "platforms": [
       "DVD"
     ],
     "id": 567,
-    "image_url": "/img/posters/Seisme.png",
+    "image_url": "/img/posters/Seisme.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=XIQNL6T7aSg",
-    "intrigue": "Face à l'imminence d'un tremblement de terre dévastateur sans précédent, des scientifiques et des secouristes luttent contre la montre pour survivre et sauver le maximum de vies au milieu du chaos urbain.",
+    "intrigue": "Quand une succession de violents séismes font trembler la ville de Los Angeles, Kimberly Stevenson, célèbre sismologue, est engagée pour étudier la situation. Avec son fils Justin, elle part ainsi en pleine forêt afin de chercher la source des perturbations. Ce qu'elle y trouve dépasse de loin ses estimations...",
     "tmdb_id": 159627,
     "tmdb_media": "movie",
     "cast": [
@@ -33933,57 +34010,57 @@
   },
   {
     "name": "Shrek 2",
-    "length": "1h33min",
+    "length": "1h23min",
     "type": "Dessin Animé",
-    "genre": "Comédie / Animation / Fantastique / Aventure / Enfantin",
+    "genre": "Animation / Comédie / Enfantin / Fantastique / Romance",
     "platforms": [
       "disque dur"
     ],
     "id": 573,
-    "image_url": "/img/posters/Shrek_2.png",
-    "trailer_url": "https://www.youtube.com/watch?v=7Xf1ErS1jic",
+    "image_url": "/img/posters/Shrek_2.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=T4ErfHZEf3g",
     "intrigue": "Shrek et Fiona rendent visite aux parents de cette dernière, rois d'un royaume féerique peu enclin à accepter un ogre comme gendre.",
     "tmdb_id": 809,
     "tmdb_media": "movie",
     "cast": [
       {
         "a": "Mike Myers",
-        "c": "Shrek (voix)",
+        "c": "Shrek (voice)",
         "p": "/gjfDl52Kk02MPgUYFjs9bOy33OY.jpg"
       },
       {
         "a": "Eddie Murphy",
-        "c": "Donkey (voix)",
+        "c": "Donkey (voice)",
         "p": "/qgjMfefsKwSYsyCaIX46uyOXIpy.jpg"
       },
       {
         "a": "Cameron Diaz",
-        "c": "Princess Fiona (voix)",
+        "c": "Princess Fiona (voice)",
         "p": "/tIWUyvmJayu8gtbrzCWC0L3H8kH.jpg"
       },
       {
         "a": "Julie Andrews",
-        "c": "Queen Lillian (voix)",
+        "c": "Queen Lillian (voice)",
         "p": "/cte10cSn1PvaqEQd0X2L6ajcFTr.jpg"
       },
       {
         "a": "Antonio Banderas",
-        "c": "Puss in Boots (voix)",
+        "c": "Puss in Boots (voice)",
         "p": "/lpzfDt22374NPhOXZpUq74e9mfw.jpg"
       },
       {
         "a": "John Cleese",
-        "c": "King Harold (voix)",
+        "c": "King Harold (voice)",
         "p": "/nQpBf77cStmR35V0XOinm2zZMWG.jpg"
       },
       {
         "a": "Rupert Everett",
-        "c": "Prince Charming (voix)",
+        "c": "Prince Charming (voice)",
         "p": "/g0kqfIxf9eIV7rOMQcbebsgMS9Z.jpg"
       },
       {
         "a": "Jennifer Saunders",
-        "c": "Fairy Godmother (voix)",
+        "c": "Fairy Godmother (voice)",
         "p": "/pTgxwHcz9L8SNVYvPJS0o0lgHya.jpg"
       }
     ],
@@ -34610,16 +34687,16 @@
   },
   {
     "name": "Sniper",
-    "length": "1h37min",
+    "length": "1h38min",
     "type": "Film",
-    "genre": "Action / Thriller / Guerre",
+    "genre": "Action / Drame / Thriller",
     "platforms": [
       "DVD"
     ],
     "id": 584,
-    "image_url": "/img/posters/Sniper.png",
-    "trailer_url": "https://www.youtube.com/watch?v=PotRkNvkEpI",
-    "intrigue": "Un tireur d'élite de l'armée américaine part en mission secrète en Amérique du Sud avec un partenaire inexpérimenté.",
+    "image_url": "/img/posters/Sniper.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=SYKO_QluoSI",
+    "intrigue": "Après avoir perdu son caporal au combat, le sergent Thomas Beckett, tireur d'élite d'exception, est décidé à travailler en solo. Mais ce n'est pas du goût de ses supérieurs qui lui imposent un premier de classe, Richard Miller, un champion de tir olympique sans aucune connaissance du terrain. Malgré leurs différences, les deux hommes doivent ensemble réaliser une mission importante : exécuter un général panaméen.",
     "tmdb_id": 9545,
     "tmdb_media": "movie",
     "cast": [
@@ -36090,16 +36167,16 @@
   },
   {
     "name": "Starsky et Hutch",
-    "length": "1h41min",
+    "length": "1h40min",
     "type": "Film",
-    "genre": "Comédie / Action / Policier",
+    "genre": "Comédie / Policier",
     "platforms": [
       "DVD"
     ],
     "id": 608,
-    "image_url": "/img/posters/Starsky_et_Hutch.png",
+    "image_url": "/img/posters/Starsky_et_Hutch.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=hNMPAMP00wo",
-    "intrigue": "Deux policiers new-yorkais que tout oppose enquêtent sur un trafic de cocaïne dans les années 70.",
+    "intrigue": "À force d'acharnement à combattre le crime, le détective David Starsky a épuisé tous ses équipiers. Le détective Ken \" Hutch \" Hutchinson a lui aussi quelques problèmes. Même s'il est un bon flic, son côté trop cool et son attirance pour l'argent facile lui font parfois mordre la bande blanche. Pour le capitaine Dobey, leur supérieur, il n'y a qu'une solution possible : les associer. Contraints de faire équipe malgré eux, Starsky et Hutch découvrent un cadavre sur la côte de Bay City. Avec l'aide de l'informateur Huggy les bons tuyaux, les deux policiers se plongent dans une enquête qui va les conduire tout droit à un richissime homme d'affaires intouchable. Décidés à élucider le mystère de cette affaire dont le premier cadavre n'était qu'un échantillon, Starsky et Hutch vont associer leurs talents pour échapper aux pièges et s'en sortir avec autant d'humour que de dégâts…",
     "tmdb_id": 9384,
     "tmdb_media": "movie",
     "cast": [
@@ -36340,13 +36417,13 @@
     "name": "Taxi 3",
     "length": "1h30min",
     "type": "Film",
-    "genre": "Comédie / Action / Policier",
+    "genre": "Action / Comédie / Policier",
     "platforms": [
       "DVD"
     ],
     "id": 612,
-    "image_url": "/img/posters/Taxi.png",
-    "trailer_url": "https://www.youtube.com/watch?v=OmCmMkGN7bQ",
+    "image_url": "/img/posters/Taxi_3.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=658AC7O-ys0",
     "intrigue": "Un chauffeur de taxi marseillais surdoué du volant s'associe à un policier maladroit pour arrêter des braqueurs allemands.",
     "tmdb_id": 2334,
     "tmdb_media": "movie",
