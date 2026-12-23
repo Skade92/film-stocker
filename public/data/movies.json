@@ -2560,7 +2560,8 @@
     "tmdb_verifie": true,
     "dvd_look": "Tranche turquoise, titre rouge",
     "emplacement": "3-haut",
-    "annee": "2002"
+    "annee": "2002",
+    "trailer_url": "https://www.youtube.com/watch?v=Lm4SxKfZ4sk"
   },
   {
     "name": "Arrête moi si tu peux",
@@ -46195,7 +46196,7 @@
       "DVD"
     ],
     "id": 770,
-    "trailer_url": "",
+    "trailer_url": "https://www.youtube.com/watch?v=XdqJa5z0ja4",
     "intrigue": "DVD d'épisodes de la série Franklin (1997).",
     "annee": "1997",
     "nicknames": [
@@ -46215,7 +46216,7 @@
       "DVD"
     ],
     "id": 771,
-    "trailer_url": "",
+    "trailer_url": "https://www.youtube.com/watch?v=XdqJa5z0ja4",
     "intrigue": "DVD d'épisodes de la série Franklin (1997).",
     "annee": "1997",
     "nicknames": [
@@ -46235,7 +46236,7 @@
       "DVD"
     ],
     "id": 772,
-    "trailer_url": "",
+    "trailer_url": "https://www.youtube.com/watch?v=XdqJa5z0ja4",
     "intrigue": "DVD d'épisodes de la série Franklin (1997).",
     "annee": "1997",
     "nicknames": [
