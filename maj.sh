@@ -4,8 +4,23 @@ set -e
 cd "$(dirname "$0")"
 # Surnoms de départ : seulement la première fois, pour ne pas remettre ceux que tu as supprimés
 grep -q '"nicknames"' public/data/movies.json || python3 scripts/surnoms.py
-FILES=(README.md maj.sh public/index.html public/css/style.css public/js/movies.js public/data/movies.json netlify/functions/tmdb.mjs scripts/surnoms.py)
+FILES=(README.md maj.sh public/index.html public/css/style.css public/js/movies.js public/data/movies.json netlify/functions/tmdb.mjs netlify/functions/commentaires.mjs public/js/comments.js package.json scripts/surnoms.py)
 git add -- "${FILES[@]}"
 git diff --cached --quiet -- "${FILES[@]}" || git commit -m "Filmographies et surnoms de recherche" -- "${FILES[@]}"
+# L'app a besoin de l'adresse du site pour lire et écrire les commentaires
+if ! grep -q '"site"' ~/.cineclub.json 2>/dev/null; then
+  read -r -p "Adresse de ton site (ex. https://monsite.netlify.app) : " SITE
+  python3 - "$SITE" <<'PY'
+import json, sys
+from pathlib import Path
+p = Path.home() / ".cineclub.json"
+c = json.loads(p.read_text()) if p.exists() else {}
+url = sys.argv[1].strip().rstrip("/")
+if url:
+    c["site"] = url if url.startswith("http") else "https://" + url
+    p.write_text(json.dumps(c))
+    p.chmod(0o600)
+PY
+fi
 bash app/installer.command
 echo "Mise à jour prête : il ne reste qu'à faire Push."

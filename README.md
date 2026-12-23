@@ -124,6 +124,14 @@ Les scripts Python (sans clé, depuis `film-stocker/`) :
 
 Chaque script qui modifie `movies.json` en fait d'abord une sauvegarde `.bak`.
 
+## Commentaires
+
+Chaque fiche a une zone « Commentaires » (avis, qualité du DVD, langue…). Toute personne ayant le lien peut lire et écrire,
+et le commentaire apparaît tout de suite, sans Push. Ils sont stockés sur Netlify (Netlify Blobs, via
+`netlify/functions/commentaires.mjs`), pas dans le dépôt. Seule l'app Mac peut les supprimer (bouton ✕) : elle doit
+avoir la même clé TMDB que `TMDB_API_KEY` sur Netlify. L'adresse du site est dans `~/.cineclub.json` (`"site"`).
+« Corriger l'orthographe » envoie le texte au service gratuit LanguageTool.
+
 ## Filmographies (réglage à faire une seule fois)
 
 Sur le site en ligne, les filmographies passent par `netlify/functions/tmdb.mjs`, qui a besoin de la clé TMDB :

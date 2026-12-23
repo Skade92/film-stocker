@@ -10826,7 +10826,8 @@
       }
     ],
     "nicknames": [
-      "fast furious"
+      "fast furious",
+      "fast and furious"
     ]
   },
   {
@@ -10889,7 +10890,8 @@
     "title_en": "The Fast and the Furious: Tokyo Drift",
     "tmdb_verifie": true,
     "nicknames": [
-      "fast furious"
+      "fast furious",
+      "fast and furious"
     ]
   },
   {
@@ -10952,7 +10954,8 @@
     "title_en": "Fast & Furious",
     "tmdb_verifie": true,
     "nicknames": [
-      "fast furious"
+      "fast furious",
+      "fast and furious"
     ]
   },
   {
@@ -11015,7 +11018,8 @@
     "title_en": "Fast Five",
     "tmdb_verifie": true,
     "nicknames": [
-      "fast furious"
+      "fast furious",
+      "fast and furious"
     ]
   },
   {
@@ -11078,7 +11082,8 @@
     "title_en": "Fast & Furious 6",
     "tmdb_verifie": true,
     "nicknames": [
-      "fast furious"
+      "fast furious",
+      "fast and furious"
     ]
   },
   {
@@ -11087,8 +11092,8 @@
     "type": "Film",
     "genre": "Action / Thriller",
     "platforms": [
-      "disque dur",
-      "DVD"
+      "DVD",
+      "disque dur"
     ],
     "id": 195,
     "image_url": "/img/posters/Fast_Furious_7.png",
@@ -11141,7 +11146,8 @@
     "title_en": "Furious 7",
     "tmdb_verifie": true,
     "nicknames": [
-      "fast furious"
+      "fast furious",
+      "fast and furious"
     ]
   },
   {
@@ -11204,7 +11210,8 @@
     "title_en": "The Fate of the Furious",
     "tmdb_verifie": true,
     "nicknames": [
-      "fast furious"
+      "fast furious",
+      "fast and furious"
     ]
   },
   {
@@ -11267,7 +11274,8 @@
     "title_en": "2 Fast 2 Furious",
     "tmdb_verifie": true,
     "nicknames": [
-      "fast furious"
+      "fast furious",
+      "fast and furious"
     ]
   },
   {
@@ -11329,7 +11337,8 @@
     "title_en": "F9",
     "tmdb_verifie": true,
     "nicknames": [
-      "fast furious"
+      "fast furious",
+      "fast and furious"
     ]
   },
   {
@@ -28916,8 +28925,8 @@
     "type": "Série",
     "genre": "Aventure / Action / Fantastique / Comédie",
     "platforms": [
-      "disque dur",
-      "DVD"
+      "DVD",
+      "disque dur"
     ],
     "id": 506,
     "image_url": "/img/posters/Pirates_des_Caraibes.png",
@@ -28970,7 +28979,8 @@
     "title_en": "Pirates of the Caribbean: Dead Man's Chest",
     "tmdb_verifie": true,
     "nicknames": [
-      "jack sparrow"
+      "jack sparrow",
+      "Caraibes"
     ]
   },
   {
@@ -43012,7 +43022,8 @@
     "id": 744,
     "image_url": "/img/posters/Pirates_des_Caraibes_La_Malediction_du_Black_Pearl_22.jpg",
     "nicknames": [
-      "jack sparrow"
+      "jack sparrow",
+      "Caraibes"
     ]
   },
   {
@@ -43074,7 +43085,8 @@
     "id": 745,
     "image_url": "/img/posters/Pirates_des_Caraibes_Jusqu_au_bout_du_monde_285.jpg",
     "nicknames": [
-      "jack sparrow"
+      "jack sparrow",
+      "Caraibes"
     ]
   },
   {
