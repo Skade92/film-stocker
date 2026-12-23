@@ -298,7 +298,8 @@
     ],
     "title_en": "The Wing or the Thigh?",
     "title_orig": "L'Aile ou la Cuisse",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche jaune pâle, titre rouge"
   },
   {
     "name": "2012",
@@ -417,7 +418,8 @@
       }
     ],
     "title_en": "24",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Coffrets noirs, « 24 » et écriture blanc/gris avec touches rouges"
   },
   {
     "name": "27 robes",
@@ -1307,7 +1309,8 @@
       }
     ],
     "title_en": "Alexander",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche gris-brun, titre blanc en lettres espacées"
   },
   {
     "name": "Alias",
@@ -2081,7 +2084,8 @@
       }
     ],
     "title_en": "American Gangster",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre blanc"
   },
   {
     "name": "Anastasia",
@@ -2199,7 +2203,8 @@
       }
     ],
     "title_en": "Vantage Point",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre blanc et rouge"
   },
   {
     "name": "Angry Birds",
@@ -3270,7 +3275,8 @@
       }
     ],
     "title_en": "Australia",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire et bordeaux, titre blanc"
   },
   {
     "name": "Aux Yeux de Tous",
@@ -3510,7 +3516,8 @@
       }
     ],
     "title_en": "The Aviator",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche sombre, titre clair"
   },
   {
     "name": "Babe",
@@ -5735,7 +5742,8 @@
       }
     ],
     "title_en": "Bloodsport",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre rouge écrit à la main"
   },
   {
     "name": "Bohemian Rhapsody",
@@ -8132,7 +8140,8 @@
       }
     ],
     "title_en": "Dany Boon à s'baraque et en ch'ti",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre blanc"
   },
   {
     "name": "Daredevil",
@@ -8512,7 +8521,8 @@
       }
     ],
     "title_en": "The Hurt Locker",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche blanc-beige, titre sombre"
   },
   {
     "name": "Des étoiles plein les yeux",
@@ -10116,7 +10126,8 @@
         "c": "Vitalie",
         "p": ""
       }
-    ]
+    ],
+    "dvd_look": "Tranche bordeaux, titre blanc"
   },
   {
     "name": "Eddie the Eagle",
@@ -11688,7 +11699,8 @@
       }
     ],
     "title_en": "Franklin",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Plusieurs boîtiers (bleu, vert, orange), « Franklin » sur une étiquette blanche"
   },
   {
     "name": "Free guy",
@@ -11806,7 +11818,8 @@
       }
     ],
     "title_en": "Friends",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Coffrets de plusieurs couleurs (blanc, rouge, bleu, orange, violet, rose), titre « F·R·I·E·N·D·S »"
   },
   {
     "name": "Fuchsia, l'apprentie sorcière",
@@ -16375,7 +16388,8 @@
       }
     ],
     "title_en": "The Devil's Advocate",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre blanc"
   },
   {
     "name": "L'Échange",
@@ -16439,63 +16453,62 @@
   },
   {
     "name": "L'effet papillon",
-    "length": "1h53min",
+    "length": "1h59min",
     "type": "Film",
-    "genre": "Thriller / Science-Fiction / Drame",
+    "genre": "Science-Fiction / Thriller",
     "platforms": [
       "disque dur",
       "DVD"
     ],
     "id": 285,
-    "image_url": "/img/posters/L_effet_papillon.png",
-    "trailer_url": "https://www.youtube.com/watch?v=VgkatOnVS_w",
-    "intrigue": "Un jeune homme découvre qu'il peut voyager dans son passé pour modifier le cours des événements, avec des conséquences imprévisibles.",
-    "tmdb_id": 201051,
+    "image_url": "/img/posters/L_effet_papillon.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=4dJobSoa6Jo",
+    "intrigue": "Une théorie prétend que si l'on pouvait retourner dans le passé et changer quelques détails de notre vie, tout ce qui en découle serait modifié. On appelle cela « l'effet papillon ». Evan Treborn a cette faculté. Fasciné, il va d'abord mettre ce don au service de ceux dont les vies ont été brisées dans leur enfance. Il peut enfin repartir dans le passé et sauver la seule jeune fille qu'il ait jamais aimée. Mais Evan va découvrir que ce pouvoir est aussi puissant qu'incontrôlable. Il va s'apercevoir que s'il change la moindre chose, il change tout. En intervenant sur le passé, il modifie le présent et se voit de plus en plus souvent obligé de réparer les effets indésirables de ses corrections…",
+    "tmdb_id": 1954,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "María Barranco",
-        "c": "Olivia",
-        "p": "/47iVJl6a8oOenab7LeYEnBO40xe.jpg"
+        "a": "Ashton Kutcher",
+        "c": "Evan Treborn",
+        "p": "/qJlM29jTncF9GpmE0PPVwbp5iPB.jpg"
       },
       {
-        "a": "Coque Malla",
-        "c": "Luis",
-        "p": "/wYGEfSiGqFBPt7SXjnR0yxWIcLS.jpg"
+        "a": "Amy Smart",
+        "c": "Kayleigh Miller",
+        "p": "/pkLFedmz2uMEb6EahyTazuelqKU.jpg"
       },
       {
-        "a": "Rosa María Sardà",
-        "c": "Noelia",
-        "p": "/4oqgav0ocVz5LzUGwR3hmA6aZyD.jpg"
+        "a": "Melora Walters",
+        "c": "Andrea Treborn",
+        "p": "/FSxiDBekrKgmzow1j3UhmNHOhI.jpg"
       },
       {
-        "a": "Peter Sullivan",
-        "c": "Duncan McHale",
-        "p": "/ctpyChBvhLIAQNS3RYMwHmk6C4n.jpg"
+        "a": "Elden Henson",
+        "c": "Lenny Kagan",
+        "p": "/8U5g30U76UJe0erbJdWjGLVz7NF.jpg"
       },
       {
-        "a": "James Fleet",
-        "c": "Oswald",
-        "p": "/wCXNHgrmOk57NIdLfY7ve1ghxjJ.jpg"
+        "a": "William Lee Scott",
+        "c": "Tommy Miller",
+        "p": "/p6mISLnDP84gaBOiXSpOenFO8Zd.jpg"
       },
       {
-        "a": "Cécile Pallas",
-        "c": "Chantal Langlois",
-        "p": "/gfigzkshF8U1OZzHMEknHI7HIJv.jpg"
+        "a": "Eric Stoltz",
+        "c": "George Miller",
+        "p": "/idFuM00MeVmwGAiqvDaJcBiLAmD.jpg"
       },
       {
-        "a": "Sakuntala Ramanee",
-        "c": "Kamala",
-        "p": "/mcUHWoNkW4ogVuNCEvQI550vWLT.jpg"
+        "a": "Ethan Suplee",
+        "c": "Thumper",
+        "p": "/gGSb8P9nQdDNu0JC65zyAyMUFhS.jpg"
       },
       {
-        "a": "Josep Maria Pou",
-        "c": "Rafa",
-        "p": "/dlrkGiYFUguEBdf19CLWHF1vGCj.jpg"
+        "a": "Logan Lerman",
+        "c": "Evan Treborn age 7",
+        "p": "/ckcpgSvSWOhi8mvAfR1Cpsakg3S.jpg"
       }
     ],
     "title_en": "The Butterfly Effect",
-    "title_orig": "El efecto mariposa",
     "tmdb_verifie": true,
     "dvd_look": "Tranche bleu-vert, titre blanc"
   },
@@ -16915,7 +16928,8 @@
       }
     ],
     "title_en": "The Horse Whisperer",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre blanc"
   },
   {
     "name": "L'Odyssée de Pi",
@@ -18320,7 +18334,8 @@
       }
     ],
     "title_en": "War of the Worlds",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre blanc"
   },
   {
     "name": "La Guerre des Roses",
@@ -21120,7 +21135,8 @@
       }
     ],
     "title_en": "The Frenchman's Son",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche illustrée beige et verte, titre jaune"
   },
   {
     "name": "Le garçon et la bête",
@@ -21238,7 +21254,8 @@
       }
     ],
     "title_en": "The Gendarme in New York",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche bleu clair, photo à gauche, titre bleu foncé"
   },
   {
     "name": "Le Gendarme et les Extra-Terrestres",
@@ -21357,7 +21374,8 @@
       }
     ],
     "title_en": "The Gendarme and the Gendarmettes",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche bleu clair, photo à gauche, titre bleu foncé"
   },
   {
     "name": "Le Gendarme se Marie",
@@ -22013,7 +22031,8 @@
         "c": "Prof. Digory Kirke",
         "p": "/jTyvGwwR1NFpvgDhcmuWZCM241w.jpg"
       }
-    ]
+    ],
+    "dvd_look": "Tranche vert sombre Disney, titre doré-vert"
   },
   {
     "name": "Le monde de Narnia - Ch2",
@@ -22073,7 +22092,8 @@
       }
     ],
     "title_en": "The Chronicles of Narnia: Prince Caspian",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche bleu nuit Disney, titre blanc"
   },
   {
     "name": "Le monde de Narnia - Ch3",
@@ -22133,7 +22153,8 @@
       }
     ],
     "title_en": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche bleue (logo Fox), titre blanc"
   },
   {
     "name": "Le monde de Nemo",
@@ -23178,7 +23199,8 @@
     "nicknames": [
       "lotr",
       "sda"
-    ]
+    ],
+    "dvd_look": "Tranche brun-beige, titre clair"
   },
   {
     "name": "Le Soldat (Laser Mission)",
@@ -23357,7 +23379,8 @@
       }
     ],
     "title_en": "The Substitute 2: School's Out",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre blanc style tag"
   },
   {
     "name": "Le temps d'un automne",
@@ -23780,7 +23803,8 @@
     "tmdb_verifie": true,
     "nicknames": [
       "marvel"
-    ]
+    ],
+    "dvd_look": "Tranche noire, titre blanc en petit, Surfer d'argent dessiné"
   },
   {
     "name": "Les aristochats",
@@ -24791,7 +24815,8 @@
       }
     ],
     "title_en": "Tears of the Sun",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche brune, titre blanc"
   },
   {
     "name": "Les Minions",
@@ -25514,7 +25539,8 @@
       }
     ],
     "title_en": "Madagascar 3: Europe's Most Wanted",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche violette, titre jaune"
   },
   {
     "name": "Madame Doubtfire",
@@ -25994,7 +26020,8 @@
       }
     ],
     "title_en": "The Matrix",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche bleu nuit, titre blanc"
   },
   {
     "name": "Matrix Reloaded",
@@ -27781,7 +27808,8 @@
       }
     ],
     "title_en": "Tell No One",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche rouge et blanche, titre blanc"
   },
   {
     "name": "Never Say Die",
@@ -27840,7 +27868,8 @@
       }
     ],
     "title_en": "Never Say Die",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre blanc"
   },
   {
     "name": "Norman",
@@ -28685,7 +28714,8 @@
       }
     ],
     "title_en": "Peter Pan",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche bleu foncé, titre gris clair"
   },
   {
     "name": "Pas un Mot",
@@ -29168,7 +29198,8 @@
     "nicknames": [
       "jack sparrow",
       "Caraibes"
-    ]
+    ],
+    "dvd_look": "Tranche noire, titre blanc, grand « 2 » rouge"
   },
   {
     "name": "Pirates des Caraïbes - La Vengeance de Salazar",
@@ -29587,7 +29618,8 @@
       }
     ],
     "tmdb_verifie": true,
-    "title_en": "The Best Man"
+    "title_en": "The Best Man",
+    "dvd_look": "Tranche noire, titre blanc et jaune (« Taxis pour cible »)"
   },
   {
     "name": "Pour un garçon",
@@ -29707,7 +29739,8 @@
       }
     ],
     "title_en": "Pretty Woman",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche blanche, titre rose-rouge"
   },
   {
     "name": "Princesse malgré elle",
@@ -32757,7 +32790,8 @@
       }
     ],
     "tmdb_verifie": true,
-    "title_en": "Ground Zero"
+    "title_en": "Ground Zero",
+    "dvd_look": "Tranche brun-noir, gros titre gris clair"
   },
   {
     "name": "Seul au Monde",
@@ -34381,7 +34415,8 @@
     "nicknames": [
       "spiderman",
       "marvel"
-    ]
+    ],
+    "dvd_look": "Tranche rouge sombre, titre argenté"
   },
   {
     "name": "Spider-Man 3",
@@ -34444,7 +34479,8 @@
     "nicknames": [
       "spiderman",
       "marvel"
-    ]
+    ],
+    "dvd_look": "Tranche noire, titre argenté, motif toile d'araignée"
   },
   {
     "name": "Spirit",
@@ -34624,7 +34660,8 @@
       }
     ],
     "title_en": "Spy Kids 2: The Island of Lost Dreams",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre blanc et rouge"
   },
   {
     "name": "Spy kids 4",
@@ -34743,7 +34780,8 @@
       }
     ],
     "title_en": "Star Wars: Episode I - The Phantom Menace",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre doré"
   },
   {
     "name": "Star Wars 2 L'attaque des clones",
@@ -35456,7 +35494,8 @@
       }
     ],
     "title_en": "Taxi 3",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche bleue, titre doré"
   },
   {
     "name": "Tel Père Telle Fille",
@@ -35515,7 +35554,8 @@
       }
     ],
     "tmdb_verifie": true,
-    "title_en": "Teen Spirit"
+    "title_en": "Teen Spirit",
+    "dvd_look": "Tranche noire, titre blanc"
   },
   {
     "name": "Tempête de boulettes géantes",
@@ -38881,7 +38921,8 @@
       }
     ],
     "title_en": "Journey 2: The Mysterious Island",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre doré"
   },
   {
     "name": "Wall-E",
@@ -38999,7 +39040,8 @@
       }
     ],
     "title_en": "Wanted",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre rouge sombre"
   },
   {
     "name": "Waterworld",
@@ -39476,7 +39518,8 @@
       }
     ],
     "title_en": "World War Z",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "Tranche noire, titre blanc en petites lettres espacées"
   },
   {
     "name": "X-Men - L'Affrontement Final",
@@ -39539,7 +39582,8 @@
     "nicknames": [
       "xmen",
       "marvel"
-    ]
+    ],
+    "dvd_look": "Tranche noire, titre gris argenté"
   },
   {
     "name": "X-Men 2",
@@ -39602,7 +39646,8 @@
     "nicknames": [
       "xmen",
       "marvel"
-    ]
+    ],
+    "dvd_look": "Tranche gris foncé, titre blanc-gris"
   },
   {
     "name": "X-Men Origins - Wolverine",
@@ -40857,7 +40902,8 @@
     "nicknames": [
       "james bond",
       "007"
-    ]
+    ],
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
   },
   {
     "name": "Tuer n'est pas jouer",
@@ -40984,7 +41030,8 @@
     "nicknames": [
       "james bond",
       "007"
-    ]
+    ],
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
   },
   {
     "name": "Meurs un autre jour",
@@ -41107,7 +41154,8 @@
     "title_en": "The Lost World: Jurassic Park",
     "tmdb_verifie": true,
     "id": 707,
-    "image_url": "/img/posters/Le_monde_perdu_Jurassic_Park_330.jpg"
+    "image_url": "/img/posters/Le_monde_perdu_Jurassic_Park_330.jpg",
+    "dvd_look": "Tranche noire, titre gris, logo rouge"
   },
   {
     "name": "Tigerland",
@@ -41587,7 +41635,8 @@
     "title_en": "Inspector Gadget 2",
     "tmdb_verifie": true,
     "id": 715,
-    "image_url": "/img/posters/Inspecteur_Gadget_2_19766.jpg"
+    "image_url": "/img/posters/Inspecteur_Gadget_2_19766.jpg",
+    "dvd_look": "Tranche noire Disney, titre gris-bleu"
   },
   {
     "name": "Sherlock Holmes : Jeu d'ombres",
@@ -41766,7 +41815,8 @@
     "title_en": "Sleeping with the Enemy",
     "tmdb_verifie": true,
     "id": 718,
-    "image_url": "/img/posters/Les_Nuits_avec_mon_ennemi_7442.jpg"
+    "image_url": "/img/posters/Les_Nuits_avec_mon_ennemi_7442.jpg",
+    "dvd_look": "Tranche noire, titre gris clair en petit"
   },
   {
     "name": "Taken",
@@ -43146,7 +43196,8 @@
     "title_en": "Transformers",
     "tmdb_verifie": true,
     "id": 741,
-    "image_url": "/img/posters/Transformers_1858.jpg"
+    "image_url": "/img/posters/Transformers_1858.jpg",
+    "dvd_look": "Tranche noire, titre argenté"
   },
   {
     "name": "Transformers 2 : La Revanche",
@@ -43205,7 +43256,8 @@
     "title_en": "Transformers: Revenge of the Fallen",
     "tmdb_verifie": true,
     "id": 742,
-    "image_url": "/img/posters/Transformers_2_La_Revanche_8373.jpg"
+    "image_url": "/img/posters/Transformers_2_La_Revanche_8373.jpg",
+    "dvd_look": "Tranche noire, titre argenté"
   },
   {
     "name": "Edge of Tomorrow",
@@ -43264,7 +43316,8 @@
     "title_en": "Edge of Tomorrow",
     "tmdb_verifie": true,
     "id": 743,
-    "image_url": "/img/posters/Edge_of_Tomorrow_137113.jpg"
+    "image_url": "/img/posters/Edge_of_Tomorrow_137113.jpg",
+    "dvd_look": "Tranche noire, titre rouge sombre"
   },
   {
     "name": "Pirates des Caraïbes : La Malédiction du Black Pearl",
@@ -43327,7 +43380,8 @@
     "nicknames": [
       "jack sparrow",
       "Caraibes"
-    ]
+    ],
+    "dvd_look": "Tranche noire, titre blanc"
   },
   {
     "name": "Pirates des Caraïbes : Jusqu'au bout du monde",
@@ -43390,7 +43444,8 @@
     "nicknames": [
       "jack sparrow",
       "Caraibes"
-    ]
+    ],
+    "dvd_look": "Tranche noire, titre blanc, grand « 3 » rouge"
   },
   {
     "name": "Le Transporteur 2",
@@ -43693,7 +43748,8 @@
     "title_en": "Lara Croft: Tomb Raider - The Cradle of Life",
     "tmdb_verifie": true,
     "id": 750,
-    "image_url": "/img/posters/Lara_Croft_Tomb_Raider_le_berceau_de_la_vie_1996.jpg"
+    "image_url": "/img/posters/Lara_Croft_Tomb_Raider_le_berceau_de_la_vie_1996.jpg",
+    "dvd_look": "Tranche noire, titre doré"
   },
   {
     "name": "Star Trek",
@@ -43872,7 +43928,8 @@
     "title_en": "",
     "tmdb_verifie": true,
     "id": 753,
-    "image_url": "/img/posters/Taxi_2_2332.jpg"
+    "image_url": "/img/posters/Taxi_2_2332.jpg",
+    "dvd_look": "Tranche noire, titre doré, grand « 2 »"
   },
   {
     "name": "Taxi 4",
@@ -44175,7 +44232,8 @@
     "title_en": "Walking with Dinosaurs",
     "tmdb_verifie": true,
     "id": 758,
-    "image_url": "/img/posters/Sur_la_Terre_des_Dinosaures_77951.jpg"
+    "image_url": "/img/posters/Sur_la_Terre_des_Dinosaures_77951.jpg",
+    "dvd_look": "Tranche vert très sombre, titre blanc"
   },
   {
     "name": "Goal II - La consécration",
@@ -44234,7 +44292,8 @@
     "title_en": "Goal II: Living the Dream",
     "tmdb_verifie": true,
     "id": 759,
-    "image_url": "/img/posters/Goal_II_La_consecration_9815.jpg"
+    "image_url": "/img/posters/Goal_II_La_consecration_9815.jpg",
+    "dvd_look": "Tranche noire, titre blanc"
   },
   {
     "name": "Camping 2",
@@ -44293,7 +44352,8 @@
     "title_en": "",
     "tmdb_verifie": true,
     "id": 760,
-    "image_url": "/img/posters/Camping_2_38277.jpg"
+    "image_url": "/img/posters/Camping_2_38277.jpg",
+    "dvd_look": "Tranche bleu ciel et blanche, titre bleu"
   },
   {
     "name": "Stars 80",
@@ -44772,7 +44832,8 @@
     "title_en": "Don't Tell Mom the Babysitter's Dead",
     "tmdb_verifie": true,
     "id": 768,
-    "image_url": "/img/posters/Panique_chez_les_Crandell_15413.jpg"
+    "image_url": "/img/posters/Panique_chez_les_Crandell_15413.jpg",
+    "dvd_look": "Tranche brun-rouge et verte, titre jaune"
   },
   {
     "name": "Scooby-Doo 2 : Les Monstres se déchaînent",
@@ -44831,6 +44892,7 @@
     "title_en": "Scooby-Doo 2: Monsters Unleashed",
     "tmdb_verifie": true,
     "id": 769,
-    "image_url": "/img/posters/Scooby_Doo_2_Les_Monstres_se_dechainent_11024.jpg"
+    "image_url": "/img/posters/Scooby_Doo_2_Les_Monstres_se_dechainent_11024.jpg",
+    "dvd_look": "Tranche bleue, titre doré"
   }
 ]
