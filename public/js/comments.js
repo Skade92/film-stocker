@@ -51,8 +51,9 @@
     async function load() {
       try {
         const { comments } = await request(film);
+        if (window.family) await family.load().catch(() => {});
         $('.comment-list').innerHTML = comments.map(c => `<div class="comment">${admin() ? `<button type="button" class="btn" data-id="${escapeHtml(c.id)}" aria-label="Supprimer">✕</button>` : ''}
-          <strong>${escapeHtml(c.author)}</strong> <small>${new Date(c.date).toLocaleDateString('fr-FR')}</small><p>${escapeHtml(c.text)}</p></div>`).join('') || '<p>Aucun commentaire pour le moment.</p>';
+          ${c.profile && window.family ? family.avatar(c.profile) : `<span class="pfp">?</span>`}<strong>${escapeHtml(c.profile && window.family ? family.label(c.profile) : c.author)}</strong> <small>${new Date(c.date).toLocaleDateString('fr-FR')}</small><p>${escapeHtml(c.text)}</p></div>`).join('') || '<p>Aucun commentaire pour le moment.</p>';
         box.querySelectorAll('[data-id]').forEach(b => {
           b.onclick = async () => {
             if (b.textContent === '✕') { b.textContent = 'Supprimer ?'; return; }
@@ -86,7 +87,7 @@
       if (!area.value.trim()) return;
       $('.comment-send').disabled = true;
       try {
-        await request(film, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ author: window.currentProfile ? currentProfile() : '', text: area.value }) });
+        await request(film, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ author: window.family ? family.label(currentProfile()) : '', profile: window.currentProfile ? currentProfile() : '', text: area.value }) });
         area.value = '';
         area.oninput();
         status('Commentaire publié.');

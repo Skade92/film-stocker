@@ -18,9 +18,18 @@
     if (!res.ok || !data) throw new Error((data && data.error) || 'Comptes indisponibles pour le moment.');
     return data;
   }
+  let known = {}; // derniers comptes reçus (noms choisis et photos)
+  const label = id => (known[id] && known[id].display) || id;
+  const avatar = id => known[id] && known[id].pfp ? `<img class="pfp" src="${escapeHtml(known[id].pfp)}" alt="">`
+    : `<span class="pfp">${escapeHtml((label(id) || '?').slice(0, 1).toUpperCase())}</span>`;
+  const load = async () => (known = (await call()).profiles);
+  window.family = { load, label, avatar };
   const stars = n => '★'.repeat(n) + '☆'.repeat(5 - n);
 
   document.head.insertAdjacentHTML('beforeend', `<style>
+    .pfp{display:inline-block;width:28px;height:28px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:6px;background:var(--line);text-align:center;line-height:28px;font-weight:700}
+    #account .who .pfp{display:block;width:48px;height:48px;line-height:48px;margin:0 auto 4px}
+    #account label{display:block;margin:10px 0}
     #account-btn{position:fixed;left:16px;bottom:16px;z-index:40;background:var(--bg-raised);box-shadow:0 4px 18px #000a}
     #account{width:min(900px,94vw);max-height:86vh;background:var(--bg-raised);color:var(--text);border:1px solid var(--line);border-radius:14px;padding:20px}
     #account .who{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
@@ -41,13 +50,19 @@
     location.reload();
   }
 
+  const button = () => { document.getElementById('account-btn').innerHTML = me ? avatar(me) + escapeHtml(label(me)) : '👤 Compte'; };
   async function show(viewed) {
-    dialog.innerHTML = `<h2>Qui es-tu ?</h2><div class="who">${['', ...NAMES].map(n => `<button type="button" class="btn${n === me ? ' on' : ''}" data-me="${n}">${n || 'Sans compte'}</button>`).join('')}</div>
-      <h3>Voir un compte</h3><div class="who">${NAMES.map(n => `<button type="button" class="btn${n === viewed ? ' on' : ''}" data-see="${n}">${n}</button>`).join('')}</div>
+    try { await load(); } catch (e) {} // hors ligne : noms d'origine
+    const who = (attr, list) => list.map(n => `<button type="button" class="btn${n === (attr === 'me' ? me : viewed) ? ' on' : ''}" data-${attr}="${n}">${n ? avatar(n) + escapeHtml(label(n)) : 'Sans compte'}</button>`).join('');
+    dialog.innerHTML = `<h2>Qui es-tu ?</h2><div class="who">${who('me', ['', ...NAMES])}</div>
+      ${me ? '<p><button type="button" class="btn" data-settings>⚙️ Réglages</button></p>' : ''}
+      <h3>Voir un compte</h3><div class="who">${who('see', NAMES)}</div>
       <div id="account-view"></div><button type="button" class="btn" data-close>← Retour</button>`;
     dialog.querySelectorAll('[data-me]').forEach(b => { b.onclick = () => choose(b.dataset.me); });
     dialog.querySelectorAll('[data-see]').forEach(b => { b.onclick = () => show(b.dataset.see); });
     dialog.querySelector('[data-close]').onclick = () => dialog.close();
+    const gear = dialog.querySelector('[data-settings]');
+    if (gear) gear.onclick = settingsView;
     if (!dialog.open) dialog.showModal();
     if (!viewed) return;
     const view = dialog.querySelector('#account-view');
@@ -59,13 +74,47 @@
       view.innerHTML = section('📌 À voir', films(p.pins)) +
         section('⭐ Notés', films(Object.keys(p.ratings)).sort((a, b) => p.ratings[keyOf(b)] - p.ratings[keyOf(a)]), m => stars(p.ratings[keyOf(m)])) +
         (Object.keys(p.notes).length ? section('📝 Notes perso', films(Object.keys(p.notes)), m => p.notes[keyOf(m)]) : '') +
-        (viewed === me ? `<p><label><input type="checkbox" id="share"${p.share ? ' checked' : ''}> Laisser les autres voir mes notes perso</label></p>` : '');
+        '';
       view.querySelectorAll('.movie-card').forEach(c => { c.onclick = () => { dialog.close(); openMovieModal(Number(c.dataset.id), null, { ids: [] }); }; });
-      const share = view.querySelector('#share');
-      if (share) share.onchange = () => call({ share: share.checked }).catch(e => alert(e.message));
     } catch (e) { view.textContent = e.message; }
   }
+  // Photo recadrée en carré et réduite avant l'envoi
+  async function shrink(file) {
+    const img = await createImageBitmap(file);
+    const side = Math.min(img.width, img.height), canvas = document.createElement('canvas');
+    canvas.width = canvas.height = 128;
+    canvas.getContext('2d').drawImage(img, (img.width - side) / 2, (img.height - side) / 2, side, side, 0, 0, 128, 128);
+    return canvas.toDataURL('image/jpeg', .8);
+  }
+  function settingsView() {
+    const p = known[me];
+    if (!p) { alert('Réglages indisponibles pour le moment.'); return; }
+    const check = (key, text, on) => `<label><input type="checkbox" data-k="${key}"${on ? ' checked' : ''}> ${text}</label>`;
+    dialog.innerHTML = `<h2>⚙️ Réglages</h2><p>${avatar(me)}${escapeHtml(label(me))}</p>
+      <label>Nom affiché <input id="set-name" maxlength="20" value="${escapeHtml(p.display || me).replace(/"/g, '&quot;')}"></label>
+      <button type="button" class="btn" id="set-name-ok">Changer le nom</button>
+      <label>Photo de profil <input type="file" id="set-pfp" accept="image/*"></label>
+      <button type="button" class="btn" id="set-pfp-off">Retirer la photo</button>
+      ${check('shareRatings', 'Les autres peuvent voir mes notes en étoiles', p.shareRatings !== false)}
+      ${check('sharePins', 'Les autres peuvent voir mes épingles', p.sharePins !== false)}
+      ${check('share', 'Les autres peuvent voir mes notes perso', p.share)}
+      <p role="status"></p><button type="button" class="btn" data-back>← Retour</button>`;
+    const save = async change => {
+      const status = dialog.querySelector('[role=status]');
+      try { await call(change); await load(); button(); settingsView(); dialog.querySelector('[role=status]').textContent = 'Enregistré.'; }
+      catch (e) { status.textContent = e.message; }
+    };
+    dialog.querySelectorAll('[data-k]').forEach(c => { c.onchange = () => save({ [c.dataset.k]: c.checked }); });
+    dialog.querySelector('#set-name-ok').onclick = () => save({ display: dialog.querySelector('#set-name').value });
+    dialog.querySelector('#set-pfp-off').onclick = () => save({ pfp: '' });
+    dialog.querySelector('#set-pfp').onchange = async e => {
+      try { await save({ pfp: await shrink(e.target.files[0]) }); }
+      catch (err) { dialog.querySelector('[role=status]').textContent = 'Image illisible, essaie un JPG ou un PNG.'; }
+    };
+    dialog.querySelector('[data-back]').onclick = () => show(me);
+  }
   document.getElementById('account-btn').onclick = () => show(me);
+  if (me) load().then(button).catch(() => {});
 
   async function mount(movie) {
     const film = keyOf(movie);
@@ -76,14 +125,14 @@
     box.addEventListener('keydown', e => { if (e.key !== 'Escape') e.stopPropagation(); });
     box.addEventListener('touchstart', e => e.stopPropagation(), { passive: true });
     let profiles;
-    try { ({ profiles } = await call()); } catch (e) { box.textContent = e.message; return; }
+    try { profiles = await load(); } catch (e) { box.textContent = e.message; return; }
     const others = NAMES.filter(n => n !== me && profiles[n].ratings[film])
-      .map(n => `${n} ${stars(profiles[n].ratings[film])}`).join(' · ');
+      .map(n => `${label(n)} ${stars(profiles[n].ratings[film])}`).join(' · ');
     const mine = me ? profiles[me] : null;
     let pinned = mine && mine.pins.includes(film);
     let rating = (mine && mine.ratings[film]) || 0;
     box.innerHTML = (others ? `<p>${escapeHtml(others)}</p>` : '') + (!me ? '<p>Choisis un compte (👤) pour épingler et noter ce film.</p>' :
-      `<p class="modal__section-title">Mon avis (${me})</p><button type="button" class="btn pin"></button>
+      `<p class="modal__section-title">Mon avis (${escapeHtml(label(me))})</p><button type="button" class="btn pin"></button>
        <span>${[1, 2, 3, 4, 5].map(n => `<button type="button" class="star" data-n="${n}" aria-label="${n} sur 5"></button>`).join('')}</span>
        <textarea rows="2" maxlength="1000" spellcheck="true" lang="fr" placeholder="Note perso (masquée aux autres sauf si tu la partages)">${escapeHtml(mine.notes[film] || '')}</textarea>
        <button type="button" class="btn save">Enregistrer ma note</button> <span role="status"></span>`);

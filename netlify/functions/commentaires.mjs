@@ -22,7 +22,7 @@ export default async (req, context) => {
     if (!text) return fail('Le commentaire est vide.');
     if (blobs.length >= 100) return fail('Trop de commentaires sur ce film.');
     const id = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
-    await store.setJSON(`${film}/${id}`, { id, author, text, ip, date: new Date().toISOString() });
+    await store.setJSON(`${film}/${id}`, { id, author, profile: String(body.profile || '').slice(0, 20), text, ip, date: new Date().toISOString() });
     return Response.json({ ok: true });
   }
   if (req.method === 'DELETE') {

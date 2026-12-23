@@ -143,7 +143,8 @@ Les adresses IP des auteurs sont enregistrées et visibles seulement dans ce pan
 Bouton « 👤 Compte » en bas à gauche : Clovis, Thais, Arthus, Isaure, Alix, Julie, Jean-Philippe, sans mot de passe.
 Le choix est retenu sur l'appareil. Avec un compte : épingler (« À voir »), noter sur 5, écrire des notes perso et signer
 les commentaires (sans compte : « Anonyme »). On peut voir les épingles et les étoiles des autres ; les notes perso
-seulement si la personne l'autorise. Sans mot de passe, n'importe qui peut choisir n'importe quel compte : ce n'est pas
+seulement si la personne l'autorise. « ⚙️ Réglages » : nom affiché, photo de profil, et qui peut voir tes étoiles, tes épingles et tes notes perso
+(enregistré dans le compte). Sans mot de passe, n'importe qui peut choisir n'importe quel compte : ce n'est pas
 un vrai secret. Données sur Netlify (`netlify/functions/profils.mjs`) ; la liste des prénoms est dans ce fichier
 et dans `public/js/profiles.js`.
 
