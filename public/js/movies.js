@@ -886,6 +886,7 @@ function movieModalHtml(m) {
           ${platformTagsHtml(m.platforms)}
         </div>
         <div class="modal__info">
+          ${m.dvd_look && (m.platforms || []).includes('DVD') ? `<div><strong>Boîtier DVD :</strong> ${escapeHtml(m.dvd_look)}</div>` : ''}
           <div><strong>Durée :</strong> ${escapeHtml(m.length || 'Non renseignée')}</div>
           ${m.intrigue ? `<p class="modal__intrigue">${escapeHtml(m.intrigue)}</p>` : ''}
           ${canPlay ? `<div class="modal__trailer-row"><button type="button" class="btn btn-gold btn-trailer" data-trailer="${escapeHtml(m.trailer_url)}">▶ Voir la bande-annonce</button></div>` : ''}

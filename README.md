@@ -20,7 +20,7 @@ Il existe aussi en app Mac, qui ajoute la gestion de la collection (voir « L'ap
   YouTube, Prime Video) et durée maximum. Le menu des genres regroupe les genres détaillés en
   8 catégories : Action, Aventure, Science-Fiction, Humour, Enfantin, Amour, Thriller, Drame.
 - **🎲 Surprends-moi** : une fenêtre où l'on coche des filtres, puis un film au hasard s'ouvre.
-- **Fiche d'un film** : affiche, titre anglais, durée, genres, plateformes, résumé,
+- **Fiche d'un film** : affiche, titre anglais, allure du boîtier DVD, durée, genres, plateformes, résumé,
   bande-annonce lue directement dans la fiche (bouton « Retour à la fiche »), distribution, et films
   « dans la même saga ».
   Les flèches ← → du clavier passent au film précédent / suivant, `Échap` ferme la fiche.
@@ -49,7 +49,7 @@ Elle affiche le site depuis le dossier `film-stocker` du Mac, avec en plus :
 - **+ Ajouter un film** : recherche sur TMDB ; titre anglais, durée, type, catégories, synopsis, cast,
   affiche et bande-annonce sont remplis tout seuls. On corrige si besoin, on coche où est le film, puis on ajoute.
   Si le film est déjà là, seule la nouvelle plateforme est ajoutée.
-- **✎ Modifier** (sur une fiche) : titre, durée, type, catégories, bande-annonce, synopsis, plateformes, surnoms communs.
+- **✎ Modifier** (sur une fiche) : titre, durée, type, catégories, bande-annonce, synopsis, plateformes, surnoms communs, allure du boîtier.
 - **Push** : montre d'abord les films ajoutés, modifiés ou supprimés (avec ce qui manque sur les fiches),
   permet de les voir, puis envoie sur GitHub après confirmation.
 - **🛠 Admin** : voir « Panneau admin ».
@@ -86,6 +86,7 @@ film-stocker/
     add.js                     → boutons et fenêtres propres à l'app
     installer.command          → construit CineClub.app
   scripts/                     → complètent movies.json (voir plus bas)
+                                (boitiers.py : descriptions des boîtiers, posées une fois par maj.sh)
   check_trailers.py, fix_trailers.py, fix_posters.py → outils bandes-annonces et affiches
   maj.sh                       → applique une mise à jour livrée en zip
   netlify.toml, package.json   → réglages de publication
@@ -126,6 +127,7 @@ Une liste d'objets, un par film. Exemple :
 | `intrigue` | Résumé |
 | `tmdb_id`, `tmdb_media` | Identifiant du film sur TMDB (`movie` ou `tv`), utilisé par les scripts |
 | `cast` | Distribution : `a` = acteur, `c` = personnage, `p` = photo |
+| `dvd_look` | Allure du boîtier DVD, affichée au-dessus de la durée (facultatif, à laisser vide si inconnue) |
 | `nicknames` | Surnoms pour la recherche, jamais affichés (facultatif) |
 | `title_en`, `title_orig` | Titre anglais et titre d'origine (si différent), pour la recherche |
 
@@ -164,6 +166,8 @@ TMDB_API_KEY=ton_jeton node scripts/NOM_DU_SCRIPT.mjs
 
 `scripts/tmdb-check.mjs` contient les fonctions communes à ces scripts, et `scripts/surnoms.py` a posé les
 surnoms communs de départ (à ne pas relancer : il remettrait ceux supprimés).
+
+`scripts/boitiers.py` a rempli `dvd_look` d'après les photos de l'étagère ; les corrections se font dans l'app.
 
 Les scripts Python (sans clé, depuis `film-stocker/`) :
 
