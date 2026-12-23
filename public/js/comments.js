@@ -36,7 +36,6 @@
     const box = document.createElement('div');
     box.className = 'modal__comments';
     box.innerHTML = `<p class="modal__section-title">Commentaires</p><div class="comment-list">Chargement…</div>
-      <input class="comment-author" maxlength="40" placeholder="Ton prénom (facultatif)">
       <textarea rows="3" maxlength="1000" lang="fr" spellcheck="true" placeholder="Avis, qualité du DVD, langue…"></textarea>
       <button type="button" class="btn comment-fix">Corriger l'orthographe</button>
       <button type="button" class="btn btn-gold comment-send">Publier</button>
@@ -87,7 +86,7 @@
       if (!area.value.trim()) return;
       $('.comment-send').disabled = true;
       try {
-        await request(film, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ author: $('.comment-author').value, text: area.value }) });
+        await request(film, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ author: window.currentProfile ? currentProfile() : '', text: area.value }) });
         area.value = '';
         area.oninput();
         status('Commentaire publié.');

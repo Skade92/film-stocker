@@ -124,6 +124,15 @@ Les scripts Python (sans clé, depuis `film-stocker/`) :
 
 Chaque script qui modifie `movies.json` en fait d'abord une sauvegarde `.bak`.
 
+## Comptes
+
+Bouton « 👤 Compte » en bas à gauche : Clovis, Thais, Arthus, Isaure, Alix, Julie, Jean-Philippe, sans mot de passe.
+Le choix est retenu sur l'appareil. Avec un compte : épingler (« À voir »), noter sur 5, écrire des notes perso et signer
+les commentaires (sans compte : « Anonyme »). On peut voir les épingles et les étoiles des autres ; les notes perso
+seulement si la personne l'autorise. Sans mot de passe, n'importe qui peut choisir n'importe quel compte : ce n'est pas
+un vrai secret. Données sur Netlify (`netlify/functions/profils.mjs`) ; la liste des prénoms est dans ce fichier
+et dans `public/js/profiles.js`.
+
 ## Commentaires
 
 Chaque fiche a une zone « Commentaires » (avis, qualité du DVD, langue…). Toute personne ayant le lien peut lire et écrire,
