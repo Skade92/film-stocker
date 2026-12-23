@@ -934,3 +934,8 @@ label {
 /* Titre anglais sous le titre du film */
 .modal__subtitle { margin: -6px 0 12px; font-size: 14px; color: var(--text-dim); }
 @media (max-width: 780px) { .modal__subtitle { text-align: center; } }
+
+.actor-tabs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.actor-tabs p { margin: 0; }
+.actor-film--missing .related-card__poster { border: 3px solid #e5484d; }
+.actor-film--missing .related-card__title { color: #ff6b6f; }

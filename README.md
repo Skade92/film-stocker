@@ -20,6 +20,10 @@ et le site est publié sur Netlify à chaque envoi sur GitHub.
   « dans la même saga ».
   Les flèches ← → du clavier passent au film précédent / suivant, `Échap` ferme la fiche.
 - **Pages acteur** : un clic sur un acteur de la distribution affiche ses autres films de la collection.
+  Le bouton « Ses plus gros films » liste jusqu'à 40 de ses films (les plus notés sur TMDB),
+  avec « NON POSSÉDÉ » sur ceux qui manquent ; chaque carte ouvre sa fiche.
+- **Surnoms** : la recherche trouve aussi les films par leurs surnoms (« batman » → *The Dark Knight*).
+  Ils ne s'affichent pas ; on les gère dans l'app, bouton « ✎ Modifier » d'une fiche.
 
 ## Structure du projet
 
@@ -75,6 +79,7 @@ Une liste d'objets, un par film. Exemple :
 | `intrigue` | Résumé |
 | `tmdb_id`, `tmdb_media` | Identifiant du film sur TMDB (`movie` ou `tv`), utilisé par les scripts |
 | `cast` | Distribution : `a` = acteur, `c` = personnage, `p` = photo |
+| `nicknames` | Surnoms pour la recherche, jamais affichés (facultatif) |
 | `title_en`, `title_orig` | Titre anglais et titre d'origine (si différent), pour la recherche |
 
 Les films sont regroupés en « sagas » d'après leur nom (par exemple *Harry Potter 1*, *Harry Potter 2*…),
@@ -117,6 +122,26 @@ Les scripts Python (sans clé, depuis `film-stocker/`) :
 | `python3 fix_posters.py` | Renomme les affiches dont le nom ne correspond pas à `movies.json` (voir « Bon à savoir ») |
 
 Chaque script qui modifie `movies.json` en fait d'abord une sauvegarde `.bak`.
+
+## Filmographies (réglage à faire une seule fois)
+
+Sur le site en ligne, les filmographies passent par `netlify/functions/tmdb.mjs`, qui a besoin de la clé TMDB :
+Netlify → le site → *Site configuration* → *Environment variables* → ajouter `TMDB_API_KEY`
+(la même clé ou le même jeton que pour les scripts), puis relancer un déploiement.
+La clé ne doit jamais être écrite dans un fichier du dépôt. Dans l'app Mac, la clé déjà enregistrée sert directement.
+Le petit serveur `python3 -m http.server` n'exécute pas cette fonction.
+
+## Appliquer une mise à jour
+
+Chaque mise à jour est livrée avec un zip (`cineclub-maj.zip`, dans Téléchargements) et cette commande.
+Ferme l'app CinéClub avant de la lancer :
+
+```bash
+cd ~/Desktop/Perso/film-stocker && unzip -o ~/Downloads/cineclub-maj.zip && bash maj.sh
+```
+
+`maj.sh` applique les changements de données sans écraser `movies.json`, crée le commit et reconstruit l'app.
+Il ne reste qu'à faire **Push**.
 
 ## Voir le site en local avant de publier
 

@@ -6356,7 +6356,10 @@
       }
     ],
     "title_en": "Captain America: The First Avenger",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "marvel"
+    ]
   },
   {
     "name": "Cars",
@@ -6493,7 +6496,11 @@
       }
     ],
     "title_en": "Casino Royale",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Casper",
@@ -8135,7 +8142,10 @@
       }
     ],
     "title_en": "Daredevil",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "marvel"
+    ]
   },
   {
     "name": "Dauphins - Les Danseurs de l'Océan",
@@ -9618,7 +9628,11 @@
       }
     ],
     "title_en": "How to Train Your Dragon",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "comment dresser votre dragon",
+      "krokmou"
+    ]
   },
   {
     "name": "Dragon 2",
@@ -9677,7 +9691,11 @@
       }
     ],
     "title_en": "How to Train Your Dragon 2",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "comment dresser votre dragon",
+      "krokmou"
+    ]
   },
   {
     "name": "Dragon Noël",
@@ -10803,6 +10821,9 @@
         "c": "Vince",
         "p": "/1dPinwDyFIEN30wUQG9Mm3Emnjh.jpg"
       }
+    ],
+    "nicknames": [
+      "fast furious"
     ]
   },
   {
@@ -10863,7 +10884,10 @@
       }
     ],
     "title_en": "The Fast and the Furious: Tokyo Drift",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "fast furious"
+    ]
   },
   {
     "name": "Fast & Furious 4",
@@ -10923,7 +10947,10 @@
       }
     ],
     "title_en": "Fast & Furious",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "fast furious"
+    ]
   },
   {
     "name": "Fast & Furious 5",
@@ -10983,7 +11010,10 @@
       }
     ],
     "title_en": "Fast Five",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "fast furious"
+    ]
   },
   {
     "name": "Fast & Furious 6",
@@ -11043,7 +11073,10 @@
       }
     ],
     "title_en": "Fast & Furious 6",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "fast furious"
+    ]
   },
   {
     "name": "Fast & Furious 7",
@@ -11103,7 +11136,10 @@
       }
     ],
     "title_en": "Furious 7",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "fast furious"
+    ]
   },
   {
     "name": "Fast & Furious 8",
@@ -11163,7 +11199,10 @@
       }
     ],
     "title_en": "The Fate of the Furious",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "fast furious"
+    ]
   },
   {
     "name": "Fast and Furious 2",
@@ -11223,7 +11262,10 @@
       }
     ],
     "title_en": "2 Fast 2 Furious",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "fast furious"
+    ]
   },
   {
     "name": "Fast and Furious 9",
@@ -11282,7 +11324,10 @@
       }
     ],
     "title_en": "F9",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "fast furious"
+    ]
   },
   {
     "name": "Five Feet Apart",
@@ -12244,7 +12289,11 @@
       }
     ],
     "tmdb_verifie": true,
-    "title_en": "GoldenEye"
+    "title_en": "GoldenEye",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Goodbye Bafana",
@@ -12647,7 +12696,10 @@
       }
     ],
     "title_en": "Harry Potter and the Philosopher's Stone",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "hp"
+    ]
   },
   {
     "name": "Harry Potter 2 - et la Chambre des Secrets",
@@ -12706,7 +12758,10 @@
       }
     ],
     "title_en": "Harry Potter and the Chamber of Secrets",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "hp"
+    ]
   },
   {
     "name": "Harry Potter 3 - et le Prisonnier d'Askaban",
@@ -12765,7 +12820,10 @@
       }
     ],
     "title_en": "Harry Potter and the Prisoner of Azkaban",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "hp"
+    ]
   },
   {
     "name": "Harry Potter 4 - et la Coupe de Feu",
@@ -12824,7 +12882,10 @@
       }
     ],
     "title_en": "Harry Potter and the Goblet of Fire",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "hp"
+    ]
   },
   {
     "name": "Harry Potter 5 - et l'ordre du phoenix",
@@ -12883,7 +12944,10 @@
       }
     ],
     "title_en": "Harry Potter and the Order of the Phoenix",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "hp"
+    ]
   },
   {
     "name": "Harry Potter 6 - et le Prince de sang mêlé",
@@ -12942,7 +13006,10 @@
       }
     ],
     "title_en": "Harry Potter and the Half-Blood Prince",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "hp"
+    ]
   },
   {
     "name": "Harry Potter 7 - et les Reliques de la Mort 1",
@@ -13001,7 +13068,10 @@
       }
     ],
     "title_en": "Harry Potter and the Deathly Hallows: Part 1",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "hp"
+    ]
   },
   {
     "name": "Harry Potter 7 - et les Reliques de la Mort 2",
@@ -13060,7 +13130,10 @@
       }
     ],
     "title_en": "Harry Potter and the Deathly Hallows: Part 2",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "hp"
+    ]
   },
   {
     "name": "Hatchi",
@@ -13709,7 +13782,10 @@
       }
     ],
     "title_en": "The Incredible Hulk",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "marvel"
+    ]
   },
   {
     "name": "Hunger Games",
@@ -14773,7 +14849,11 @@
       }
     ],
     "title_en": "Tomorrow Never Dies",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Jappeloup",
@@ -18660,7 +18740,10 @@
       }
     ],
     "title_en": "The Bourne Identity",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "jason bourne"
+    ]
   },
   {
     "name": "La mission de chien Noël",
@@ -18838,7 +18921,10 @@
       }
     ],
     "title_en": "The Bourne Supremacy",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "jason bourne"
+    ]
   },
   {
     "name": "La Nuit au musée 2",
@@ -19547,7 +19633,10 @@
       }
     ],
     "title_en": "The Bourne Ultimatum",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "jason bourne"
+    ]
   },
   {
     "name": "La véritable histoire du chat botté",
@@ -22795,7 +22884,11 @@
       }
     ],
     "title_en": "The Lord of the Rings: The Fellowship of the Ring",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "lotr",
+      "sda"
+    ]
   },
   {
     "name": "Le Seigneur des Anneaux - Le Retour du Roi",
@@ -22854,7 +22947,11 @@
       }
     ],
     "title_en": "The Lord of the Rings: The Return of the King",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "lotr",
+      "sda"
+    ]
   },
   {
     "name": "Le Seigneur des Anneaux - Les Deux Tours",
@@ -22914,7 +23011,11 @@
       }
     ],
     "title_en": "The Lord of the Rings: The Two Towers",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "lotr",
+      "sda"
+    ]
   },
   {
     "name": "Le Soldat (Laser Mission)",
@@ -23446,7 +23547,10 @@
       }
     ],
     "title_en": "Fantastic Four",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "marvel"
+    ]
   },
   {
     "name": "Les 4 Fantastiques et le Surfer d'argent",
@@ -23505,7 +23609,10 @@
       }
     ],
     "title_en": "Fantastic Four: Rise of the Silver Surfer",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "marvel"
+    ]
   },
   {
     "name": "Les aristochats",
@@ -25587,7 +25694,10 @@
       }
     ],
     "title_en": "Marvel Studios Legends",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "marvel"
+    ]
   },
   {
     "name": "Mary Poppins",
@@ -27006,7 +27116,10 @@
       }
     ],
     "title_en": "Monsters, Inc.",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "monstres et compagnie"
+    ]
   },
   {
     "name": "Morning Glory",
@@ -28852,7 +28965,10 @@
       }
     ],
     "title_en": "Pirates of the Caribbean: Dead Man's Chest",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "jack sparrow"
+    ]
   },
   {
     "name": "Pirates des Caraïbes - La Vengeance de Salazar",
@@ -28911,7 +29027,10 @@
       }
     ],
     "title_en": "Pirates of the Caribbean: Dead Men Tell No Tales",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "jack sparrow"
+    ]
   },
   {
     "name": "Planes",
@@ -29799,7 +29918,11 @@
       }
     ],
     "title_en": "Quantum of Solace",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Raiponce",
@@ -33120,7 +33243,11 @@
       }
     ],
     "title_en": "Skyfall",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Slumdog Millionaire",
@@ -33947,7 +34074,11 @@
       }
     ],
     "title_en": "Spider-Man",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "spiderman",
+      "marvel"
+    ]
   },
   {
     "name": "Spider-Man 2",
@@ -34006,7 +34137,11 @@
       }
     ],
     "title_en": "Spider-Man 2",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "spiderman",
+      "marvel"
+    ]
   },
   {
     "name": "Spider-Man 3",
@@ -34065,7 +34200,11 @@
       }
     ],
     "title_en": "Spider-Man 3",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "spiderman",
+      "marvel"
+    ]
   },
   {
     "name": "Spirit",
@@ -35543,7 +35682,10 @@
       }
     ],
     "title_en": "The Dark Knight",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "batman"
+    ]
   },
   {
     "name": "The Dark Knight Rises",
@@ -35602,7 +35744,10 @@
       }
     ],
     "title_en": "The Dark Knight Rises",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "batman"
+    ]
   },
   {
     "name": "The Defender",
@@ -38168,6 +38313,9 @@
         "c": "Cletus Kasady",
         "p": "/igxYDQBbTEdAqaJxaW6ffqswmUU.jpg"
       }
+    ],
+    "nicknames": [
+      "marvel"
     ]
   },
   {
@@ -38227,6 +38375,9 @@
         "c": "Dr. Pazzo",
         "p": "/9YExcxouY26QQHzuH7jZ4qR2GXl.jpg"
       }
+    ],
+    "nicknames": [
+      "marvel"
     ]
   },
   {
@@ -39115,7 +39266,11 @@
       }
     ],
     "title_en": "X-Men: The Last Stand",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "xmen",
+      "marvel"
+    ]
   },
   {
     "name": "X-Men 2",
@@ -39174,7 +39329,11 @@
       }
     ],
     "title_en": "X2",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "xmen",
+      "marvel"
+    ]
   },
   {
     "name": "X-Men Origins - Wolverine",
@@ -39233,7 +39392,11 @@
       }
     ],
     "title_en": "X-Men Origins: Wolverine",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "xmen",
+      "marvel"
+    ]
   },
   {
     "name": "Yamakasi",
@@ -39588,7 +39751,11 @@
     "title_en": "Dr. No",
     "tmdb_verifie": true,
     "id": 690,
-    "image_url": "/img/posters/James_Bond_007_contre_Dr_No_646.jpg"
+    "image_url": "/img/posters/James_Bond_007_contre_Dr_No_646.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Bons baisers de Russie",
@@ -39647,7 +39814,11 @@
     "title_en": "From Russia with Love",
     "tmdb_verifie": true,
     "id": 691,
-    "image_url": "/img/posters/Bons_baisers_de_Russie_657.jpg"
+    "image_url": "/img/posters/Bons_baisers_de_Russie_657.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Goldfinger",
@@ -39706,7 +39877,11 @@
     "title_en": "Goldfinger",
     "tmdb_verifie": true,
     "id": 692,
-    "image_url": "/img/posters/Goldfinger_658.jpg"
+    "image_url": "/img/posters/Goldfinger_658.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Opération Tonnerre",
@@ -39765,7 +39940,11 @@
     "title_en": "Thunderball",
     "tmdb_verifie": true,
     "id": 693,
-    "image_url": "/img/posters/Operation_Tonnerre_660.jpg"
+    "image_url": "/img/posters/Operation_Tonnerre_660.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "On ne vit que deux fois",
@@ -39824,7 +40003,11 @@
     "title_en": "You Only Live Twice",
     "tmdb_verifie": true,
     "id": 694,
-    "image_url": "/img/posters/On_ne_vit_que_deux_fois_667.jpg"
+    "image_url": "/img/posters/On_ne_vit_que_deux_fois_667.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Au service secret de Sa Majesté",
@@ -39883,7 +40066,11 @@
     "title_en": "On Her Majesty's Secret Service",
     "tmdb_verifie": true,
     "id": 695,
-    "image_url": "/img/posters/Au_service_secret_de_Sa_Majeste_668.jpg"
+    "image_url": "/img/posters/Au_service_secret_de_Sa_Majeste_668.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Les diamants sont éternels",
@@ -39942,7 +40129,11 @@
     "title_en": "Diamonds Are Forever",
     "tmdb_verifie": true,
     "id": 696,
-    "image_url": "/img/posters/Les_diamants_sont_eternels_681.jpg"
+    "image_url": "/img/posters/Les_diamants_sont_eternels_681.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Vivre et laisser mourir",
@@ -40001,7 +40192,11 @@
     "title_en": "Live and Let Die",
     "tmdb_verifie": true,
     "id": 697,
-    "image_url": "/img/posters/Vivre_et_laisser_mourir_253.jpg"
+    "image_url": "/img/posters/Vivre_et_laisser_mourir_253.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "L'Homme au pistolet d'or",
@@ -40060,7 +40255,11 @@
     "title_en": "The Man with the Golden Gun",
     "tmdb_verifie": true,
     "id": 698,
-    "image_url": "/img/posters/L_Homme_au_pistolet_d_or_682.jpg"
+    "image_url": "/img/posters/L_Homme_au_pistolet_d_or_682.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "L'Espion qui m'aimait",
@@ -40119,7 +40318,11 @@
     "title_en": "The Spy Who Loved Me",
     "tmdb_verifie": true,
     "id": 699,
-    "image_url": "/img/posters/L_Espion_qui_m_aimait_691.jpg"
+    "image_url": "/img/posters/L_Espion_qui_m_aimait_691.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Moonraker",
@@ -40178,7 +40381,11 @@
     "title_en": "Moonraker",
     "tmdb_verifie": true,
     "id": 700,
-    "image_url": "/img/posters/Moonraker_698.jpg"
+    "image_url": "/img/posters/Moonraker_698.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Rien que pour vos yeux",
@@ -40237,7 +40444,11 @@
     "title_en": "For Your Eyes Only",
     "tmdb_verifie": true,
     "id": 701,
-    "image_url": "/img/posters/Rien_que_pour_vos_yeux_699.jpg"
+    "image_url": "/img/posters/Rien_que_pour_vos_yeux_699.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Octopussy",
@@ -40296,7 +40507,11 @@
     "title_en": "Octopussy",
     "tmdb_verifie": true,
     "id": 702,
-    "image_url": "/img/posters/Octopussy_700.jpg"
+    "image_url": "/img/posters/Octopussy_700.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Dangereusement vôtre",
@@ -40355,7 +40570,11 @@
     "title_en": "A View to a Kill",
     "tmdb_verifie": true,
     "id": 703,
-    "image_url": "/img/posters/Dangereusement_votre_707.jpg"
+    "image_url": "/img/posters/Dangereusement_votre_707.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Tuer n'est pas jouer",
@@ -40414,7 +40633,11 @@
     "title_en": "The Living Daylights",
     "tmdb_verifie": true,
     "id": 704,
-    "image_url": "/img/posters/Tuer_n_est_pas_jouer_708.jpg"
+    "image_url": "/img/posters/Tuer_n_est_pas_jouer_708.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Permis de tuer",
@@ -40473,7 +40696,11 @@
     "title_en": "Licence to Kill",
     "tmdb_verifie": true,
     "id": 705,
-    "image_url": "/img/posters/Permis_de_tuer_709.jpg"
+    "image_url": "/img/posters/Permis_de_tuer_709.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Meurs un autre jour",
@@ -40532,7 +40759,11 @@
     "title_en": "Die Another Day",
     "tmdb_verifie": true,
     "id": 706,
-    "image_url": "/img/posters/Meurs_un_autre_jour_36669.jpg"
+    "image_url": "/img/posters/Meurs_un_autre_jour_36669.jpg",
+    "nicknames": [
+      "james bond",
+      "007"
+    ]
   },
   {
     "name": "Le monde perdu : Jurassic Park",
@@ -42775,7 +43006,10 @@
     "title_en": "Pirates of the Caribbean: The Curse of the Black Pearl",
     "tmdb_verifie": true,
     "id": 744,
-    "image_url": "/img/posters/Pirates_des_Caraibes_La_Malediction_du_Black_Pearl_22.jpg"
+    "image_url": "/img/posters/Pirates_des_Caraibes_La_Malediction_du_Black_Pearl_22.jpg",
+    "nicknames": [
+      "jack sparrow"
+    ]
   },
   {
     "name": "Pirates des Caraïbes : Jusqu'au bout du monde",
@@ -42834,7 +43068,10 @@
     "title_en": "Pirates of the Caribbean: At World's End",
     "tmdb_verifie": true,
     "id": 745,
-    "image_url": "/img/posters/Pirates_des_Caraibes_Jusqu_au_bout_du_monde_285.jpg"
+    "image_url": "/img/posters/Pirates_des_Caraibes_Jusqu_au_bout_du_monde_285.jpg",
+    "nicknames": [
+      "jack sparrow"
+    ]
   },
   {
     "name": "Le Transporteur 2",
@@ -43070,7 +43307,11 @@
     "title_en": "X-Men: First Class",
     "tmdb_verifie": true,
     "id": 749,
-    "image_url": "/img/posters/X_Men_Le_Commencement_49538.jpg"
+    "image_url": "/img/posters/X_Men_Le_Commencement_49538.jpg",
+    "nicknames": [
+      "xmen",
+      "marvel"
+    ]
   },
   {
     "name": "Lara Croft : Tomb Raider, le berceau de la vie",
@@ -43483,7 +43724,11 @@
     "title_en": "The Amazing Spider-Man 2",
     "tmdb_verifie": true,
     "id": 756,
-    "image_url": "/img/posters/The_Amazing_Spider_Man_Le_Destin_d_un_heros_102382.jpg"
+    "image_url": "/img/posters/The_Amazing_Spider_Man_Le_Destin_d_un_heros_102382.jpg",
+    "nicknames": [
+      "spiderman",
+      "marvel"
+    ]
   },
   {
     "name": "Passager 57",

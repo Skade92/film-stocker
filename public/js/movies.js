@@ -108,7 +108,7 @@ function normalizeTitle(str) {
 
 // Titres sous lesquels on peut retrouver un film : français, anglais (title_en), titre d'origine (title_orig)
 function searchableTitles(m) {
-  return [m.name, m.title_en, m.title_orig].filter(Boolean).map(normalizeTitle);
+  return [m.name, m.title_en, m.title_orig, ...(m.nicknames || [])].filter(Boolean).map(normalizeTitle);
 }
 
 // ---------- Durée (curseur « durée maximum ») ----------
@@ -610,8 +610,8 @@ function actorFilmCardHtml(entry, currentId) {
   `;
 }
 
-function actorViewHtml(name, entries, currentMovie) {
-  const photo = (entries.find(e => e.photo) || {}).photo;
+function actorViewHtml(name, entries, currentMovie, fallbackPhoto) {
+  const photo = (entries.find(e => e.photo) || {}).photo || fallbackPhoto;
   const initials = name.split(/\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase();
   const here = entries.find(e => e.movie.id === currentMovie.id);
   const sorted = [...entries].sort((a, b) => a.movie.name.localeCompare(b.movie.name, 'fr'));
@@ -626,29 +626,137 @@ function actorViewHtml(name, entries, currentMovie) {
         <p class="actor-profile__count">${count} film${count > 1 ? 's' : ''} dans la collection</p>
       </div>
     </div>
-    <p class="modal__section-title">Ses films ici</p>
+    <div class="actor-tabs"><p class="modal__section-title">Ses films ici</p><button type="button" class="btn actor-all">🎬 Ses plus gros films</button></div>
     <div class="actor-films">${sorted.map(e => actorFilmCardHtml(e, currentMovie.id)).join('')}</div>
   `;
 }
 
-function openActor(name, currentMovie) {
-  const entries = getActorIndex().get(normalizeSearch(name));
-  if (!entries || !entries.length) return;
+function openActor(name, currentMovie, showAll) {
+  const entries = getActorIndex().get(normalizeSearch(name)) || [];
+  const photo = ((currentMovie.cast || []).find(c => c.a === name) || entries.find(e => e.photo) || {});
+  const photoPath = photo.p || photo.photo || '';
   closeTrailer();
   const box = document.getElementById('movie-modal-content');
   const view = document.createElement('div');
   view.className = 'modal__actor';
-  view.innerHTML = actorViewHtml(name, entries, currentMovie);
+  view.innerHTML = actorViewHtml(name, entries, currentMovie, photoPath);
   view.querySelector('.modal__actor-head button').addEventListener('click', closeTrailer);
   view.querySelectorAll('.actor-film').forEach(card => {
-    const open = () => openMovieModal(Number(card.dataset.id));
-    card.addEventListener('click', open);
-    card.addEventListener('keydown', e => { if (e.key === 'Enter') open(); });
+    onActivate(card, () => openFromActor(Number(card.dataset.id), name, currentMovie, false));
   });
+  const button = view.querySelector('.actor-all');
+  const title = view.querySelector('.actor-tabs p');
+  const grid = view.querySelector('.actor-films');
+  const ownHtml = grid.innerHTML;
+  const bindOwn = () => grid.querySelectorAll('.actor-film').forEach(card =>
+    onActivate(card, () => openFromActor(Number(card.dataset.id), name, currentMovie, false)));
+  let all = false;
+  const toggle = async () => {
+    if (all) {
+      all = false;
+      grid.innerHTML = ownHtml;
+      bindOwn();
+      title.textContent = 'Ses films ici';
+      button.textContent = '🎬 Ses plus gros films';
+      return;
+    }
+    button.disabled = true;
+    button.textContent = 'Chargement…';
+    try {
+      const { films } = await fetchTmdb({ acteur: name, photo: photoPath });
+      if (!view.isConnected) return;
+      all = true;
+      const items = films.map(f => ({ ...f, owned: ownedMovie(f) }));
+      const have = items.filter(f => f.owned).length;
+      title.textContent = `Ses plus gros films · ${have} sur ${items.length} dans la collection`;
+      grid.innerHTML = items.map(filmographyCardHtml).join('') || '<p>Aucun film trouvé.</p>';
+      grid.querySelectorAll('.related-card').forEach((card, i) => {
+        const f = items[i];
+        onActivate(card, () => f.owned
+          ? openFromActor(f.owned.id, name, currentMovie, true)
+          : openExternal(f, name, currentMovie, card));
+      });
+      button.textContent = '← Seulement ceux de la collection';
+    } catch (e) {
+      button.textContent = 'Indisponible, réessayer';
+      title.textContent = e.message;
+    }
+    button.disabled = false;
+  };
+  button.addEventListener('click', toggle);
+  if (showAll) toggle();
   box.appendChild(view);
   box.classList.add('actor-view');
   document.getElementById('movie-modal-overlay').scrollTop = 0;
   box.scrollTop = 0;
+}
+
+function onActivate(el, fn) {
+  el.addEventListener('click', fn);
+  el.addEventListener('keydown', e => { if (e.key === 'Enter') fn(); });
+}
+
+// ---------- Filmographie complète (TMDB, via /netlify/functions/tmdb) ----------
+
+async function fetchTmdb(params) {
+  const res = await fetch('/.netlify/functions/tmdb?' + new URLSearchParams(params));
+  const data = await res.json().catch(() => null);
+  if (!res.ok || !data) throw new Error((data && data.error) || 'Filmographie indisponible pour le moment.');
+  return data;
+}
+
+// Le film est-il dans la collection ? Par identifiant TMDB, sinon par titre s'il n'en a pas.
+function ownedMovie(f) {
+  return ALL_MOVIES.find(m => m.tmdb_id
+    ? Number(m.tmdb_id) === f.id && (m.tmdb_media || 'movie') === 'movie'
+    : normalizeTitle(m.name) === normalizeTitle(f.name));
+}
+
+function filmographyCardHtml(f) {
+  const own = f.owned;
+  const src = (own && own.image_url) || (f.poster ? 'https://image.tmdb.org/t/p/w342' + f.poster : '');
+  const name = own ? own.name : f.name;
+  return `
+    <div class="related-card${own ? '' : ' actor-film--missing'}" tabindex="0" role="button" aria-label="Voir la fiche de ${escapeHtml(name)}">
+      <div class="related-card__poster">${src ? `<img src="${escapeHtml(src)}" alt="" loading="lazy">` : posterPlaceholder(name)}${own ? '' : '<b class="saga-banner">NON POSSÉDÉ</b>'}</div>
+      <p class="related-card__title">${escapeHtml(name)}</p>
+      <p class="actor-film__role">${escapeHtml([f.annee, f.role].filter(Boolean).join(' · '))}</p>
+    </div>`;
+}
+
+function addActorBack(actor, fromMovie) {
+  const content = document.getElementById('movie-modal-content');
+  content.insertAdjacentHTML('afterbegin', `<div class="modal__surprise"><button type="button" class="btn">← Retour à ${escapeHtml(actor)}</button></div>`);
+  content.querySelector('.modal__surprise button').addEventListener('click', async () => {
+    await openMovieModal(fromMovie.id);
+    openActor(actor, fromMovie, true);
+  });
+}
+
+async function openFromActor(id, actor, fromMovie, fromAll) {
+  await openMovieModal(id);
+  if (fromAll) addActorBack(actor, fromMovie);
+}
+
+// Fiche d'un film qu'on ne possède pas : récupérée à la demande
+async function openExternal(f, actor, fromMovie, card) {
+  const id = -(1000000 + f.id);
+  window.MANQUANTS = window.MANQUANTS || [];
+  if (!window.MANQUANTS.some(m => m.id === id)) {
+    card.style.opacity = .5;
+    try {
+      const movie = await fetchTmdb({ film: f.id });
+      window.MANQUANTS.push({ ...movie, id, platforms: [], extern: true });
+    } catch (e) {
+      card.querySelector('.actor-film__role').textContent = e.message;
+      return;
+    } finally {
+      card.style.opacity = '';
+    }
+  }
+  if (!card.isConnected) return; // la fiche a été fermée entre-temps
+  await openMovieModal(id);
+  addActorBack(actor, fromMovie);
 }
 
 // Effet d'ouverture : la fiche sort de l'affiche cliquée en pivotant
@@ -770,6 +878,7 @@ function movieModalHtml(m) {
       <div class="modal__poster${canPlay ? ' modal__poster--play' : ''}"${canPlay ? ` data-trailer="${escapeHtml(m.trailer_url)}" tabindex="0" role="button" aria-label="Lancer la bande-annonce de ${escapeHtml(m.name)}"` : ''}>${poster}</div>
       <div>
         <h2 class="modal__title">${escapeHtml(m.name)}</h2>
+        ${m.extern ? '<p class="modal__missing">NON POSSÉDÉ</p>' : ''}
         ${m.title_en && normalizeTitle(m.title_en) !== normalizeTitle(m.name) ? `<p class="modal__subtitle">🇬🇧 ${escapeHtml(m.title_en)}</p>` : ''}
         <div class="modal__tags">
           ${m.type ? `<span class="tag tag-gold">${escapeHtml(m.type)}</span>` : ''}
