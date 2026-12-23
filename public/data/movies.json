@@ -42316,7 +42316,7 @@
     "platforms": [
       "DVD"
     ],
-    "trailer_url": "",
+    "trailer_url": "https://www.youtube.com/watch?v=dE9Uvyancvk",
     "intrigue": "Marcus Ray est représentant de jeans à Hong Kong, mais il est en réalité un agent spécial. Il découvre que la mafia russe et chinoise fomentent un complot pour mettre sur le marché des micro bombes, mais Marcus a un autre problème, il est accusé d'être au centre d'un trafic illégal de jeans.",
     "tmdb_id": 37498,
     "tmdb_media": "movie",
@@ -42366,7 +42366,8 @@
     "tmdb_verifie": true,
     "id": 728,
     "image_url": "/img/posters/Piege_a_Hong_Kong_37498.jpg",
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "nicknames": []
   },
   {
     "name": "Le Chacal",
