@@ -75,6 +75,9 @@ Elle affiche le site depuis le dossier `film-stocker` du Mac, avec en plus :
   les actions du Ménage et de l'Admin. La liste se met à jour sans recharger la page.
 - **🧹 Ménage** (app seulement) : affiches douteuses (image différente de celles de TMDB, ou deux fiches sur le
   même film TMDB), fiches sans bande-annonce et DVD sans description de boîtier, avec correction sur place.
+  Avec « 🔁 C’est un autre film », une fenêtre demande, après « C’est bien ce film », s’il faut garder ou
+  remplacer l’image et le synopsis (« Garder » est coché d’office). Le cast, la durée, les catégories et la
+  bande-annonce sont remplacés ; le titre, les plateformes, les surnoms et le boîtier ne changent pas.
   Cliquer sur une affiche ou un titre ouvre la fiche ; « ← Retour au ménage » ramène à la liste.
   « 🚫 Ne plus afficher » retire un film des listes « bande-annonce » ou « boîtier » (par exemple s'il n'a
   aucune bande-annonce) ; « Réafficher les films masqués » les fait revenir. « 📋 Copier les titres » copie les noms des films de la liste affichée, un par ligne. Pour les films sans bande-annonce, « 🔎 Proposer une vidéo » cherche sur YouTube (avec `fix_trailers.py`) et
@@ -259,7 +262,7 @@ Le petit serveur `python3 -m http.server` n'exécute pas cette fonction.
 ## Appliquer une mise à jour
 
 Chaque mise à jour est livrée avec un zip (`cineclub-maj-N.zip`, dans Téléchargements, où `N` augmente à chaque livraison) et cette commande.
-Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `18`) :
+Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `19`) :
 
 ```bash
 cd ~/Desktop/Perso/film-stocker && unzip -o ~/Downloads/cineclub-maj-N.zip && bash maj.sh
