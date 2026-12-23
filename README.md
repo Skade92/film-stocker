@@ -24,7 +24,7 @@ et le site est publié sur Netlify à chaque envoi sur GitHub.
   avec « NON POSSÉDÉ » sur ceux qui manquent ; chaque carte ouvre sa fiche.
 - **Surnoms** : la recherche trouve aussi les films par leurs surnoms (« batman » → *The Dark Knight*).
   Ils ne s'affichent pas ; on les gère dans l'app, bouton « ✎ Modifier » d'une fiche.
-  Quand tu ajoutes un surnom à un film d'une saga, l'app propose de l'ajouter aussi aux autres.
+  Quand tu ajoutes un surnom à un film d'une saga, l'app propose de l'ajouter aussi aux autres. De même quand tu en supprimes un.
 
 ## Structure du projet
 

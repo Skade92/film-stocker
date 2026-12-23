@@ -56,7 +56,10 @@
       }
     ],
     "title_en": "10,000 BC",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "nicknames": [
+      "10000"
+    ]
   },
   {
     "name": "1001 Pattes",
