@@ -2503,54 +2503,64 @@
   },
   {
     "name": "Archie",
-    "length": "1h10min",
+    "length": "1h11min",
     "type": "Dessin Animé",
-    "genre": "Animation / Aventure / Enfantin",
+    "genre": "Animation / Comédie / Enfantin",
     "platforms": [
       "DVD"
     ],
     "id": 42,
-    "image_url": "/img/posters/Archie.jpg",
-    "intrigue": "À Riverdale, l'essai de la nouvelle chaudière géothermique du lycée libère de la glace un homme des cavernes. Archie et ses amis se retrouvent avec la préhistoire sur les bras.",
-    "tmdb_id": 3747,
-    "tmdb_media": "tv",
+    "image_url": "/img/posters/Archie_2.jpg",
+    "intrigue": "Archie, adolescent plein d’énergie, mène une vie bien remplie à Riverdale où il connaît presque tout le monde. Très impliqué dans la vie de son école et de sa ville, Archie adore draguer les filles mais aussi résoudre les problèmes en tout genre… En essayant la nouvelle chaudière géothermique, le proviseur du lycée sort de sa prison de glace un homme des cavernes venu tout droit de la préhistoire…",
+    "tmdb_id": 52307,
+    "tmdb_media": "movie",
     "cast": [
       {
         "a": "Andrew Rannells",
-        "c": "Archie Andrews (voice)",
+        "c": "Archie Andrews (Voice)",
         "p": "/wOXFZssfq3wymBwuiMNVNBpPENB.jpg"
       },
       {
+        "a": "Camille Schmidt",
+        "c": "Veronica Lodge (Voice)",
+        "p": ""
+      },
+      {
         "a": "America Young",
-        "c": "Betty Cooper (voice)",
+        "c": "Betty Cooper (Voice)",
         "p": "/xxAr9L5Cto6q4H0nnxvhnnre1Qe.jpg"
       },
       {
-        "a": "Camille Schmidt",
-        "c": "Veronica Lodge (voice)",
-        "p": ""
-      },
-      {
         "a": "Chris Lundquist",
-        "c": "Jughead Jones (voice)",
-        "p": ""
-      },
-      {
-        "a": "Paul Sosso",
-        "c": "Reggie Mantle (voice)",
+        "c": "Jughead Jones (Voice)",
         "p": ""
       },
       {
         "a": "Ben Beck",
-        "c": "Dilton Doiley (voice)",
+        "c": "Dilton Doiley (Voice)",
+        "p": ""
+      },
+      {
+        "a": "Jerry Longe",
+        "c": "Moose (Voice)",
+        "p": ""
+      },
+      {
+        "a": "Tony Wike",
+        "c": "Principal Weatherbee (Voice)",
+        "p": ""
+      },
+      {
+        "a": "Paul Sosso",
+        "c": "Reggie Mantle (Voice)",
         "p": ""
       }
     ],
-    "title_en": "Archie's Weird Mysteries",
+    "title_en": "The Archies in JugMan",
     "tmdb_verifie": true,
     "dvd_look": "Tranche turquoise, titre rouge",
     "emplacement": "3-haut",
-    "annee": "1999"
+    "annee": "2002"
   },
   {
     "name": "Arrête moi si tu peux",

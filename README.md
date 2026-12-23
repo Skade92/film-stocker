@@ -44,6 +44,9 @@ Les rendus sont cumulatifs : appliquer seulement le dernier suffit. Le prompt de
 - **Durée maximum** (curseur), **tri** par nom, **Réinitialiser les filtres**. La recherche et les filtres
   restent dans l'adresse de la page (rechargement, partage).
 - **Sur téléphone** : glisser à gauche ou à droite change de fiche ; le site peut s'ajouter à l'écran d'accueil.
+- **Réseau faible** : en ligne, les affiches sont réduites à la taille de l'écran par Netlify Image CDN (les
+  fichiers d'origine ne changent pas). Le site, la liste des films et les affiches déjà vues restent sur
+  l'appareil et s'affichent même sans réseau.
 - **Sagas** : numéro du film (« film 3 sur 8 »), durée totale, et bouton « Afficher les manquants »
   qui montre les films non possédés.
 - **Comptes, commentaires** : voir les sections plus bas.
@@ -109,7 +112,8 @@ Elle affiche le site depuis le dossier `film-stocker` du Mac, avec en plus :
 Les ajouts et modifications écrivent dans `public/data/movies.json` et `public/img/posters/` : ils ne sont
 en ligne qu'après un **Push**. La clé TMDB, l'adresse du site et le compte choisi sont gardés dans
 `~/.cineclub.json`, hors du dépôt. Pour (re)construire l'app : `bash app/installer.command`
-(elle arrive dans `~/Applications`). Le dossier `app/` reste sur le Mac, il n'est pas dans Git.
+(elle arrive dans `~/Applications`). Le code de `app/` est sauvegardé dans Git (`maj.sh` l'ajoute au commit) ; `.venv`, `build` et `dist` en sont
+exclus, et la clé reste dans `~/.cineclub.json`. Le bouton **Push** de l'app n'envoie que les films et les affiches.
 L'app installée lit `app/app.py` et `app/add.js` dans ce dossier : la rouvrir suffit à prendre leurs changements.
 
 ## Structure du projet
@@ -127,6 +131,7 @@ film-stocker/
     data/movies.json           → LES DONNÉES : un objet par film possédé
     data/manquants.json        → fiches des films de saga non possédés (clé « Saga|numéro »)
     img/posters/, img/icons/   → affiches et icônes
+    sw.js                      → garde le site et les affiches sur l'appareil
     manifest.webmanifest       → icône et nom sur l'écran d'accueil du téléphone
   netlify/
     functions/profils.mjs      → comptes
@@ -134,7 +139,7 @@ film-stocker/
     functions/admin.mjs        → panneau admin
     functions/tmdb.mjs         → filmographies et fiches non possédées
     shared/guard.mjs           → IP bannies et journal d'activité
-  app/                         → l'app Mac (pas dans Git)
+  app/                         → l'app Mac (pas publiée sur le site)
     app.py                     → petit serveur local, TMDB, écriture de movies.json, Push
     add.js                     → boutons et fenêtres propres à l'app
     installer.command          → construit CineClub.app
@@ -287,7 +292,7 @@ Le petit serveur `python3 -m http.server` n'exécute pas cette fonction.
 ## Appliquer une mise à jour
 
 Chaque mise à jour est livrée avec un zip (`cineclub-maj-N.zip`, dans Téléchargements, où `N` augmente à chaque livraison) et cette commande.
-Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `27`) :
+Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `28`) :
 
 ```bash
 cd ~/Desktop/Perso/film-stocker && unzip -o ~/Downloads/cineclub-maj-N.zip && bash maj.sh

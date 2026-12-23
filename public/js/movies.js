@@ -387,9 +387,26 @@ function platformTagsHtml(platforms) {
   `).join('');
 }
 
+// Sur le site en ligne, Netlify envoie des affiches réduites à la taille voulue (l'app garde les originales).
+const LOCAL = ['127.0.0.1', 'localhost'].includes(location.hostname);
+function posterSrc(url, width = 360) {
+  if (LOCAL || !url.startsWith('/img/posters/')) return `src="${escapeHtml(url)}"`;
+  let path = url;
+  try { path = decodeURI(url); } catch (e) { /* nom contenant un % */ }
+  return `src="/.netlify/images?url=${encodeURIComponent(path)}&amp;w=${width}" data-full="${escapeHtml(url)}"`;
+}
+// Si la version réduite ne vient pas, on prend l'originale
+document.addEventListener('error', e => {
+  const img = e.target;
+  if (!img.dataset || !img.dataset.full) return;
+  e.stopPropagation();
+  img.src = img.dataset.full;
+  delete img.dataset.full;
+}, true);
+
 function movieCardHtml(m) {
   const poster = m.image_url
-    ? `<img src="${escapeHtml(m.image_url)}" alt="Affiche de ${escapeHtml(m.name)}" loading="lazy" onerror="this.parentElement.innerHTML='${posterPlaceholder(m.name).replace(/'/g, "\\'")}'">`
+    ? `<img ${posterSrc(m.image_url)} alt="Affiche de ${escapeHtml(m.name)}" loading="lazy" onerror="this.parentElement.innerHTML='${posterPlaceholder(m.name).replace(/'/g, "\\'")}'">`
     : posterPlaceholder(m.name);
 
   return `
@@ -599,7 +616,7 @@ function getActorIndex() {
 function actorFilmCardHtml(entry, currentId) {
   const m = entry.movie;
   const poster = m.image_url
-    ? `<img src="${escapeHtml(m.image_url)}" alt="Affiche de ${escapeHtml(m.name)}" loading="lazy" onerror="this.parentElement.innerHTML='${posterPlaceholder(m.name).replace(/'/g, "\\'")}'">`
+    ? `<img ${posterSrc(m.image_url)} alt="Affiche de ${escapeHtml(m.name)}" loading="lazy" onerror="this.parentElement.innerHTML='${posterPlaceholder(m.name).replace(/'/g, "\\'")}'">`
     : posterPlaceholder(m.name);
   return `
     <div class="related-card actor-film${m.id === currentId ? ' actor-film--current' : ''}" data-id="${m.id}" tabindex="0" role="button" aria-label="Voir la fiche de ${escapeHtml(m.name)}">
@@ -816,7 +833,7 @@ async function openMovieModal(id, source, context) {
 
 function relatedMovieCardHtml(m) {
   const poster = m.image_url
-    ? `<img src="${escapeHtml(m.image_url)}" alt="Affiche de ${escapeHtml(m.name)}" loading="lazy" onerror="this.parentElement.innerHTML='${posterPlaceholder(m.name).replace(/'/g, "\\'")}'">`
+    ? `<img ${posterSrc(m.image_url)} alt="Affiche de ${escapeHtml(m.name)}" loading="lazy" onerror="this.parentElement.innerHTML='${posterPlaceholder(m.name).replace(/'/g, "\\'")}'">`
     : posterPlaceholder(m.name);
 
   return `
@@ -857,7 +874,7 @@ function castHtml(m) {
 
 function movieModalHtml(m) {
   const poster = m.image_url
-    ? `<img src="${escapeHtml(m.image_url)}" alt="Affiche de ${escapeHtml(m.name)}">`
+    ? `<img ${posterSrc(m.image_url, 600)} alt="Affiche de ${escapeHtml(m.name)}">`
     : posterPlaceholder(m.name);
 
   const genres = splitGenres(m.genre);
