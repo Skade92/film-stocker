@@ -33,7 +33,7 @@ def save():
     os.replace(tmp, PATH)
 
 movies = json.loads(PATH.read_text(encoding="utf-8"))
-todo = [m for m in movies if m.get("tmdb_id") and not m.get("annee")]
+todo = [m for m in movies if m.get("tmdb_id") and "annee" not in m]
 if todo and not key:
     print("Années : ajoute ta clé TMDB dans l'app, puis relance maj.sh.")
 elif todo:
