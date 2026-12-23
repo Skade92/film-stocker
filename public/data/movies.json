@@ -9133,7 +9133,7 @@
       "disque dur"
     ],
     "id": 160,
-    "image_url": "/img/posters/Diego_Au_secours_du_gorfou_macaroni.png",
+    "image_url": "/img/posters/Diego_Au_secours_du_gorfou_macaroni.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=wOZPMjY8z1o",
     "intrigue": "Diego se rend en Antarctique pour sauver un manchot en détresse.",
     "tmdb_id": 1571404,
@@ -9161,7 +9161,9 @@
       }
     ],
     "title_en": "Diego",
-    "tmdb_verifie": true
+    "tmdb_verifie": true,
+    "dvd_look": "",
+    "nicknames": []
   },
   {
     "name": "Diego - Au secours du petit kinkajou",

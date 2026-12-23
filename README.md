@@ -34,6 +34,9 @@ Il existe aussi en app Mac, qui ajoute la gestion de la collection (voir « L'ap
   qui montre les films non possédés.
 - **Comptes, commentaires** : voir les sections plus bas.
 
+Dans les fenêtres « Ajouter » et « Modifier » de l'app, le bouton d'enregistrement reste toujours visible en bas,
+« Où est le film ? » est en haut et l'affiche se change dans un volet repliable.
+
 ## Surnoms
 
 La recherche trouve aussi les films par leurs surnoms (« batman » → *The Dark Knight*). Ils sont communs à
@@ -239,7 +242,7 @@ Le petit serveur `python3 -m http.server` n'exécute pas cette fonction.
 ## Appliquer une mise à jour
 
 Chaque mise à jour est livrée avec un zip (`cineclub-maj-N.zip`, dans Téléchargements, où `N` augmente à chaque livraison) et cette commande.
-Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `4`) :
+Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `5`) :
 
 ```bash
 cd ~/Desktop/Perso/film-stocker && unzip -o ~/Downloads/cineclub-maj-N.zip && bash maj.sh

@@ -939,3 +939,13 @@ label {
 .actor-tabs p { margin: 0; }
 .actor-film--missing .related-card__poster { border: 3px solid #e5484d; }
 .actor-film--missing .related-card__title { color: #ff6b6f; }
+
+/* ---------- Confort de lecture et de toucher ---------- */
+.toolbar select, .toolbar input[type="search"], .toolbar .btn, .toolbar .multi > button { min-height: 44px; }
+:is(button, a, input, select, textarea, summary):focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.modal__close { width: 44px; height: 44px; }
+@media (max-width: 600px) {
+  .toolbar > .multi:nth-child(4) { grid-column: 1 / -1; }
+  .modal__info .btn { width: 100%; justify-content: center; min-height: 48px; }
+  .modal__info > p { text-align: left; line-height: 1.6; }
+}
