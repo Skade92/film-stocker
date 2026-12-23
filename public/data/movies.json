@@ -178,7 +178,8 @@
     ],
     "title_en": "Cheaper by the Dozen",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "6-bas"
   },
   {
     "name": "17 ans encore",
@@ -299,7 +300,8 @@
     "title_en": "The Wing or the Thigh?",
     "title_orig": "L'Aile ou la Cuisse",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche jaune pâle, titre rouge"
+    "dvd_look": "Tranche jaune pâle, titre rouge",
+    "emplacement": "5-bas"
   },
   {
     "name": "2012",
@@ -359,7 +361,8 @@
     ],
     "title_en": "2012",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "24 heures chrono",
@@ -773,7 +776,8 @@
       }
     ],
     "title_en": "9 millimeter",
-    "dvd_look": "Tranche noire, grand titre rouge"
+    "dvd_look": "Tranche noire, grand titre rouge",
+    "emplacement": "1-haut"
   },
   {
     "name": "À Bout Portant",
@@ -833,7 +837,8 @@
     ],
     "title_en": "Point Blank",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "3-haut"
   },
   {
     "name": "A la dérive",
@@ -1070,7 +1075,8 @@
     ],
     "title_en": "Burnt",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "2-haut"
   },
   {
     "name": "Ad Astra",
@@ -1190,7 +1196,8 @@
         "p": "/kqFxXjJs4LX1SwtNzRsSEffr4xr.jpg"
       }
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-bas"
   },
   {
     "name": "Alex Rider - Stormbreaker",
@@ -1250,7 +1257,8 @@
     ],
     "title_en": "Stormbreaker",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche vert sombre, titre blanc"
+    "dvd_look": "Tranche vert sombre, titre blanc",
+    "emplacement": "6-haut"
   },
   {
     "name": "Alexandre",
@@ -1310,7 +1318,8 @@
     ],
     "title_en": "Alexander",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche gris-brun, titre blanc en lettres espacées"
+    "dvd_look": "Tranche gris-brun, titre blanc en lettres espacées",
+    "emplacement": "2-haut"
   },
   {
     "name": "Alias",
@@ -1370,7 +1379,8 @@
     ],
     "title_en": "Alias",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge, titre blanc"
+    "dvd_look": "Tranche rouge, titre blanc",
+    "emplacement": "5-haut"
   },
   {
     "name": "Alice au pays des merveilles",
@@ -1489,7 +1499,8 @@
     ],
     "title_en": "Alien",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre vert"
+    "dvd_look": "Tranche noire, titre vert",
+    "emplacement": "3-bas"
   },
   {
     "name": "Aliens",
@@ -1549,7 +1560,8 @@
     ],
     "title_en": "Aliens",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre vert-bleu"
+    "dvd_look": "Tranche noire, titre vert-bleu",
+    "emplacement": "6-haut"
   },
   {
     "name": "Alita Battle Angel",
@@ -1728,7 +1740,8 @@
     ],
     "title_en": "Alvin and the Chipmunks",
     "tmdb_verifie": true,
-    "dvd_look": "Coffret 1 + 2 : tranche rouge, titre jaune"
+    "dvd_look": "Coffret 1 + 2 : tranche rouge, titre jaune",
+    "emplacement": "3-haut"
   },
   {
     "name": "Alvin et les chipmunks 2",
@@ -1789,7 +1802,8 @@
     ],
     "title_en": "Alvin and the Chipmunks: The Squeakquel",
     "tmdb_verifie": true,
-    "dvd_look": "Coffret 1 + 2 : tranche rouge, titre jaune"
+    "dvd_look": "Coffret 1 + 2 : tranche rouge, titre jaune",
+    "emplacement": "3-haut"
   },
   {
     "name": "Alvin et les chipmunks 3",
@@ -2323,7 +2337,8 @@
     ],
     "title_en": "Annie",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge, titre blanc"
+    "dvd_look": "Tranche rouge, titre blanc",
+    "emplacement": "1-bas"
   },
   {
     "name": "Antartica",
@@ -2442,7 +2457,8 @@
     ],
     "title_en": "After You",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-haut"
   },
   {
     "name": "Archie",
@@ -2487,7 +2503,8 @@
     ],
     "title_en": "Archie",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche turquoise, titre rouge"
+    "dvd_look": "Tranche turquoise, titre rouge",
+    "emplacement": "3-haut"
   },
   {
     "name": "Arrête moi si tu peux",
@@ -2548,7 +2565,8 @@
     ],
     "title_en": "Catch Me If You Can",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre bleu"
+    "dvd_look": "Tranche blanche, titre bleu",
+    "emplacement": "3-bas"
   },
   {
     "name": "Arrietty",
@@ -3216,7 +3234,8 @@
     ],
     "title_en": "...First Do No Harm",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre gris clair"
+    "dvd_look": "Tranche noire, titre gris clair",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Australia",
@@ -3276,7 +3295,8 @@
     ],
     "title_en": "Australia",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire et bordeaux, titre blanc"
+    "dvd_look": "Tranche noire et bordeaux, titre blanc",
+    "emplacement": "6-bas"
   },
   {
     "name": "Aux Yeux de Tous",
@@ -3337,7 +3357,8 @@
     ],
     "title_en": "Secret in Their Eyes",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "Avant toi",
@@ -3457,7 +3478,8 @@
     ],
     "title_en": "Avatar",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu foncé, titre bleu clair"
+    "dvd_look": "Tranche bleu foncé, titre bleu clair",
+    "emplacement": "5-bas"
   },
   {
     "name": "Aviator",
@@ -3754,7 +3776,8 @@
     ],
     "title_en": "Backdraft",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre brun-orangé"
+    "dvd_look": "Tranche noire, titre brun-orangé",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Bad Boys",
@@ -3814,7 +3837,8 @@
     ],
     "title_en": "Bad Boys",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche orange, titre blanc"
+    "dvd_look": "Tranche orange, titre blanc",
+    "emplacement": "4-bas"
   },
   {
     "name": "Bad Boys 2",
@@ -3874,7 +3898,8 @@
     ],
     "title_en": "Bad Boys II",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre jaune"
+    "dvd_look": "Tranche noire, titre jaune",
+    "emplacement": "4-bas"
   },
   {
     "name": "Balto",
@@ -5027,7 +5052,8 @@
     ],
     "title_en": "Basic",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-haut"
   },
   {
     "name": "Belle Et Sebastien",
@@ -5147,7 +5173,8 @@
     ],
     "title_en": "Ben-Hur",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge, titre beige"
+    "dvd_look": "Tranche rouge, titre beige",
+    "emplacement": "5-bas"
   },
   {
     "name": "Benjamin Gates et le trésor des Templiers",
@@ -5445,7 +5472,8 @@
     ],
     "title_en": "Billy Elliot",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre gris fin"
+    "dvd_look": "Tranche blanche, titre gris fin",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Blacklight",
@@ -5565,7 +5593,8 @@
     ],
     "title_en": "Snow White and the Seven Dwarfs",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre blanc"
+    "dvd_look": "Tranche bleue, titre blanc",
+    "emplacement": "4-bas"
   },
   {
     "name": "Bling",
@@ -5743,7 +5772,8 @@
     ],
     "title_en": "Bloodsport",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre rouge écrit à la main"
+    "dvd_look": "Tranche noire, titre rouge écrit à la main",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Bohemian Rhapsody",
@@ -5803,7 +5833,8 @@
     ],
     "title_en": "Bohemian Rhapsody",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche violette, titre jaune"
+    "dvd_look": "Tranche violette, titre jaune",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Braquage a l'anglaise",
@@ -5981,7 +6012,8 @@
     ],
     "title_en": "Braveheart",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange, titre blanc"
+    "dvd_look": "Tranche rouge-orange, titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "Brice de Nice",
@@ -6041,7 +6073,8 @@
         "p": "/e0gryLs0wxbiMSwOr71F423rB39.jpg"
       }
     ],
-    "dvd_look": "Tranche jaune, titre noir"
+    "dvd_look": "Tranche jaune, titre noir",
+    "emplacement": "2-bas"
   },
   {
     "name": "Burlesque",
@@ -6160,7 +6193,8 @@
     ],
     "title_en": "Cadence",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre dans un cadre doré"
+    "dvd_look": "Tranche noire, titre dans un cadre doré",
+    "emplacement": "6-haut"
   },
   {
     "name": "Caillou",
@@ -6280,7 +6314,8 @@
     ],
     "title_en": "Camping",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu ciel, titre bleu foncé"
+    "dvd_look": "Tranche bleu ciel, titre bleu foncé",
+    "emplacement": "1-haut"
   },
   {
     "name": "Candy",
@@ -6402,7 +6437,8 @@
     "nicknames": [
       "marvel"
     ],
-    "dvd_look": "Tranche rouge sombre, titre blanc"
+    "dvd_look": "Tranche rouge sombre, titre blanc",
+    "emplacement": "4-haut"
   },
   {
     "name": "Cars",
@@ -6480,7 +6516,8 @@
     "cast": [],
     "title_en": "Cars 3",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge Disney Pixar, titre blanc"
+    "dvd_look": "Tranche rouge Disney Pixar, titre blanc",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Casino Royale",
@@ -6545,7 +6582,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "1-bas"
   },
   {
     "name": "Casper",
@@ -6605,7 +6643,8 @@
     ],
     "title_en": "Casper",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu-violet, titre blanc"
+    "dvd_look": "Tranche bleu-violet, titre blanc",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Catastrophe",
@@ -6630,7 +6669,8 @@
     ],
     "title_en": "Catastrophe",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu-violet, titre blanc"
+    "dvd_look": "Tranche bleu-violet, titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Ce Que Pensent Les Hommes",
@@ -6927,7 +6967,8 @@
     ],
     "title_en": "Charlie and the Chocolate Factory",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche à rayures rouges, titre rouge"
+    "dvd_look": "Tranche blanche à rayures rouges, titre rouge",
+    "emplacement": "2-bas"
   },
   {
     "name": "Charlie et ses drôles de dames",
@@ -6987,7 +7028,8 @@
     ],
     "title_en": "Charlie's Angels",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Chérie, j'ai rétréci les gosses",
@@ -7224,7 +7266,8 @@
     ],
     "title_en": "Cliffhanger",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Clochette et l'expédition féérique",
@@ -7462,7 +7505,8 @@
     ],
     "title_en": "Cocktail",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre rose écrit à la main"
+    "dvd_look": "Tranche noire, titre rose écrit à la main",
+    "emplacement": "2-bas"
   },
   {
     "name": "Coco",
@@ -7581,7 +7625,8 @@
     ],
     "title_en": "Mercury Rising",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Comme Cendrillon",
@@ -7700,7 +7745,8 @@
     ],
     "title_en": "Confessions of a Shopaholic",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre rose"
+    "dvd_look": "Tranche blanche, titre rose",
+    "emplacement": "4-bas"
   },
   {
     "name": "Coraline",
@@ -7937,7 +7983,8 @@
     ],
     "title_en": "Crocodile Jones: The Son of Indiana Dundee",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre bleu"
+    "dvd_look": "Tranche blanche, titre bleu",
+    "emplacement": "5-bas"
   },
   {
     "name": "Cruella",
@@ -8116,7 +8163,8 @@
     ],
     "title_en": "On The Ropes",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Dany Boon : À s'baraque et en ch'ti",
@@ -8141,7 +8189,8 @@
     ],
     "title_en": "Dany Boon à s'baraque et en ch'ti",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Daredevil",
@@ -8204,7 +8253,8 @@
     "nicknames": [
       "marvel"
     ],
-    "dvd_look": "Tranche sombre, titre rouge"
+    "dvd_look": "Tranche sombre, titre rouge",
+    "emplacement": "4-bas"
   },
   {
     "name": "Dauphins - Les Danseurs de l'Océan",
@@ -8223,7 +8273,8 @@
     "cast": [],
     "title_en": "National Geographic : Dauphins, les danseurs de l'océan",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche jaune, titre noir"
+    "dvd_look": "Tranche jaune, titre noir",
+    "emplacement": "6-bas"
   },
   {
     "name": "Death Train",
@@ -8283,7 +8334,8 @@
     ],
     "title_en": "Death Train",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "4-bas"
   },
   {
     "name": "Deep Impact",
@@ -8343,7 +8395,8 @@
     ],
     "title_en": "Deep Impact",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc et bleu"
+    "dvd_look": "Tranche noire, titre blanc et bleu",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Deja vu",
@@ -8462,7 +8515,8 @@
     ],
     "title_en": "Demandez la permission aux enfants !",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre bleu et rouge"
+    "dvd_look": "Tranche blanche, titre bleu et rouge",
+    "emplacement": "4-bas"
   },
   {
     "name": "Démineurs",
@@ -8818,7 +8872,8 @@
     ],
     "title_en": "Stuck on You",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre bleu"
+    "dvd_look": "Tranche blanche, titre bleu",
+    "emplacement": "6-bas"
   },
   {
     "name": "Deux Frères",
@@ -8878,7 +8933,8 @@
     ],
     "title_en": "Two Brothers",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre noir"
+    "dvd_look": "Tranche blanche, titre noir",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Die Hard - Piège de Cristal",
@@ -8938,7 +8994,8 @@
     ],
     "title_en": "Die Hard",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc et jaune"
+    "dvd_look": "Tranche noire, titre blanc et jaune",
+    "emplacement": "5-bas"
   },
   {
     "name": "Die Hard 2 - 58 Minutes pour Vivre",
@@ -8999,7 +9056,8 @@
     ],
     "title_en": "Die Hard 2",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Die Hard 3 - Une Journée en Enfer",
@@ -9059,7 +9117,8 @@
     ],
     "title_en": "Die Hard: With a Vengeance",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire « édition collector », titre blanc"
+    "dvd_look": "Tranche noire « édition collector », titre blanc",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Die Hard 4 - Retour en Enfer",
@@ -9119,7 +9178,8 @@
     ],
     "title_en": "Live Free or Die Hard",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-bas"
   },
   {
     "name": "Diego - A la rescousse du Jaguar",
@@ -9346,7 +9406,8 @@
     ],
     "title_en": "Dirty Dancing",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "1-milieu"
   },
   {
     "name": "Divergente",
@@ -9583,7 +9644,8 @@
     ],
     "title_en": "Collateral Damage",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Dora",
@@ -9889,7 +9951,8 @@
     ],
     "title_en": "Dumb and Dumber To",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "5-bas"
   },
   {
     "name": "Dune",
@@ -10127,7 +10190,8 @@
         "p": ""
       }
     ],
-    "dvd_look": "Tranche bordeaux, titre blanc"
+    "dvd_look": "Tranche bordeaux, titre blanc",
+    "emplacement": "6-bas"
   },
   {
     "name": "Eddie the Eagle",
@@ -10187,7 +10251,8 @@
     ],
     "title_en": "Eddie the Eagle",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre jaune"
+    "dvd_look": "Tranche bleue, titre jaune",
+    "emplacement": "5-bas"
   },
   {
     "name": "Effraction",
@@ -10365,7 +10430,8 @@
         "p": "/jnruNUJv57nNtO66SR3oJ5tQuM5.jpg"
       }
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "2-milieu"
   },
   {
     "name": "En route",
@@ -10426,7 +10492,8 @@
     ],
     "title_en": "Home",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu ciel, titre violet"
+    "dvd_look": "Tranche bleu ciel, titre violet",
+    "emplacement": "4-milieu"
   },
   {
     "name": "En Territoire Ennemi",
@@ -10486,7 +10553,8 @@
         "p": "/94C1eqU1IGj8IkWZNpRiimz77eW.jpg"
       }
     ],
-    "dvd_look": "Tranche orange-brun, titre blanc"
+    "dvd_look": "Tranche orange-brun, titre blanc",
+    "emplacement": "6-haut"
   },
   {
     "name": "En territoire ennemi 2",
@@ -10546,7 +10614,8 @@
     ],
     "title_en": "Behind Enemy Lines II: Axis of Evil",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "4-bas"
   },
   {
     "name": "Encanto",
@@ -10725,7 +10794,8 @@
     ],
     "title_en": "Epic",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu ciel, titre blanc"
+    "dvd_look": "Tranche bleu ciel, titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Excalibur l'épée magique",
@@ -10908,7 +10978,8 @@
       "fast furious",
       "fast and furious"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-haut"
   },
   {
     "name": "Fast & Furious 3 - Tokyo Drift",
@@ -10973,7 +11044,8 @@
       "fast furious",
       "fast and furious"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-haut"
   },
   {
     "name": "Fast & Furious 4",
@@ -11038,7 +11110,8 @@
       "fast furious",
       "fast and furious"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Fast & Furious 5",
@@ -11103,7 +11176,8 @@
       "fast furious",
       "fast and furious"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Fast & Furious 6",
@@ -11168,7 +11242,8 @@
       "fast furious",
       "fast and furious"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Fast & Furious 7",
@@ -11233,7 +11308,8 @@
       "fast furious",
       "fast and furious"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "3-haut"
   },
   {
     "name": "Fast & Furious 8",
@@ -11298,7 +11374,8 @@
       "fast furious",
       "fast and furious"
     ],
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Fast and Furious 2",
@@ -11363,7 +11440,8 @@
       "fast furious",
       "fast and furious"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-haut"
   },
   {
     "name": "Fast and Furious 9",
@@ -11605,7 +11683,8 @@
     ],
     "title_en": "Forrest Gump",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre bleu"
+    "dvd_look": "Tranche blanche, titre bleu",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Fous d'Irène",
@@ -11665,7 +11744,8 @@
     ],
     "title_en": "Me, Myself & Irene",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre bleu"
+    "dvd_look": "Tranche blanche, titre bleu",
+    "emplacement": "2-bas"
   },
   {
     "name": "Franklin",
@@ -11700,7 +11780,8 @@
     ],
     "title_en": "Franklin",
     "tmdb_verifie": true,
-    "dvd_look": "Plusieurs boîtiers (bleu, vert, orange), « Franklin » sur une étiquette blanche"
+    "dvd_look": "Plusieurs boîtiers (bleu, vert, orange), « Franklin » sur une étiquette blanche",
+    "emplacement": "1-milieu"
   },
   {
     "name": "Free guy",
@@ -11939,7 +12020,8 @@
     ],
     "title_en": "Gaston Lagaffe",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre vert et noir"
+    "dvd_look": "Tranche blanche, titre vert et noir",
+    "emplacement": "4-bas"
   },
   {
     "name": "Geisha",
@@ -11999,7 +12081,8 @@
     ],
     "title_en": "Memoirs of a Geisha",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-bas"
   },
   {
     "name": "Ghost in the shell",
@@ -12276,7 +12359,8 @@
     ],
     "title_en": "Gladiator",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche sombre à fond doré, titre jaune"
+    "dvd_look": "Tranche sombre à fond doré, titre jaune",
+    "emplacement": "1-milieu"
   },
   {
     "name": "Goal",
@@ -12336,7 +12420,8 @@
     ],
     "title_en": "Goal!",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "4-bas"
   },
   {
     "name": "Golden Eyes",
@@ -12401,7 +12486,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Goodbye Bafana",
@@ -12461,7 +12547,8 @@
     ],
     "title_en": "Goodbye Bafana",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche et noire, titre gris clair"
+    "dvd_look": "Tranche blanche et noire, titre gris clair",
+    "emplacement": "4-bas"
   },
   {
     "name": "Gran Turismo",
@@ -12639,7 +12726,8 @@
     ],
     "title_en": "Gremlins",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre bleu-gris"
+    "dvd_look": "Tranche noire, titre bleu-gris",
+    "emplacement": "2-bas"
   },
   {
     "name": "Gruffalo",
@@ -13362,7 +13450,8 @@
     ],
     "title_en": "Lock Up",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Haute Voltige",
@@ -13422,7 +13511,8 @@
     ],
     "title_en": "Entrapment",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche orange, titre blanc"
+    "dvd_look": "Tranche orange, titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Hitch, expert en séduction",
@@ -13482,7 +13572,8 @@
     ],
     "title_en": "Hitch",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge, titre blanc"
+    "dvd_look": "Tranche rouge, titre blanc",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Hitman",
@@ -13899,7 +13990,8 @@
     "nicknames": [
       "marvel"
     ],
-    "dvd_look": "Tranche noire, titre vert"
+    "dvd_look": "Tranche noire, titre vert",
+    "emplacement": "4-haut"
   },
   {
     "name": "Hunger Games",
@@ -14077,7 +14169,8 @@
     ],
     "title_en": "Abduction",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre rouge"
+    "dvd_look": "Tranche noire, titre rouge",
+    "emplacement": "3-haut"
   },
   {
     "name": "Il était une fois",
@@ -14137,7 +14230,8 @@
     ],
     "title_en": "Enchanted",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu nuit Disney, titre blanc"
+    "dvd_look": "Tranche bleu nuit Disney, titre blanc",
+    "emplacement": "1-bas"
   },
   {
     "name": "Inception",
@@ -14256,7 +14350,8 @@
     ],
     "title_en": "Incontrôlable",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue et beige, titre jaune"
+    "dvd_look": "Tranche bleue et beige, titre jaune",
+    "emplacement": "1-haut"
   },
   {
     "name": "Indiana Jones et l'arche perdue",
@@ -14435,7 +14530,8 @@
     ],
     "title_en": "Indiana Jones and the Kingdom of the Crystal Skull",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche sombre, titre doré"
+    "dvd_look": "Tranche sombre, titre doré",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Indiana Jones et le temple maudit",
@@ -14554,7 +14650,8 @@
     ],
     "title_en": "A.I. Artificial Intelligence",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche gris argenté, titre blanc"
+    "dvd_look": "Tranche gris argenté, titre blanc",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Interstellar",
@@ -14673,7 +14770,8 @@
     ],
     "title_en": "The Intouchables",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "2-haut"
   },
   {
     "name": "Invictus",
@@ -14733,7 +14831,8 @@
     ],
     "title_en": "Invictus",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre noir"
+    "dvd_look": "Tranche blanche, titre noir",
+    "emplacement": "2-bas"
   },
   {
     "name": "Jack Reacher",
@@ -14911,7 +15010,8 @@
         "p": "/3EomAOj76kFRctTFsVuLh2leR6z.jpg"
       }
     ],
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "James Bond - Demain ne meurt jamais",
@@ -14976,7 +15076,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc et rouge"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc et rouge",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Jappeloup",
@@ -15036,7 +15137,8 @@
     ],
     "title_en": "Jappeloup",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire et blanche, titre rouge"
+    "dvd_look": "Tranche noire et blanche, titre rouge",
+    "emplacement": "2-bas"
   },
   {
     "name": "Je suis une légende",
@@ -15097,7 +15199,8 @@
     ],
     "title_en": "I Am Legend",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "4-haut"
   },
   {
     "name": "Jeanne d'Arc",
@@ -15573,7 +15676,8 @@
     ],
     "title_en": "Jurassic Park",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche grise et rouge sombre, titre argenté"
+    "dvd_look": "Tranche grise et rouge sombre, titre argenté",
+    "emplacement": "1-milieu"
   },
   {
     "name": "Jurassic World",
@@ -15633,7 +15737,8 @@
     ],
     "title_en": "Jurassic World",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Justin",
@@ -15811,7 +15916,8 @@
     ],
     "title_en": "King Kong",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre bleu"
+    "dvd_look": "Tranche noire, titre bleu",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Kings",
@@ -15989,7 +16095,8 @@
     ],
     "title_en": "North Country",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre noir"
+    "dvd_look": "Tranche blanche, titre noir",
+    "emplacement": "3-bas"
   },
   {
     "name": "L'âge de glace",
@@ -16079,7 +16186,8 @@
     ],
     "title_en": "Ice Age: Continental Drift",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre blanc"
+    "dvd_look": "Tranche bleue, titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "L'âge de glace et la chasse aux oeufs",
@@ -16152,7 +16260,8 @@
     ],
     "title_en": "Ring of the Nibelungs",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre doré"
+    "dvd_look": "Tranche noire, titre doré",
+    "emplacement": "6-haut"
   },
   {
     "name": "L'arme fatale",
@@ -16449,7 +16558,8 @@
     ],
     "title_en": "Changeling",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre gris"
+    "dvd_look": "Tranche blanche, titre gris",
+    "emplacement": "3-bas"
   },
   {
     "name": "L'effet papillon",
@@ -16510,7 +16620,8 @@
     ],
     "title_en": "The Butterfly Effect",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu-vert, titre blanc"
+    "dvd_look": "Tranche bleu-vert, titre blanc",
+    "emplacement": "5-haut"
   },
   {
     "name": "L'Effrontée",
@@ -16570,7 +16681,8 @@
     ],
     "title_en": "An Impudent Girl",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche brun-rouge, titre blanc"
+    "dvd_look": "Tranche brun-rouge, titre blanc",
+    "emplacement": "3-bas"
   },
   {
     "name": "L'étudiante et Monsieur Henri",
@@ -16869,7 +16981,8 @@
     ],
     "title_en": "The President's Man",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre rouge"
+    "dvd_look": "Tranche bleue, titre rouge",
+    "emplacement": "1-milieu"
   },
   {
     "name": "L'Homme qui murmurait à l'oreille des chevaux",
@@ -16929,7 +17042,8 @@
     ],
     "title_en": "The Horse Whisperer",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-haut"
   },
   {
     "name": "L'Odyssée de Pi",
@@ -16989,7 +17103,8 @@
     ],
     "title_en": "Life of Pi",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre blanc"
+    "dvd_look": "Tranche bleue, titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "L'ours montagne",
@@ -17089,7 +17204,8 @@
     ],
     "title_en": "The 5th Wave",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche grise, titre noir"
+    "dvd_look": "Tranche grise, titre noir",
+    "emplacement": "5-milieu"
   },
   {
     "name": "La belle au bois dormant",
@@ -17444,7 +17560,8 @@
     ],
     "title_en": "Family Is Family",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre jaune"
+    "dvd_look": "Tranche bleue, titre jaune",
+    "emplacement": "1-haut"
   },
   {
     "name": "La chute du faucon noir",
@@ -17624,7 +17741,8 @@
     ],
     "title_en": "City of Angels",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "1-milieu"
   },
   {
     "name": "La Cité Des Enfants Perdus",
@@ -17802,7 +17920,8 @@
     ],
     "title_en": "La Déchirure",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche orange et jaune, titre blanc"
+    "dvd_look": "Tranche orange et jaune, titre blanc",
+    "emplacement": "6-bas"
   },
   {
     "name": "La doublure",
@@ -18335,7 +18454,8 @@
     ],
     "title_en": "War of the Worlds",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "3-haut"
   },
   {
     "name": "La Guerre des Roses",
@@ -18395,7 +18515,8 @@
     ],
     "title_en": "The War of the Roses",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre rouge sombre"
+    "dvd_look": "Tranche noire, titre rouge sombre",
+    "emplacement": "1-haut"
   },
   {
     "name": "La Légende de Despereaux",
@@ -18515,7 +18636,8 @@
     ],
     "title_en": "The Legend of Zorro",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre brun"
+    "dvd_look": "Tranche noire, titre brun",
+    "emplacement": "5-bas"
   },
   {
     "name": "La ligne Rouge",
@@ -18576,7 +18698,8 @@
     ],
     "title_en": "The Thin Red Line",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre gris fin"
+    "dvd_look": "Tranche blanche, titre gris fin",
+    "emplacement": "1-milieu"
   },
   {
     "name": "La Ligne Verte",
@@ -18636,7 +18759,8 @@
     ],
     "title_en": "The Green Mile",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "1-milieu"
   },
   {
     "name": "La maison de Mickey",
@@ -18890,7 +19014,8 @@
     "nicknames": [
       "jason bourne"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "1-milieu"
   },
   {
     "name": "La mission de chien Noël",
@@ -19009,7 +19134,8 @@
     ],
     "title_en": "La Vie en Rose",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "1-milieu"
   },
   {
     "name": "La Mort dans la Peau",
@@ -19073,7 +19199,8 @@
     "nicknames": [
       "jason bourne"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "1-milieu"
   },
   {
     "name": "La Nuit au musée 2",
@@ -19133,7 +19260,8 @@
     ],
     "title_en": "Night at the Museum: Battle of the Smithsonian",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu foncé, titre jaune"
+    "dvd_look": "Tranche bleu foncé, titre jaune",
+    "emplacement": "4-milieu"
   },
   {
     "name": "La Petite Sirene 2",
@@ -19486,7 +19614,8 @@
     ],
     "title_en": "The Round Up",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre rouge"
+    "dvd_look": "Tranche noire, titre rouge",
+    "emplacement": "5-bas"
   },
   {
     "name": "La Recrue",
@@ -19547,7 +19676,8 @@
     ],
     "title_en": "The Recruit",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "1-bas"
   },
   {
     "name": "La Reine des neiges",
@@ -19608,7 +19738,8 @@
     ],
     "title_en": "Frozen",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre blanc"
+    "dvd_look": "Tranche bleue, titre blanc",
+    "emplacement": "5-milieu"
   },
   {
     "name": "La reine des neiges 2",
@@ -19727,7 +19858,8 @@
     ],
     "title_en": "The Cabbage Soup",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche jaune pâle, titre rouge"
+    "dvd_look": "Tranche jaune pâle, titre rouge",
+    "emplacement": "2-milieu"
   },
   {
     "name": "La vengeance dans la peau",
@@ -19791,7 +19923,8 @@
     "nicknames": [
       "jason bourne"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "1-milieu"
   },
   {
     "name": "La véritable histoire du chat botté",
@@ -19895,7 +20028,8 @@
     ],
     "title_en": "The Life of David Gale",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "La Vie est Belle",
@@ -19956,7 +20090,8 @@
     "title_en": "Life Is Beautiful",
     "title_orig": "La vita è bella",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre rouge et jaune"
+    "dvd_look": "Tranche blanche, titre rouge et jaune",
+    "emplacement": "2-haut"
   },
   {
     "name": "La vie est un long fleuve tranquille",
@@ -20099,7 +20234,8 @@
     ],
     "title_en": "Lafesse dans l'camion !",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "1-haut"
   },
   {
     "name": "Lame de fond",
@@ -20218,7 +20354,8 @@
     ],
     "title_en": "The Heir Apparent: Largo Winch",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Le Bonheur est dans le pré",
@@ -20599,7 +20736,8 @@
     "title_en": "Frenchmen 3",
     "title_orig": "Le Cœur des hommes 3",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Le contrat",
@@ -20837,7 +20975,8 @@
     ],
     "title_en": "The Last Samurai",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche violet sombre, titre gris"
+    "dvd_look": "Tranche violet sombre, titre gris",
+    "emplacement": "4-haut"
   },
   {
     "name": "Le Diable s'habille en Prada",
@@ -20898,7 +21037,8 @@
     ],
     "title_en": "The Devil Wears Prada",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre noir, escarpin rouge"
+    "dvd_look": "Tranche blanche, titre noir, escarpin rouge",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Le discours d'un roi",
@@ -21076,7 +21216,8 @@
     ],
     "title_en": "Amélie",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche verte, titre jaune écrit à la main"
+    "dvd_look": "Tranche verte, titre jaune écrit à la main",
+    "emplacement": "2-haut"
   },
   {
     "name": "Le Fils du Français",
@@ -21136,7 +21277,8 @@
     ],
     "title_en": "The Frenchman's Son",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche illustrée beige et verte, titre jaune"
+    "dvd_look": "Tranche illustrée beige et verte, titre jaune",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Le garçon et la bête",
@@ -21315,7 +21457,8 @@
     ],
     "title_en": "The Gendarme and the Creatures from Outer Space",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu clair, photo à gauche, titre bleu foncé"
+    "dvd_look": "Tranche bleu clair, photo à gauche, titre bleu foncé",
+    "emplacement": "1-haut"
   },
   {
     "name": "Le Gendarme et les Gendarmettes",
@@ -21435,7 +21578,8 @@
     ],
     "title_en": "The Gendarme Gets Married",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu clair, photo à gauche, titre bleu foncé"
+    "dvd_look": "Tranche bleu clair, photo à gauche, titre bleu foncé",
+    "emplacement": "1-haut"
   },
   {
     "name": "Le Grinch",
@@ -21495,7 +21639,8 @@
     ],
     "title_en": "How the Grinch Stole Christmas",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu clair, titre vert"
+    "dvd_look": "Tranche bleu clair, titre vert",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Le Jour d'Après",
@@ -21555,7 +21700,8 @@
     ],
     "title_en": "The Day After Tomorrow",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu clair, titre bleu foncé"
+    "dvd_look": "Tranche bleu clair, titre bleu foncé",
+    "emplacement": "1-milieu"
   },
   {
     "name": "Le livre de la jungle",
@@ -21793,7 +21939,8 @@
     ],
     "title_en": "The Wizard of Oz",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche et rouge, titre noir"
+    "dvd_look": "Tranche blanche et rouge, titre noir",
+    "emplacement": "1-haut"
   },
   {
     "name": "Le Majordome",
@@ -21853,7 +22000,8 @@
     ],
     "title_en": "The Butler",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-haut"
   },
   {
     "name": "Le manoir magique",
@@ -22032,7 +22180,8 @@
         "p": "/jTyvGwwR1NFpvgDhcmuWZCM241w.jpg"
       }
     ],
-    "dvd_look": "Tranche vert sombre Disney, titre doré-vert"
+    "dvd_look": "Tranche vert sombre Disney, titre doré-vert",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Le monde de Narnia - Ch2",
@@ -22093,7 +22242,8 @@
     ],
     "title_en": "The Chronicles of Narnia: Prince Caspian",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu nuit Disney, titre blanc"
+    "dvd_look": "Tranche bleu nuit Disney, titre blanc",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Le monde de Narnia - Ch3",
@@ -22154,7 +22304,8 @@
     ],
     "title_en": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue (logo Fox), titre blanc"
+    "dvd_look": "Tranche bleue (logo Fox), titre blanc",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Le monde de Nemo",
@@ -22215,7 +22366,8 @@
     ],
     "title_en": "Finding Nemo",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre blanc"
+    "dvd_look": "Tranche bleue, titre blanc",
+    "emplacement": "5-haut"
   },
   {
     "name": "Le monde secret des emojis",
@@ -22352,7 +22504,8 @@
     "cast": [],
     "title_en": "Le pari",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, gros titre rouge"
+    "dvd_look": "Tranche blanche, gros titre rouge",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Le Patient Anglais",
@@ -22412,7 +22565,8 @@
     ],
     "title_en": "The English Patient",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche dorée « édition spéciale », titre clair"
+    "dvd_look": "Tranche dorée « édition spéciale », titre clair",
+    "emplacement": "2-haut"
   },
   {
     "name": "Le Petit Prince",
@@ -22472,7 +22626,8 @@
     ],
     "title_en": "The Little Prince",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche crème, titre brun écrit à la main"
+    "dvd_look": "Tranche crème, titre brun écrit à la main",
+    "emplacement": "6-bas"
   },
   {
     "name": "Le Pic de Dante",
@@ -22532,7 +22687,8 @@
     ],
     "title_en": "Dante's Peak",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu nuit, titre blanc"
+    "dvd_look": "Tranche bleu nuit, titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Le Prince d'Egypte",
@@ -22651,7 +22807,8 @@
       }
     ],
     "title_en": "When the Bough Breaks",
-    "dvd_look": "Tranche noire, titre jaune"
+    "dvd_look": "Tranche noire, titre jaune",
+    "emplacement": "3-bas"
   },
   {
     "name": "Le Roi lion 2",
@@ -22829,7 +22986,8 @@
         "p": "/muT3RZG9hiKaKojD751RcQ5tGEy.jpg"
       }
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-haut"
   },
   {
     "name": "Le Royaume de Ga'Hoole",
@@ -23007,7 +23165,8 @@
     ],
     "title_en": "Bridge to Terabithia",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu nuit, titre gris-bleu"
+    "dvd_look": "Tranche bleu nuit, titre gris-bleu",
+    "emplacement": "6-bas"
   },
   {
     "name": "Le Seigneur des Anneaux - La Communauté de l'anneau",
@@ -23072,7 +23231,8 @@
       "lotr",
       "sda"
     ],
-    "dvd_look": "Tranche noire, titre doré"
+    "dvd_look": "Tranche noire, titre doré",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Le Seigneur des Anneaux - Le Retour du Roi",
@@ -23200,7 +23360,8 @@
       "lotr",
       "sda"
     ],
-    "dvd_look": "Tranche brun-beige, titre clair"
+    "dvd_look": "Tranche brun-beige, titre clair",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Le Soldat (Laser Mission)",
@@ -23260,7 +23421,8 @@
     ],
     "title_en": "Laser Mission",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre jaune, « Brandon Lee » en blanc"
+    "dvd_look": "Tranche noire, titre jaune, « Brandon Lee » en blanc",
+    "emplacement": "3-haut"
   },
   {
     "name": "Le Substitut",
@@ -23320,7 +23482,8 @@
     ],
     "title_en": "The Replacements",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre rouge style tag"
+    "dvd_look": "Tranche noire, titre rouge style tag",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Le Substitut 2 : La Vengeance",
@@ -23380,7 +23543,8 @@
     ],
     "title_en": "The Substitute 2: School's Out",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc style tag"
+    "dvd_look": "Tranche noire, titre blanc style tag",
+    "emplacement": "5-haut"
   },
   {
     "name": "Le temps d'un automne",
@@ -23499,7 +23663,8 @@
     ],
     "title_en": "The Transporter",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre orange et noir"
+    "dvd_look": "Tranche blanche, titre orange et noir",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Le Voyage extraordinaire de Samy",
@@ -23678,7 +23843,8 @@
     ],
     "title_en": "The Next Three Days",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Les 4 Fantastiques",
@@ -23741,7 +23907,8 @@
     "nicknames": [
       "marvel"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Les 4 Fantastiques et le Surfer d'argent",
@@ -23804,7 +23971,8 @@
     "nicknames": [
       "marvel"
     ],
-    "dvd_look": "Tranche noire, titre blanc en petit, Surfer d'argent dessiné"
+    "dvd_look": "Tranche noire, titre blanc en petit, Surfer d'argent dessiné",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Les aristochats",
@@ -23865,7 +24033,8 @@
     ],
     "title_en": "The Aristocats",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rose, titre violet"
+    "dvd_look": "Tranche rose, titre violet",
+    "emplacement": "1-haut"
   },
   {
     "name": "Les Autres",
@@ -24103,7 +24272,8 @@
     ],
     "title_en": "Space Chimps",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire et bleue, titre blanc"
+    "dvd_look": "Tranche noire et bleue, titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Les Choristes",
@@ -24399,7 +24569,8 @@
         "p": "/oWv5U4r7NcIlQjs0IxMWE3dsx2l.jpg"
       }
     ],
-    "dvd_look": "Tranche verte, titre blanc"
+    "dvd_look": "Tranche verte, titre blanc",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Les enfants de Timpelbach",
@@ -24460,7 +24631,8 @@
     ],
     "title_en": "Trouble at Timpetill",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche brune, titre doré"
+    "dvd_look": "Tranche brune, titre doré",
+    "emplacement": "5-haut"
   },
   {
     "name": "Les enfants loups",
@@ -24579,7 +24751,8 @@
     ],
     "title_en": "Bad Spelling",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu-gris, titre blanc écrit à la craie"
+    "dvd_look": "Tranche bleu-gris, titre blanc écrit à la craie",
+    "emplacement": "2-haut"
   },
   {
     "name": "Les figures de l'ombre",
@@ -24816,7 +24989,8 @@
     ],
     "title_en": "Tears of the Sun",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche brune, titre blanc"
+    "dvd_look": "Tranche brune, titre blanc",
+    "emplacement": "2-haut"
   },
   {
     "name": "Les Minions",
@@ -25112,7 +25286,8 @@
     ],
     "title_en": "Little White Lies",
     "tmdb_verifie": true,
-    "dvd_look": "Boîtier Blu-ray (coque bleue), tranche orange"
+    "dvd_look": "Boîtier Blu-ray (coque bleue), tranche orange",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Les quatre filles du Docteur March",
@@ -25290,7 +25465,8 @@
     ],
     "title_en": "The Visitors",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre bleu"
+    "dvd_look": "Tranche blanche, titre bleu",
+    "emplacement": "5-bas"
   },
   {
     "name": "Limitless",
@@ -25540,7 +25716,8 @@
     ],
     "title_en": "Madagascar 3: Europe's Most Wanted",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche violette, titre jaune"
+    "dvd_look": "Tranche violette, titre jaune",
+    "emplacement": "2-haut"
   },
   {
     "name": "Madame Doubtfire",
@@ -25601,7 +25778,8 @@
     ],
     "title_en": "Mrs. Doubtfire",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Maléfique",
@@ -25960,7 +26138,8 @@
     ],
     "title_en": "Mary Poppins",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge Disney, titre blanc"
+    "dvd_look": "Tranche rouge Disney, titre blanc",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Matrix",
@@ -26021,7 +26200,8 @@
     ],
     "title_en": "The Matrix",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu nuit, titre blanc"
+    "dvd_look": "Tranche bleu nuit, titre blanc",
+    "emplacement": "1-bas"
   },
   {
     "name": "Matrix Reloaded",
@@ -26082,7 +26262,8 @@
     ],
     "title_en": "The Matrix Reloaded",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre vert pâle"
+    "dvd_look": "Tranche noire, titre vert pâle",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Matrix Revolutions",
@@ -26143,7 +26324,8 @@
     ],
     "title_en": "The Matrix Revolutions",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "3-haut"
   },
   {
     "name": "Mee-Shee : Le Secret des profondeurs",
@@ -26203,7 +26385,8 @@
     ],
     "title_en": "Mee-Shee: The Water Giant",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu-gris, titre noir"
+    "dvd_look": "Tranche bleu-gris, titre noir",
+    "emplacement": "4-bas"
   },
   {
     "name": "Men in Black II",
@@ -26322,7 +26505,8 @@
     ],
     "title_en": "Body of Lies",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc et rouge"
+    "dvd_look": "Tranche noire, titre blanc et rouge",
+    "emplacement": "2-haut"
   },
   {
     "name": "Merlin L'enchanteur",
@@ -26735,7 +26919,8 @@
     ],
     "title_en": "Mission: Impossible - Ghost Protocol",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, grand « M:I-4 » noir"
+    "dvd_look": "Tranche blanche, grand « M:I-4 » noir",
+    "emplacement": "3-bas"
   },
   {
     "name": "Mission Impossible - Rogue Nation",
@@ -26795,7 +26980,8 @@
     ],
     "title_en": "Mission: Impossible - Rogue Nation",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre gris"
+    "dvd_look": "Tranche blanche, titre gris",
+    "emplacement": "3-bas"
   },
   {
     "name": "Mission Impossible 1",
@@ -26914,7 +27100,8 @@
     ],
     "title_en": "Mission: Impossible II",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche jaune, grand « M:I-2 » noir"
+    "dvd_look": "Tranche jaune, grand « M:I-2 » noir",
+    "emplacement": "3-bas"
   },
   {
     "name": "Mission Impossible 3",
@@ -26974,7 +27161,8 @@
     ],
     "title_en": "Mission: Impossible III",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, grand « M:I-3 » noir"
+    "dvd_look": "Tranche bleue, grand « M:I-3 » noir",
+    "emplacement": "3-bas"
   },
   {
     "name": "Moi moche et méchant",
@@ -27093,7 +27281,8 @@
     ],
     "title_en": "Money Train",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Monsieur Popper et ses Pingouins",
@@ -27153,7 +27342,8 @@
     ],
     "title_en": "Mr. Popper's Penguins",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu ciel, titre blanc"
+    "dvd_look": "Tranche bleu ciel, titre blanc",
+    "emplacement": "6-bas"
   },
   {
     "name": "Monster House",
@@ -27214,7 +27404,8 @@
     ],
     "title_en": "Monster House",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre rouge sombre"
+    "dvd_look": "Tranche noire, titre rouge sombre",
+    "emplacement": "3-bas"
   },
   {
     "name": "Monstre Academy",
@@ -27749,7 +27940,8 @@
     ],
     "title_en": "Narco",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, gros titre rouge"
+    "dvd_look": "Tranche noire, gros titre rouge",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Ne le dis à personne",
@@ -28106,7 +28298,8 @@
     ],
     "title_en": "Ocean's Eleven",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-haut"
   },
   {
     "name": "Ocean's Twelve",
@@ -28166,7 +28359,8 @@
     ],
     "title_en": "Ocean's Twelve",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre noir"
+    "dvd_look": "Tranche blanche, titre noir",
+    "emplacement": "1-milieu"
   },
   {
     "name": "Once Upon a Time in Hollywood",
@@ -28462,7 +28656,8 @@
     ],
     "title_en": "Hostage",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre rouge"
+    "dvd_look": "Tranche noire, titre rouge",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Oui-Oui et le gâteau d'anniversaire géant",
@@ -28535,7 +28730,8 @@
     ],
     "title_en": "Out of Africa",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre noir"
+    "dvd_look": "Tranche blanche, titre noir",
+    "emplacement": "5-bas"
   },
   {
     "name": "Out of Time",
@@ -28595,7 +28791,8 @@
     ],
     "title_en": "Out of Time",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-haut"
   },
   {
     "name": "Paddington",
@@ -28715,7 +28912,8 @@
     ],
     "title_en": "Peter Pan",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu foncé, titre gris clair"
+    "dvd_look": "Tranche bleu foncé, titre gris clair",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Pas un Mot",
@@ -28775,7 +28973,8 @@
     ],
     "title_en": "Don't Say a Word",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre blanc"
+    "dvd_look": "Tranche bleue, titre blanc",
+    "emplacement": "5-bas"
   },
   {
     "name": "Peaceful Warrior",
@@ -28895,7 +29094,8 @@
     ],
     "title_en": "Percy Jackson: Sea of Monsters",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche brun-rouge, titre blanc"
+    "dvd_look": "Tranche brun-rouge, titre blanc",
+    "emplacement": "5-haut"
   },
   {
     "name": "Percy Jackson et le voleur de foudre",
@@ -29015,7 +29215,8 @@
     ],
     "title_en": "Peter Pan",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue Disney, titre jaune"
+    "dvd_look": "Tranche bleue Disney, titre jaune",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Picsou",
@@ -29134,7 +29335,8 @@
     ],
     "title_en": "Striking Distance",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Pirates des Caraïbes - Le Secret du coffre maudit",
@@ -29199,7 +29401,8 @@
       "jack sparrow",
       "Caraibes"
     ],
-    "dvd_look": "Tranche noire, titre blanc, grand « 2 » rouge"
+    "dvd_look": "Tranche noire, titre blanc, grand « 2 » rouge",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Pirates des Caraïbes - La Vengeance de Salazar",
@@ -29440,7 +29643,8 @@
     ],
     "title_en": "Hard Rain",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Point Break",
@@ -29500,7 +29704,8 @@
     ],
     "title_en": "Point Break",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "3-bas"
   },
   {
     "name": "Poucelina",
@@ -29619,7 +29824,8 @@
     ],
     "tmdb_verifie": true,
     "title_en": "The Best Man",
-    "dvd_look": "Tranche noire, titre blanc et jaune (« Taxis pour cible »)"
+    "dvd_look": "Tranche noire, titre blanc et jaune (« Taxis pour cible »)",
+    "emplacement": "1-milieu"
   },
   {
     "name": "Pour un garçon",
@@ -29679,7 +29885,8 @@
     ],
     "title_en": "About a Boy",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre bleu"
+    "dvd_look": "Tranche blanche, titre bleu",
+    "emplacement": "4-haut"
   },
   {
     "name": "Pretty Woman",
@@ -29920,7 +30127,8 @@
     "title_en": "The Listening",
     "title_orig": "In ascolto",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu-gris, grand titre blanc"
+    "dvd_look": "Tranche bleu-gris, grand titre blanc",
+    "emplacement": "3-bas"
   },
   {
     "name": "PS I Love You",
@@ -30162,7 +30370,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "1-bas"
   },
   {
     "name": "Raiponce",
@@ -30694,7 +30903,8 @@
     ],
     "title_en": "The Insider",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, gros titre rouge"
+    "dvd_look": "Tranche noire, gros titre rouge",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Rex Chien Pompier",
@@ -30754,7 +30964,8 @@
     ],
     "title_en": "Firehouse Dog",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Riders",
@@ -30814,7 +31025,8 @@
     ],
     "title_en": "Steal",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Rien à Déclarer",
@@ -30874,7 +31086,8 @@
     ],
     "title_en": "Nothing to Declare",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre blanc"
+    "dvd_look": "Tranche bleue, titre blanc",
+    "emplacement": "6-haut"
   },
   {
     "name": "Rio",
@@ -30935,7 +31148,8 @@
     ],
     "title_en": "Rio",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, gros titre coloré"
+    "dvd_look": "Tranche bleue, gros titre coloré",
+    "emplacement": "4-bas"
   },
   {
     "name": "Rio 2",
@@ -31054,7 +31268,8 @@
     ],
     "title_en": "Maximum Risk",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "Road House",
@@ -31114,7 +31329,8 @@
     ],
     "title_en": "Road House",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche violette, titre rose écrit à la main"
+    "dvd_look": "Tranche violette, titre rose écrit à la main",
+    "emplacement": "3-bas"
   },
   {
     "name": "Robinson Crusoe",
@@ -31234,7 +31450,8 @@
     ],
     "title_en": "The Rock",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, gros titre doré"
+    "dvd_look": "Tranche noire, gros titre doré",
+    "emplacement": "6-haut"
   },
   {
     "name": "Ron Débloque",
@@ -31353,7 +31570,8 @@
     ],
     "title_en": "RRRrrrr!!!",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue et verte, titre clair"
+    "dvd_look": "Tranche bleue et verte, titre clair",
+    "emplacement": "1-haut"
   },
   {
     "name": "Rules of Engagement",
@@ -31413,7 +31631,8 @@
     ],
     "title_en": "Rules of Engagement",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Ryan Initiative",
@@ -31532,7 +31751,8 @@
     ],
     "title_en": "S.W.A.T.",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "Safe House",
@@ -31651,7 +31871,8 @@
     ],
     "title_en": "The Kid",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche orange, titre noir"
+    "dvd_look": "Tranche orange, titre noir",
+    "emplacement": "4-haut"
   },
   {
     "name": "Salt",
@@ -31711,7 +31932,8 @@
     ],
     "title_en": "Salt",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "San Andreas",
@@ -31771,7 +31993,8 @@
     ],
     "title_en": "San Andreas",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-haut"
   },
   {
     "name": "Sans identité",
@@ -31890,7 +32113,8 @@
     ],
     "title_en": "Sans peur et sans reproche",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche brune, titre blanc"
+    "dvd_look": "Tranche brune, titre blanc",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Sauver ou périr",
@@ -32671,7 +32895,8 @@
     ],
     "title_en": "Scoop",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire et blanche, titre dans un cadre rouge"
+    "dvd_look": "Tranche noire et blanche, titre dans un cadre rouge",
+    "emplacement": "6-bas"
   },
   {
     "name": "Secret Défense",
@@ -32731,7 +32956,8 @@
     ],
     "title_en": "Secrets of State",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Séisme",
@@ -32791,7 +33017,8 @@
     ],
     "tmdb_verifie": true,
     "title_en": "Ground Zero",
-    "dvd_look": "Tranche brun-noir, gros titre gris clair"
+    "dvd_look": "Tranche brun-noir, gros titre gris clair",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Seul au Monde",
@@ -32851,7 +33078,8 @@
     ],
     "title_en": "Cast Away",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre gris"
+    "dvd_look": "Tranche blanche, titre gris",
+    "emplacement": "5-bas"
   },
   {
     "name": "Seul sur Mars",
@@ -32970,7 +33198,8 @@
     ],
     "title_en": "2 Alone in Paris",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu ciel, titre rouge"
+    "dvd_look": "Tranche bleu ciel, titre rouge",
+    "emplacement": "5-bas"
   },
   {
     "name": "Sexy Dance",
@@ -33031,7 +33260,8 @@
     ],
     "title_en": "Step Up",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc écrit à la main"
+    "dvd_look": "Tranche noire, titre blanc écrit à la main",
+    "emplacement": "6-bas"
   },
   {
     "name": "Sherlock Holmes",
@@ -33091,7 +33321,8 @@
     ],
     "title_en": "Sherlock Holmes",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche gris-bleu, titre blanc"
+    "dvd_look": "Tranche gris-bleu, titre blanc",
+    "emplacement": "3-haut"
   },
   {
     "name": "Shrek 2",
@@ -33388,7 +33619,8 @@
     ],
     "title_en": "Sinbad: Legend of the Seven Seas",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre doré"
+    "dvd_look": "Tranche bleue, titre doré",
+    "emplacement": "3-haut"
   },
   {
     "name": "Sixième Sens",
@@ -33448,7 +33680,8 @@
     ],
     "title_en": "The Sixth Sense",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc fin"
+    "dvd_look": "Tranche noire, titre blanc fin",
+    "emplacement": "2-bas"
   },
   {
     "name": "Skyfall",
@@ -33512,7 +33745,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche blanche, titre noir"
+    "dvd_look": "Tranche blanche, titre noir",
+    "emplacement": "1-bas"
   },
   {
     "name": "Slumdog Millionaire",
@@ -33572,7 +33806,8 @@
     ],
     "title_en": "Slumdog Millionaire",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "2-bas"
   },
   {
     "name": "Smile",
@@ -33691,7 +33926,8 @@
     ],
     "title_en": "Snake Eyes",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "Snatch",
@@ -33751,7 +33987,8 @@
     ],
     "title_en": "Snatch",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "Sniper",
@@ -33811,7 +34048,8 @@
     ],
     "title_en": "Sniper",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Sniper 2",
@@ -33871,7 +34109,8 @@
     ],
     "title_en": "Sniper 2",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre jaune"
+    "dvd_look": "Tranche noire, titre jaune",
+    "emplacement": "3-bas"
   },
   {
     "name": "Snoopy",
@@ -33932,7 +34171,8 @@
     ],
     "title_en": "The Peanuts Movie",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche jaune, titre noir"
+    "dvd_look": "Tranche jaune, titre noir",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Snowden (2016)",
@@ -34051,7 +34291,8 @@
     ],
     "title_en": "Rising Sun",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre jaune"
+    "dvd_look": "Tranche noire, titre jaune",
+    "emplacement": "1-milieu"
   },
   {
     "name": "Sonic",
@@ -34170,7 +34411,8 @@
     ],
     "title_en": "Ghostbusters",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche verte, titre blanc"
+    "dvd_look": "Tranche verte, titre blanc",
+    "emplacement": "1-bas"
   },
   {
     "name": "Souris City",
@@ -34289,7 +34531,8 @@
     ],
     "title_en": "Speed",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche dorée, titre noir"
+    "dvd_look": "Tranche dorée, titre noir",
+    "emplacement": "5-bas"
   },
   {
     "name": "Spider-Man",
@@ -34416,7 +34659,8 @@
       "spiderman",
       "marvel"
     ],
-    "dvd_look": "Tranche rouge sombre, titre argenté"
+    "dvd_look": "Tranche rouge sombre, titre argenté",
+    "emplacement": "1-milieu"
   },
   {
     "name": "Spider-Man 3",
@@ -34480,7 +34724,8 @@
       "spiderman",
       "marvel"
     ],
-    "dvd_look": "Tranche noire, titre argenté, motif toile d'araignée"
+    "dvd_look": "Tranche noire, titre argenté, motif toile d'araignée",
+    "emplacement": "3-bas"
   },
   {
     "name": "Spirit",
@@ -34600,7 +34845,8 @@
         "p": "/qRv2Es9rZoloullTbzss3I5j1Mp.jpg"
       }
     ],
-    "dvd_look": "Tranche orange, gros titre gris"
+    "dvd_look": "Tranche orange, gros titre gris",
+    "emplacement": "2-haut"
   },
   {
     "name": "Spy kids 2",
@@ -34661,7 +34907,8 @@
     ],
     "title_en": "Spy Kids 2: The Island of Lost Dreams",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc et rouge"
+    "dvd_look": "Tranche noire, titre blanc et rouge",
+    "emplacement": "2-milieu"
   },
   {
     "name": "Spy kids 4",
@@ -34781,7 +35028,8 @@
     ],
     "title_en": "Star Wars: Episode I - The Phantom Menace",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre doré"
+    "dvd_look": "Tranche noire, titre doré",
+    "emplacement": "5-bas"
   },
   {
     "name": "Star Wars 2 L'attaque des clones",
@@ -35195,7 +35443,8 @@
     ],
     "title_en": "Starship Troopers",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre jaune"
+    "dvd_look": "Tranche noire, titre jaune",
+    "emplacement": "3-bas"
   },
   {
     "name": "Starsky et Hutch",
@@ -35255,7 +35504,8 @@
     ],
     "title_en": "Starsky & Hutch",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge, titre blanc"
+    "dvd_look": "Tranche rouge, titre blanc",
+    "emplacement": "5-bas"
   },
   {
     "name": "Street Fighter",
@@ -35315,7 +35565,8 @@
     ],
     "title_en": "Street Fighter",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "Taken 2",
@@ -35375,7 +35626,8 @@
     ],
     "title_en": "Taken 2",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre rouge"
+    "dvd_look": "Tranche noire, titre rouge",
+    "emplacement": "3-bas"
   },
   {
     "name": "Taken 3",
@@ -35435,7 +35687,8 @@
     ],
     "title_en": "Taken 3",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc, « 3 » rouge"
+    "dvd_look": "Tranche noire, titre blanc, « 3 » rouge",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Taxi 3",
@@ -35495,7 +35748,8 @@
     ],
     "title_en": "Taxi 3",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre doré"
+    "dvd_look": "Tranche bleue, titre doré",
+    "emplacement": "5-haut"
   },
   {
     "name": "Tel Père Telle Fille",
@@ -35555,7 +35809,8 @@
     ],
     "tmdb_verifie": true,
     "title_en": "Teen Spirit",
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-haut"
   },
   {
     "name": "Tempête de boulettes géantes",
@@ -35972,7 +36227,8 @@
     "nicknames": [
       "batman"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "4-haut"
   },
   {
     "name": "The Dark Knight Rises",
@@ -36035,7 +36291,8 @@
     "nicknames": [
       "batman"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "2-haut"
   },
   {
     "name": "The Defender",
@@ -36085,7 +36342,8 @@
     ],
     "title_en": "The Defender",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre rouge et blanc"
+    "dvd_look": "Tranche noire, titre rouge et blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "The Greatest Showman",
@@ -36322,7 +36580,8 @@
     ],
     "title_en": "The Other Man",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre gris fin"
+    "dvd_look": "Tranche blanche, titre gris fin",
+    "emplacement": "4-haut"
   },
   {
     "name": "The Patriot, Le Chemin de la Liberté",
@@ -36441,7 +36700,8 @@
     ],
     "title_en": "The Substitute 3: Winner Takes All",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc style tag"
+    "dvd_look": "Tranche noire, titre blanc style tag",
+    "emplacement": "5-milieu"
   },
   {
     "name": "The Substitute 4",
@@ -36501,7 +36761,8 @@
     ],
     "title_en": "The Substitute: Failure Is Not an Option",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc style tag"
+    "dvd_look": "Tranche noire, titre blanc style tag",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Time out",
@@ -36739,7 +37000,8 @@
     ],
     "title_en": "Titanic",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre noir"
+    "dvd_look": "Tranche blanche, titre noir",
+    "emplacement": "1-bas"
   },
   {
     "name": "Tom et Jerry",
@@ -36977,7 +37239,8 @@
     ],
     "title_en": "Top Gun",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre blanc"
+    "dvd_look": "Tranche bleue, titre blanc",
+    "emplacement": "3-haut"
   },
   {
     "name": "Totally Spies",
@@ -37394,7 +37657,8 @@
     ],
     "title_en": "Transformers: Dark of the Moon",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche blanche, titre noir"
+    "dvd_look": "Tranche blanche, titre noir",
+    "emplacement": "3-bas"
   },
   {
     "name": "Transporteur 3",
@@ -37454,7 +37718,8 @@
     ],
     "title_en": "Transporter 3",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Treize Jours",
@@ -37514,7 +37779,8 @@
     ],
     "title_en": "Thirteen Days",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleue, titre blanc et rouge"
+    "dvd_look": "Tranche bleue, titre blanc et rouge",
+    "emplacement": "3-haut"
   },
   {
     "name": "Trois petites filles",
@@ -37574,7 +37840,8 @@
     ],
     "title_en": "Trois petites filles",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche beige, titre blanc"
+    "dvd_look": "Tranche beige, titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "Tron : L'Héritage",
@@ -37634,7 +37901,8 @@
     ],
     "title_en": "TRON: Legacy",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche bleu foncé Disney, titre bleu clair"
+    "dvd_look": "Tranche bleu foncé Disney, titre bleu clair",
+    "emplacement": "2-bas"
   },
   {
     "name": "True Romance",
@@ -37694,7 +37962,8 @@
     ],
     "title_en": "True Romance",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "6-bas"
   },
   {
     "name": "Turbo",
@@ -38168,7 +38437,8 @@
     ],
     "title_en": "Autumn in New York",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche orange-jaune, titre noir"
+    "dvd_look": "Tranche orange-jaune, titre noir",
+    "emplacement": "4-haut"
   },
   {
     "name": "Un Gars une Fille - Best Of",
@@ -38198,7 +38468,8 @@
     ],
     "title_en": "Un gars une fille - Best Of",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rose et bleue, titre blanc"
+    "dvd_look": "Tranche rose et bleue, titre blanc",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Un monde meilleur",
@@ -38258,7 +38529,8 @@
     ],
     "title_en": "Pay It Forward",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche beige, titre rouge"
+    "dvd_look": "Tranche beige, titre rouge",
+    "emplacement": "1-bas"
   },
   {
     "name": "Un monstre à Paris",
@@ -38455,7 +38727,8 @@
     ],
     "title_en": "Crimson Tide",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "USS Seaviper",
@@ -38500,7 +38773,8 @@
     ],
     "title_en": "USS Seaviper",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Vaïana",
@@ -38803,7 +39077,8 @@
     ],
     "title_en": "Vertical Limit",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "2-bas"
   },
   {
     "name": "Vice Versa",
@@ -38922,7 +39197,8 @@
     ],
     "title_en": "Journey 2: The Mysterious Island",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre doré"
+    "dvd_look": "Tranche noire, titre doré",
+    "emplacement": "6-bas"
   },
   {
     "name": "Wall-E",
@@ -39041,7 +39317,8 @@
     ],
     "title_en": "Wanted",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre rouge sombre"
+    "dvd_look": "Tranche noire, titre rouge sombre",
+    "emplacement": "6-bas"
   },
   {
     "name": "Waterworld",
@@ -39101,7 +39378,8 @@
     ],
     "title_en": "Waterworld",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-bas"
   },
   {
     "name": "Wildfire",
@@ -39161,7 +39439,8 @@
     ],
     "title_en": "Wildfire",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche rouge sombre, titre jaune"
+    "dvd_look": "Tranche rouge sombre, titre jaune",
+    "emplacement": "6-bas"
   },
   {
     "name": "Will hunting",
@@ -39459,7 +39738,8 @@
     ],
     "title_en": "World Trade Center",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche orange et crème, titre blanc"
+    "dvd_look": "Tranche orange et crème, titre blanc",
+    "emplacement": "6-milieu"
   },
   {
     "name": "World War Z",
@@ -39519,7 +39799,8 @@
     ],
     "title_en": "World War Z",
     "tmdb_verifie": true,
-    "dvd_look": "Tranche noire, titre blanc en petites lettres espacées"
+    "dvd_look": "Tranche noire, titre blanc en petites lettres espacées",
+    "emplacement": "3-milieu"
   },
   {
     "name": "X-Men - L'Affrontement Final",
@@ -39583,7 +39864,8 @@
       "xmen",
       "marvel"
     ],
-    "dvd_look": "Tranche noire, titre gris argenté"
+    "dvd_look": "Tranche noire, titre gris argenté",
+    "emplacement": "3-haut"
   },
   {
     "name": "X-Men 2",
@@ -39711,7 +39993,8 @@
       "xmen",
       "marvel"
     ],
-    "dvd_look": "Tranche noire, titre gris"
+    "dvd_look": "Tranche noire, titre gris",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Yamakasi",
@@ -40071,7 +40354,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-haut"
   },
   {
     "name": "Bons baisers de Russie",
@@ -40135,7 +40419,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-haut"
   },
   {
     "name": "Goldfinger",
@@ -40199,7 +40484,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-haut"
   },
   {
     "name": "Opération Tonnerre",
@@ -40263,7 +40549,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-haut"
   },
   {
     "name": "On ne vit que deux fois",
@@ -40327,7 +40614,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-haut"
   },
   {
     "name": "Au service secret de Sa Majesté",
@@ -40391,7 +40679,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre doré"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre doré",
+    "emplacement": "4-haut"
   },
   {
     "name": "Les diamants sont éternels",
@@ -40455,7 +40744,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre doré"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre doré",
+    "emplacement": "4-haut"
   },
   {
     "name": "Vivre et laisser mourir",
@@ -40519,7 +40809,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre doré"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre doré",
+    "emplacement": "4-haut"
   },
   {
     "name": "L'Homme au pistolet d'or",
@@ -40583,7 +40874,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-haut"
   },
   {
     "name": "L'Espion qui m'aimait",
@@ -40647,7 +40939,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Moonraker",
@@ -40711,7 +41004,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Rien que pour vos yeux",
@@ -40775,7 +41069,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Octopussy",
@@ -40839,7 +41134,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Dangereusement vôtre",
@@ -40903,7 +41199,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Tuer n'est pas jouer",
@@ -40967,7 +41264,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Permis de tuer",
@@ -41031,7 +41329,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc"
+    "dvd_look": "Tranche noire à dessin gris (collection James Bond), titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Meurs un autre jour",
@@ -41095,7 +41394,8 @@
       "james bond",
       "007"
     ],
-    "dvd_look": "Tranche bleu clair, titre rouge"
+    "dvd_look": "Tranche bleu clair, titre rouge",
+    "emplacement": "1-bas"
   },
   {
     "name": "Le monde perdu : Jurassic Park",
@@ -41155,7 +41455,8 @@
     "tmdb_verifie": true,
     "id": 707,
     "image_url": "/img/posters/Le_monde_perdu_Jurassic_Park_330.jpg",
-    "dvd_look": "Tranche noire, titre gris, logo rouge"
+    "dvd_look": "Tranche noire, titre gris, logo rouge",
+    "emplacement": "1-milieu"
   },
   {
     "name": "Tigerland",
@@ -41215,7 +41516,8 @@
     "tmdb_verifie": true,
     "id": 708,
     "image_url": "/img/posters/Tigerland_10687.jpg",
-    "dvd_look": "Tranche sombre, titre doré"
+    "dvd_look": "Tranche sombre, titre doré",
+    "emplacement": "1-bas"
   },
   {
     "name": "Les Ailes de l'enfer",
@@ -41275,7 +41577,8 @@
     "tmdb_verifie": true,
     "id": 709,
     "image_url": "/img/posters/Les_Ailes_de_l_enfer_1701.jpg",
-    "dvd_look": "Tranche orange et noire, titre blanc"
+    "dvd_look": "Tranche orange et noire, titre blanc",
+    "emplacement": "1-milieu"
   },
   {
     "name": "Le Jeu de la mort",
@@ -41336,7 +41639,8 @@
     "title_orig": "死亡遊戲",
     "id": 710,
     "image_url": "/img/posters/Le_Jeu_de_la_mort_13333.jpg",
-    "dvd_look": "Tranche blanche et bleue, titre gris"
+    "dvd_look": "Tranche blanche et bleue, titre gris",
+    "emplacement": "1-haut"
   },
   {
     "name": "La Première Étoile",
@@ -41396,7 +41700,8 @@
     "tmdb_verifie": true,
     "id": 711,
     "image_url": "/img/posters/La_Premiere_Etoile_15713.jpg",
-    "dvd_look": "Tranche bleue, titre blanc"
+    "dvd_look": "Tranche bleue, titre blanc",
+    "emplacement": "1-milieu"
   },
   {
     "name": "Tanguy",
@@ -41456,7 +41761,8 @@
     "tmdb_verifie": true,
     "id": 712,
     "image_url": "/img/posters/Tanguy_2029.jpg",
-    "dvd_look": "Tranche orange, titre blanc sur un cadre rouge"
+    "dvd_look": "Tranche orange, titre blanc sur un cadre rouge",
+    "emplacement": "1-bas"
   },
   {
     "name": "L'Année de Plomb",
@@ -41516,7 +41822,8 @@
     "tmdb_verifie": true,
     "id": 713,
     "image_url": "/img/posters/L_Annee_de_Plomb_31922.jpg",
-    "dvd_look": "Tranche brune, titre blanc"
+    "dvd_look": "Tranche brune, titre blanc",
+    "emplacement": "2-haut"
   },
   {
     "name": "Les chemins de la dignité",
@@ -41576,7 +41883,8 @@
     "tmdb_verifie": true,
     "id": 714,
     "image_url": "/img/posters/Les_chemins_de_la_dignite_11978.jpg",
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "2-haut"
   },
   {
     "name": "Inspecteur Gadget 2",
@@ -41636,7 +41944,8 @@
     "tmdb_verifie": true,
     "id": 715,
     "image_url": "/img/posters/Inspecteur_Gadget_2_19766.jpg",
-    "dvd_look": "Tranche noire Disney, titre gris-bleu"
+    "dvd_look": "Tranche noire Disney, titre gris-bleu",
+    "emplacement": "2-haut"
   },
   {
     "name": "Sherlock Holmes : Jeu d'ombres",
@@ -41696,7 +42005,8 @@
     "tmdb_verifie": true,
     "id": 716,
     "image_url": "/img/posters/Sherlock_Holmes_Jeu_d_ombres_58574.jpg",
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "2-haut"
   },
   {
     "name": "La Couleur des sentiments",
@@ -41756,7 +42066,8 @@
     "tmdb_verifie": true,
     "id": 717,
     "image_url": "/img/posters/La_Couleur_des_sentiments_50014.jpg",
-    "dvd_look": "Tranche jaune, titre noir"
+    "dvd_look": "Tranche jaune, titre noir",
+    "emplacement": "2-bas"
   },
   {
     "name": "Les Nuits avec mon ennemi",
@@ -41816,7 +42127,8 @@
     "tmdb_verifie": true,
     "id": 718,
     "image_url": "/img/posters/Les_Nuits_avec_mon_ennemi_7442.jpg",
-    "dvd_look": "Tranche noire, titre gris clair en petit"
+    "dvd_look": "Tranche noire, titre gris clair en petit",
+    "emplacement": "2-bas"
   },
   {
     "name": "Taken",
@@ -41876,7 +42188,8 @@
     "tmdb_verifie": true,
     "id": 719,
     "image_url": "/img/posters/Taken_8681.jpg",
-    "dvd_look": "Tranche noire, titre rouge sombre"
+    "dvd_look": "Tranche noire, titre rouge sombre",
+    "emplacement": "3-haut"
   },
   {
     "name": "Double Team",
@@ -41936,7 +42249,8 @@
     "tmdb_verifie": true,
     "id": 720,
     "image_url": "/img/posters/Double_Team_9405.jpg",
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "3-haut"
   },
   {
     "name": "Double Détente",
@@ -41996,7 +42310,8 @@
     "tmdb_verifie": true,
     "id": 721,
     "image_url": "/img/posters/Double_Detente_9604.jpg",
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "3-haut"
   },
   {
     "name": "Desperado",
@@ -42056,7 +42371,8 @@
     "tmdb_verifie": true,
     "id": 722,
     "image_url": "/img/posters/Desperado_8068.jpg",
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Black Dog",
@@ -42116,7 +42432,8 @@
     "tmdb_verifie": true,
     "id": 723,
     "image_url": "/img/posters/Black_Dog_18316.jpg",
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Cavale sans issue",
@@ -42176,7 +42493,8 @@
     "tmdb_verifie": true,
     "id": 724,
     "image_url": "/img/posters/Cavale_sans_issue_10413.jpg",
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "3-haut"
   },
   {
     "name": "Négociateur",
@@ -42236,7 +42554,8 @@
     "tmdb_verifie": true,
     "id": 725,
     "image_url": "/img/posters/Negociateur_9631.jpg",
-    "dvd_look": "Tranche rouge, titre blanc"
+    "dvd_look": "Tranche rouge, titre blanc",
+    "emplacement": "3-milieu"
   },
   {
     "name": "Poursuite",
@@ -42296,7 +42615,8 @@
     "tmdb_verifie": true,
     "id": 726,
     "image_url": "/img/posters/Poursuite_12123.jpg",
-    "dvd_look": "Tranche bleue, titre jaune"
+    "dvd_look": "Tranche bleue, titre jaune",
+    "emplacement": "3-bas"
   },
   {
     "name": "Piège en haute mer",
@@ -42356,7 +42676,8 @@
     "tmdb_verifie": true,
     "id": 727,
     "image_url": "/img/posters/Piege_en_haute_mer_8845.jpg",
-    "dvd_look": "Tranche blanche, titre noir"
+    "dvd_look": "Tranche blanche, titre noir",
+    "emplacement": "3-bas"
   },
   {
     "name": "Piège à Hong Kong",
@@ -42417,7 +42738,8 @@
     "id": 728,
     "image_url": "/img/posters/Piege_a_Hong_Kong_37498.jpg",
     "dvd_look": "Tranche rouge-orange « Action », titre blanc",
-    "nicknames": []
+    "nicknames": [],
+    "emplacement": "4-milieu"
   },
   {
     "name": "Le Chacal",
@@ -42477,7 +42799,8 @@
     "tmdb_verifie": true,
     "id": 729,
     "image_url": "/img/posters/Le_Chacal_4824.jpg",
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Ennemis rapprochés",
@@ -42537,7 +42860,8 @@
     "tmdb_verifie": true,
     "id": 730,
     "image_url": "/img/posters/Ennemis_rapproches_4477.jpg",
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Le Fan",
@@ -42597,7 +42921,8 @@
     "tmdb_verifie": true,
     "id": 731,
     "image_url": "/img/posters/Le_Fan_9566.jpg",
-    "dvd_look": "Tranche rouge-orange « Action », titre blanc"
+    "dvd_look": "Tranche rouge-orange « Action », titre blanc",
+    "emplacement": "4-milieu"
   },
   {
     "name": "Collatéral",
@@ -42657,7 +42982,8 @@
     "tmdb_verifie": true,
     "id": 732,
     "image_url": "/img/posters/Collateral_1538.jpg",
-    "dvd_look": "Tranche brune, titre blanc"
+    "dvd_look": "Tranche brune, titre blanc",
+    "emplacement": "4-bas"
   },
   {
     "name": "Le Collectionneur",
@@ -42717,7 +43043,8 @@
     "tmdb_verifie": true,
     "id": 733,
     "image_url": "/img/posters/Le_Collectionneur_9437.jpg",
-    "dvd_look": "Tranche orange, titre noir"
+    "dvd_look": "Tranche orange, titre noir",
+    "emplacement": "4-bas"
   },
   {
     "name": "Capitaine Phillips",
@@ -42777,7 +43104,8 @@
     "tmdb_verifie": true,
     "id": 734,
     "image_url": "/img/posters/Capitaine_Phillips_109424.jpg",
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "4-bas"
   },
   {
     "name": "Une bouteille à la mer",
@@ -42837,7 +43165,8 @@
     "tmdb_verifie": true,
     "id": 735,
     "image_url": "/img/posters/Une_bouteille_a_la_mer_10207.jpg",
-    "dvd_look": "Tranche beige, titre gris"
+    "dvd_look": "Tranche beige, titre gris",
+    "emplacement": "4-bas"
   },
   {
     "name": "L'Amour à tout prix",
@@ -42897,7 +43226,8 @@
     "tmdb_verifie": true,
     "id": 736,
     "image_url": "/img/posters/L_Amour_a_tout_prix_2064.jpg",
-    "dvd_look": "Tranche blanche, titre rouge écrit à la main"
+    "dvd_look": "Tranche blanche, titre rouge écrit à la main",
+    "emplacement": "4-bas"
   },
   {
     "name": "Bruce tout-puissant",
@@ -42957,7 +43287,8 @@
     "tmdb_verifie": true,
     "id": 737,
     "image_url": "/img/posters/Bruce_tout_puissant_310.jpg",
-    "dvd_look": "Tranche bleue, titre blanc et rouge"
+    "dvd_look": "Tranche bleue, titre blanc et rouge",
+    "emplacement": "4-bas"
   },
   {
     "name": "U.S. Marshals",
@@ -43017,7 +43348,8 @@
     "tmdb_verifie": true,
     "id": 738,
     "image_url": "/img/posters/U_S_Marshals_11808.jpg",
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "4-bas"
   },
   {
     "name": "Bleu d'Enfer",
@@ -43077,7 +43409,8 @@
     "tmdb_verifie": true,
     "id": 739,
     "image_url": "/img/posters/Bleu_d_Enfer_11968.jpg",
-    "dvd_look": "Tranche rouge et bleue, titre bleu"
+    "dvd_look": "Tranche rouge et bleue, titre bleu",
+    "emplacement": "4-bas"
   },
   {
     "name": "Rencontre avec Joe Black",
@@ -43137,7 +43470,8 @@
     "tmdb_verifie": true,
     "id": 740,
     "image_url": "/img/posters/Rencontre_avec_Joe_Black_297.jpg",
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "4-bas"
   },
   {
     "name": "Transformers",
@@ -43197,7 +43531,8 @@
     "tmdb_verifie": true,
     "id": 741,
     "image_url": "/img/posters/Transformers_1858.jpg",
-    "dvd_look": "Tranche noire, titre argenté"
+    "dvd_look": "Tranche noire, titre argenté",
+    "emplacement": "4-bas"
   },
   {
     "name": "Transformers 2 : La Revanche",
@@ -43257,7 +43592,8 @@
     "tmdb_verifie": true,
     "id": 742,
     "image_url": "/img/posters/Transformers_2_La_Revanche_8373.jpg",
-    "dvd_look": "Tranche noire, titre argenté"
+    "dvd_look": "Tranche noire, titre argenté",
+    "emplacement": "4-bas"
   },
   {
     "name": "Edge of Tomorrow",
@@ -43317,7 +43653,8 @@
     "tmdb_verifie": true,
     "id": 743,
     "image_url": "/img/posters/Edge_of_Tomorrow_137113.jpg",
-    "dvd_look": "Tranche noire, titre rouge sombre"
+    "dvd_look": "Tranche noire, titre rouge sombre",
+    "emplacement": "3-bas"
   },
   {
     "name": "Pirates des Caraïbes : La Malédiction du Black Pearl",
@@ -43381,7 +43718,8 @@
       "jack sparrow",
       "Caraibes"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Pirates des Caraïbes : Jusqu'au bout du monde",
@@ -43445,7 +43783,8 @@
       "jack sparrow",
       "Caraibes"
     ],
-    "dvd_look": "Tranche noire, titre blanc, grand « 3 » rouge"
+    "dvd_look": "Tranche noire, titre blanc, grand « 3 » rouge",
+    "emplacement": "6-haut"
   },
   {
     "name": "Le Transporteur 2",
@@ -43505,7 +43844,8 @@
     "tmdb_verifie": true,
     "id": 746,
     "image_url": "/img/posters/Le_Transporteur_2_9335.jpg",
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-haut"
   },
   {
     "name": "Le Gendarme en balade",
@@ -43565,7 +43905,8 @@
     "tmdb_verifie": true,
     "id": 747,
     "image_url": "/img/posters/Le_Gendarme_en_balade_11913.jpg",
-    "dvd_look": "Tranche bleu clair, photo à gauche, titre bleu foncé"
+    "dvd_look": "Tranche bleu clair, photo à gauche, titre bleu foncé",
+    "emplacement": "5-haut"
   },
   {
     "name": "Le Hobbit : Un voyage inattendu",
@@ -43625,7 +43966,8 @@
     "tmdb_verifie": true,
     "id": 748,
     "image_url": "/img/posters/Le_Hobbit_Un_voyage_inattendu_49051.jpg",
-    "dvd_look": "Tranche brun sombre, titre doré"
+    "dvd_look": "Tranche brun sombre, titre doré",
+    "emplacement": "5-haut"
   },
   {
     "name": "X-Men : Le Commencement",
@@ -43689,7 +44031,8 @@
       "xmen",
       "marvel"
     ],
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-haut"
   },
   {
     "name": "Lara Croft : Tomb Raider, le berceau de la vie",
@@ -43749,7 +44092,8 @@
     "tmdb_verifie": true,
     "id": 750,
     "image_url": "/img/posters/Lara_Croft_Tomb_Raider_le_berceau_de_la_vie_1996.jpg",
-    "dvd_look": "Tranche noire, titre doré"
+    "dvd_look": "Tranche noire, titre doré",
+    "emplacement": "5-haut"
   },
   {
     "name": "Star Trek",
@@ -43809,7 +44153,8 @@
     "tmdb_verifie": true,
     "id": 751,
     "image_url": "/img/posters/Star_Trek_13475.jpg",
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-haut"
   },
   {
     "name": "Taxi",
@@ -43869,7 +44214,8 @@
     "tmdb_verifie": true,
     "id": 752,
     "image_url": "/img/posters/Taxi_2330.jpg",
-    "dvd_look": "Tranche noire, titre doré"
+    "dvd_look": "Tranche noire, titre doré",
+    "emplacement": "3-bas"
   },
   {
     "name": "Taxi 2",
@@ -43929,7 +44275,8 @@
     "tmdb_verifie": true,
     "id": 753,
     "image_url": "/img/posters/Taxi_2_2332.jpg",
-    "dvd_look": "Tranche noire, titre doré, grand « 2 »"
+    "dvd_look": "Tranche noire, titre doré, grand « 2 »",
+    "emplacement": "5-haut"
   },
   {
     "name": "Taxi 4",
@@ -43989,7 +44336,8 @@
     "tmdb_verifie": true,
     "id": 754,
     "image_url": "/img/posters/Taxi_4_2335.jpg",
-    "dvd_look": "Tranche noire, titre doré"
+    "dvd_look": "Tranche noire, titre doré",
+    "emplacement": "5-bas"
   },
   {
     "name": "Tron",
@@ -44049,7 +44397,8 @@
     "tmdb_verifie": true,
     "id": 755,
     "image_url": "/img/posters/Tron_97.jpg",
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "5-haut"
   },
   {
     "name": "The Amazing Spider-Man : Le Destin d'un héros",
@@ -44113,7 +44462,8 @@
       "spiderman",
       "marvel"
     ],
-    "dvd_look": "Tranche bleu nuit, titre blanc"
+    "dvd_look": "Tranche bleu nuit, titre blanc",
+    "emplacement": "5-milieu"
   },
   {
     "name": "Passager 57",
@@ -44173,7 +44523,8 @@
     "tmdb_verifie": true,
     "id": 757,
     "image_url": "/img/posters/Passager_57_10538.jpg",
-    "dvd_look": "Tranche noire, titre rouge"
+    "dvd_look": "Tranche noire, titre rouge",
+    "emplacement": "5-bas"
   },
   {
     "name": "Sur la Terre des Dinosaures",
@@ -44233,7 +44584,8 @@
     "tmdb_verifie": true,
     "id": 758,
     "image_url": "/img/posters/Sur_la_Terre_des_Dinosaures_77951.jpg",
-    "dvd_look": "Tranche vert très sombre, titre blanc"
+    "dvd_look": "Tranche vert très sombre, titre blanc",
+    "emplacement": "5-bas"
   },
   {
     "name": "Goal II - La consécration",
@@ -44293,7 +44645,8 @@
     "tmdb_verifie": true,
     "id": 759,
     "image_url": "/img/posters/Goal_II_La_consecration_9815.jpg",
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "5-bas"
   },
   {
     "name": "Camping 2",
@@ -44353,7 +44706,8 @@
     "tmdb_verifie": true,
     "id": 760,
     "image_url": "/img/posters/Camping_2_38277.jpg",
-    "dvd_look": "Tranche bleu ciel et blanche, titre bleu"
+    "dvd_look": "Tranche bleu ciel et blanche, titre bleu",
+    "emplacement": "5-bas"
   },
   {
     "name": "Stars 80",
@@ -44413,7 +44767,8 @@
     "tmdb_verifie": true,
     "id": 761,
     "image_url": "/img/posters/Stars_80_139156.jpg",
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "6-haut"
   },
   {
     "name": "Vilaine",
@@ -44473,7 +44828,8 @@
     "tmdb_verifie": true,
     "id": 762,
     "image_url": "/img/posters/Vilaine_17630.jpg",
-    "dvd_look": "Tranche brune, titre jaune"
+    "dvd_look": "Tranche brune, titre jaune",
+    "emplacement": "6-milieu"
   },
   {
     "name": "Taram et le chaudron magique",
@@ -44533,7 +44889,8 @@
     "tmdb_verifie": true,
     "id": 763,
     "image_url": "/img/posters/Taram_et_le_chaudron_magique_10957.jpg",
-    "dvd_look": "Tranche rouge sombre Disney, titre blanc"
+    "dvd_look": "Tranche rouge sombre Disney, titre blanc",
+    "emplacement": "6-bas"
   },
   {
     "name": "Les Sentiers de la perdition",
@@ -44593,7 +44950,8 @@
     "tmdb_verifie": true,
     "id": 764,
     "image_url": "/img/posters/Les_Sentiers_de_la_perdition_4147.jpg",
-    "dvd_look": "Tranche noire, titre gris"
+    "dvd_look": "Tranche noire, titre gris",
+    "emplacement": "6-bas"
   },
   {
     "name": "Ce que veulent les femmes",
@@ -44653,7 +45011,8 @@
     "tmdb_verifie": true,
     "id": 765,
     "image_url": "/img/posters/Ce_que_veulent_les_femmes_3981.jpg",
-    "dvd_look": "Tranche blanche, titre rouge"
+    "dvd_look": "Tranche blanche, titre rouge",
+    "emplacement": "6-bas"
   },
   {
     "name": "Vaillant, pigeon de combat !",
@@ -44713,7 +45072,8 @@
     "tmdb_verifie": true,
     "id": 766,
     "image_url": "/img/posters/Vaillant_pigeon_de_combat_14175.jpg",
-    "dvd_look": "Tranche bleu ciel, titre blanc"
+    "dvd_look": "Tranche bleu ciel, titre blanc",
+    "emplacement": "6-bas"
   },
   {
     "name": "Jason Bourne : L'Héritage",
@@ -44773,7 +45133,8 @@
     "tmdb_verifie": true,
     "id": 767,
     "image_url": "/img/posters/Jason_Bourne_L_Heritage_49040.jpg",
-    "dvd_look": "Tranche noire, titre blanc"
+    "dvd_look": "Tranche noire, titre blanc",
+    "emplacement": "1-bas"
   },
   {
     "name": "Panique chez les Crandell",
@@ -44833,7 +45194,8 @@
     "tmdb_verifie": true,
     "id": 768,
     "image_url": "/img/posters/Panique_chez_les_Crandell_15413.jpg",
-    "dvd_look": "Tranche brun-rouge et verte, titre jaune"
+    "dvd_look": "Tranche brun-rouge et verte, titre jaune",
+    "emplacement": "5-bas"
   },
   {
     "name": "Scooby-Doo 2 : Les Monstres se déchaînent",
@@ -44893,6 +45255,7 @@
     "tmdb_verifie": true,
     "id": 769,
     "image_url": "/img/posters/Scooby_Doo_2_Les_Monstres_se_dechainent_11024.jpg",
-    "dvd_look": "Tranche bleue, titre doré"
+    "dvd_look": "Tranche bleue, titre doré",
+    "emplacement": "6-milieu"
   }
 ]
