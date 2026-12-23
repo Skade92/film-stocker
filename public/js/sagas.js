@@ -125,7 +125,7 @@ const SAGA_TOTALS = { 'One Piece (films)': 15 };
 const HORS_SAGA = ['Éclipse Totale', 'Le livre de la jungle - le film', 'Dragon Noël', 'Ghost in the shell', 'Braquage a l\'anglaise', 'Braquage à l\'Italien'];
 
 (() => {
-  const index = new Map(); // titre normalisé -> { saga, n, total }
+  const index = new Map(); // titre -> film de saga // titre normalisé -> { saga, n, total }
   Object.entries(SAGAS).forEach(([saga, films]) => films.forEach((titres, i) => {
     titres.split('|').forEach(t => index.set(normalizeTitle(t), { saga, n: i + 1, total: SAGA_TOTALS[saga] || films.length }));
   }));
@@ -143,26 +143,81 @@ const HORS_SAGA = ['Éclipse Totale', 'Le livre de la jungle - le film', 'Dragon
       .sort((a, b) => info(a).n - info(b).n);
   };
 
-  const modal = movieModalHtml;
-  movieModalHtml = m => {
-    const s = info(m);
-    const html = modal(m);
-    if (!s) return html;
-    const ligne = `<p class="modal__saga">Saga ${escapeHtml(s.saga)} · <strong>film ${s.n} sur ${s.total}</strong></p>`;
-    return html.replace(/<h2 class="modal__title">[\s\S]*?<\/h2>/, titre => titre + ligne);
-  };
+  const numero = (s, n) => `<span class="saga-num">${n}/${s.total}</span>`;
 
   const card = relatedMovieCardHtml;
   relatedMovieCardHtml = m => {
     const s = info(m);
     const html = card(m);
     if (!s) return html;
-    return html.replace('<div class="related-card__poster">', `<div class="related-card__poster"><span class="saga-num">${s.n}/${s.total}</span>`);
+    return html.replace('<div class="related-card__poster">', `<div class="related-card__poster">${numero(s, s.n)}`);
   };
 
+  const carteManquante = (s, titre, n) => `
+    <div class="saga-missing">
+      <div class="related-card__poster">${numero(s, n)}<span>Manquant</span></div>
+      <p class="related-card__title">${escapeHtml(titre)}</p>
+    </div>`;
+
+  const duree = min => min < 60 ? `${min} min` : `${Math.floor(min / 60)} h ${String(min % 60).padStart(2, '0')}`;
+
+  const modal = movieModalHtml;
+  movieModalHtml = m => {
+    const s = info(m);
+    let html = modal(m);
+    if (!s) return html;
+
+    const possedes = ALL_MOVIES.filter(x => (info(x) || {}).saga === s.saga);
+    const numeros = new Set(possedes.map(x => info(x).n));
+    const manquants = (SAGAS[s.saga] || [])
+      .map((titres, i) => ({ titre: titres.split('|')[0], n: i + 1 }))
+      .filter(f => !numeros.has(f.n));
+
+    // Durée des films de la saga présents dans la collection (les doublons comptent une fois)
+    const minutes = new Map(possedes.map(x => [info(x).n, minutesOf(x.length)]));
+    const connues = [...minutes.values()].filter(Boolean);
+    const total = connues.reduce((a, b) => a + b, 0);
+    const texteDuree = connues.length < 2 ? ''
+      : ` · ${duree(total)}${connues.length < s.total ? ` pour ${connues.length} films` : ' en tout'}`;
+
+    const ligne = `<p class="modal__saga">Saga ${escapeHtml(s.saga)} · <strong>film ${s.n} sur ${s.total}</strong>${texteDuree}</p>`;
+    html = html.replace(/<h2 class="modal__title">[\s\S]*?<\/h2>/, titre => titre + ligne);
+
+    const cartes = [
+      ...getRelatedMovies(m).map(x => ({ n: info(x).n, html: relatedMovieCardHtml(x) })),
+      ...manquants.map(f => ({ n: f.n, html: carteManquante(s, f.titre, f.n) })),
+    ].sort((a, b) => a.n - b.n);
+    if (!cartes.length) return html;
+
+    const bloc = `
+      <div class="modal__related">
+        <div class="saga-head">
+          <p class="modal__section-title">Dans la même saga</p>
+          ${manquants.length ? `<button type="button" class="btn saga-toggle" aria-expanded="false">Afficher les manquants (${manquants.length})</button>` : ''}
+        </div>
+        <div class="related-row">${cartes.map(c => c.html).join('')}</div>
+      </div>`;
+    const debutBloc = html.indexOf('<div class="modal__related">');
+    return (debutBloc < 0 ? html : html.slice(0, debutBloc)) + bloc; // le bloc saga est le dernier de la fiche
+  };
+
+  document.addEventListener('click', e => {
+    const bouton = e.target.closest('.saga-toggle');
+    if (!bouton) return;
+    const visible = bouton.closest('.modal__related').classList.toggle('show-missing');
+    bouton.setAttribute('aria-expanded', visible);
+    bouton.textContent = bouton.textContent.replace(visible ? 'Afficher' : 'Masquer', visible ? 'Masquer' : 'Afficher');
+  });
+
   const style = document.createElement('style');
-  style.textContent = `.modal__saga{margin:2px 0 10px;opacity:.85}
+  style.textContent = `.modal__saga{margin:2px 0 10px;opacity:.85;font-size:14px}
 .related-card__poster{position:relative}
-.saga-num{position:absolute;top:4px;left:4px;z-index:1;padding:1px 6px;border-radius:8px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;font-weight:700}`;
+.saga-num{position:absolute;top:4px;left:4px;z-index:1;padding:1px 6px;border-radius:8px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;font-weight:700}
+.saga-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.saga-head .modal__section-title{margin:0}
+.saga-toggle{font-size:12px;padding:6px 10px}
+.saga-missing{display:none;flex:0 0 104px;width:104px}
+.show-missing .saga-missing{display:block}
+.saga-missing .related-card__poster{border-style:dashed;opacity:.55;display:flex;align-items:center;justify-content:center;font-size:12px}`;
   document.head.appendChild(style);
 })();

@@ -10,6 +10,11 @@
     color: inherit; font: inherit; cursor: pointer; transition: background .2s, transform .2s; }
   #random-btn:hover { background: rgba(245,197,66,.15); transform: translateY(-1px); }
 </style>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/img/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/img/icons/icon-192.png">
+<meta name="apple-mobile-web-app-title" content="CinéClub">
+<meta name="theme-color" content="#120f14">
 </head>
 <body data-page="home">
   <div id="nav-placeholder"></div>
@@ -61,7 +66,7 @@
 
   <script src="/js/nav.js"></script>
   <script src="/js/movies.js?v=8"></script>
-  <script src="/js/sagas.js?v=1"></script>
+  <script src="/js/sagas.js?v=2"></script>
   <script>
     const grid = document.getElementById('movie-grid');
     const searchInput = document.getElementById('search-input');
