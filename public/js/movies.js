@@ -670,7 +670,7 @@ async function openMovieModal(id, source, context) {
   const overlay = ensureModalMount();
   const content = document.getElementById('movie-modal-content');
   await loadAllMovies();
-  const movie = ALL_MOVIES.find(m => m.id === id);
+  const movie = ALL_MOVIES.find(m => m.id === id) || (window.MANQUANTS || []).find(m => m.id === id);
   overlay.classList.remove('hidden');
   overlay.scrollTop = 0;
   content.scrollTop = 0;

@@ -131,8 +131,19 @@ const HORS_SAGA = ['Éclipse Totale', 'Le livre de la jungle - le film', 'Dragon
   }));
   const horsSaga = HORS_SAGA.map(normalizeTitle);
   const exclu = m => horsSaga.includes(normalizeTitle(m.name));
-  const info = m => exclu(m) ? null : index.get(normalizeTitle(m.name)) || index.get(normalizeTitle(m.title_en)) || null;
+  const info = m => m.missing ? { saga: m.saga, n: m.n, total: m.total } : exclu(m) ? null : index.get(normalizeTitle(m.name)) || index.get(normalizeTitle(m.title_en)) || null;
   window.sagaInfo = info;
+
+  // Fiches des films non possédés (data/manquants.json) : ids négatifs, jamais dans la grille ni les recherches
+  window.MANQUANTS = [];
+  const chargement = fetch('/data/manquants.json').then(r => r.ok ? r.json() : {}).catch(() => ({})).then(data => {
+    window.MANQUANTS = Object.entries(data).map(([cle, film], i) => {
+      const [saga, n] = cle.split('|');
+      return { ...film, id: -(i + 1), saga, n: Number(n), total: SAGA_TOTALS[saga] || (SAGAS[saga] || []).length, platforms: [], missing: true };
+    });
+  });
+  const charger = loadAllMovies;
+  loadAllMovies = () => Promise.all([charger(), chargement]).then(([films]) => films);
 
   const autoRelated = getRelatedMovies;
   getRelatedMovies = movie => {
@@ -145,17 +156,20 @@ const HORS_SAGA = ['Éclipse Totale', 'Le livre de la jungle - le film', 'Dragon
 
   const numero = (s, n) => `<span class="saga-num">${n}/${s.total}</span>`;
 
+  const BANDEAU = '<b class="saga-banner">NON POSSÉDÉ</b>';
+
   const card = relatedMovieCardHtml;
   relatedMovieCardHtml = m => {
     const s = info(m);
     const html = card(m);
     if (!s) return html;
-    return html.replace('<div class="related-card__poster">', `<div class="related-card__poster">${numero(s, s.n)}`);
+    const avecNumero = html.replace('<div class="related-card__poster">', `<div class="related-card__poster">${numero(s, s.n)}${m.missing ? BANDEAU : ''}`);
+    return m.missing ? avecNumero.replace('class="related-card"', 'class="related-card saga-missing"') : avecNumero;
   };
 
   const carteManquante = (s, titre, n) => `
     <div class="saga-missing">
-      <div class="related-card__poster">${numero(s, n)}<span>Manquant</span></div>
+      <div class="related-card__poster">${numero(s, n)}${BANDEAU}</div>
       <p class="related-card__title">${escapeHtml(titre)}</p>
     </div>`;
 
@@ -171,7 +185,7 @@ const HORS_SAGA = ['Éclipse Totale', 'Le livre de la jungle - le film', 'Dragon
     const numeros = new Set(possedes.map(x => info(x).n));
     const manquants = (SAGAS[s.saga] || [])
       .map((titres, i) => ({ titre: titres.split('|')[0], n: i + 1 }))
-      .filter(f => !numeros.has(f.n));
+      .filter(f => !numeros.has(f.n) && !(m.missing && f.n === m.n));
 
     // Durée des films de la saga présents dans la collection (les doublons comptent une fois)
     const minutes = new Map(possedes.map(x => [info(x).n, minutesOf(x.length)]));
@@ -181,19 +195,24 @@ const HORS_SAGA = ['Éclipse Totale', 'Le livre de la jungle - le film', 'Dragon
       : ` · ${duree(total)}${connues.length < s.total ? ` pour ${connues.length} films` : ' en tout'}`;
 
     const ligne = `<p class="modal__saga">Saga ${escapeHtml(s.saga)} · <strong>film ${s.n} sur ${s.total}</strong>${texteDuree}</p>`;
-    html = html.replace(/<h2 class="modal__title">[\s\S]*?<\/h2>/, titre => titre + ligne);
+    const marque = m.missing ? '<p class="modal__missing">NON POSSÉDÉ</p>' : '';
+    html = html.replace(/<h2 class="modal__title">[\s\S]*?<\/h2>/, titre => titre + marque + ligne);
+    if (m.missing) html = html.replace('class="modal__poster', 'class="modal__poster modal__poster--missing');
 
     const cartes = [
       ...getRelatedMovies(m).map(x => ({ n: info(x).n, html: relatedMovieCardHtml(x) })),
-      ...manquants.map(f => ({ n: f.n, html: carteManquante(s, f.titre, f.n) })),
+      ...manquants.map(f => {
+        const fiche = MANQUANTS.find(x => x.saga === s.saga && x.n === f.n);
+        return { n: f.n, html: fiche ? relatedMovieCardHtml(fiche) : carteManquante(s, f.titre, f.n) };
+      }),
     ].sort((a, b) => a.n - b.n);
     if (!cartes.length) return html;
 
     const bloc = `
-      <div class="modal__related">
+      <div class="modal__related${m.missing ? ' show-missing' : ''}">
         <div class="saga-head">
           <p class="modal__section-title">Dans la même saga</p>
-          ${manquants.length ? `<button type="button" class="btn saga-toggle" aria-expanded="false">Afficher les manquants (${manquants.length})</button>` : ''}
+          ${manquants.length ? `<button type="button" class="btn saga-toggle" aria-expanded="${!!m.missing}">${m.missing ? 'Masquer' : 'Afficher'} les manquants (${manquants.length})</button>` : ''}
         </div>
         <div class="related-row">${cartes.map(c => c.html).join('')}</div>
       </div>`;
@@ -218,6 +237,10 @@ const HORS_SAGA = ['Éclipse Totale', 'Le livre de la jungle - le film', 'Dragon
 .saga-toggle{font-size:12px;padding:6px 10px}
 .saga-missing{display:none;flex:0 0 104px;width:104px}
 .show-missing .saga-missing{display:block}
-.saga-missing .related-card__poster{border-style:dashed;opacity:.55;display:flex;align-items:center;justify-content:center;font-size:12px}`;
+.saga-missing .related-card__poster{border:3px solid #e5484d;display:flex;align-items:center;justify-content:center}
+.saga-missing .related-card__title{color:#ff6b6f;font-weight:700}
+.saga-banner{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:4px 0;background:#d92d33;color:#fff;font-size:11px;text-align:center}
+.modal__missing{display:inline-block;margin:0 0 8px;padding:5px 12px;border-radius:8px;background:#d92d33;color:#fff;font-weight:700}
+.modal__poster--missing{outline:4px solid #e5484d}`;
   document.head.appendChild(style);
 })();
