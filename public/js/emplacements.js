@@ -17,8 +17,8 @@
     let place = movie.emplacement || null;   // null : inconnu, '' : plus à sa place
     const button = (label, action) => `<button type="button" class="btn" data-do="${action}">${label}</button>`;
     function show(step, message = '') {
-      const current = place ? text(place) : place === '' ? 'plus à sa place, nouvel endroit inconnu' : 'non renseigné';
-      let html = `<div><strong>Emplacement du DVD :</strong> ${current}</div>`;
+      // plus à sa place et nouvel endroit inconnu : on n'affiche rien
+      let html = place === '' ? '' : `<div><strong>Emplacement du DVD :</strong> ${place ? text(place) : 'non renseigné'}</div>`;
       if (step === 'confirm') {
         html += `<div>Confirmer que le DVD n’est plus à cette place ? ${button('Oui', 'gone')} ${button('Annuler', 'back')}</div>`;
       } else if (step === 'pick') {
