@@ -51,6 +51,14 @@ Les rendus sont cumulatifs : appliquer seulement le dernier suffit. Le prompt de
 Dans les fenêtres « Ajouter » et « Modifier » de l'app, le bouton d'enregistrement reste toujours visible en bas,
 « Où est le film ? » est en haut et l'affiche se change dans un volet repliable.
 
+En bas de « Modifier », deux boutons (app seulement) :
+
+- **🔁 C’est un autre film** : comme dans le Ménage, on cherche le bon film, puis « C'est bien ce film » et on garde ou
+  remplace l'image et le synopsis. Les changements tapés dans la fenêtre et non enregistrés sont abandonnés.
+- **🗑 Supprimer le film** : retire la fiche après confirmation. Avant le Push, « Restaurer » (dans l'aperçu du Push)
+  la fait revenir si elle était déjà en ligne ; l'affiche n'est effacée qu'au Push. Un film ajouté mais jamais envoyé
+  est supprimé pour de bon.
+
 ## Idées écartées (à ne pas proposer ni ajouter)
 
 - Âge conseillé sur les fiches.
@@ -279,7 +287,7 @@ Le petit serveur `python3 -m http.server` n'exécute pas cette fonction.
 ## Appliquer une mise à jour
 
 Chaque mise à jour est livrée avec un zip (`cineclub-maj-N.zip`, dans Téléchargements, où `N` augmente à chaque livraison) et cette commande.
-Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `26`) :
+Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `27`) :
 
 ```bash
 cd ~/Desktop/Perso/film-stocker && unzip -o ~/Downloads/cineclub-maj-N.zip && bash maj.sh

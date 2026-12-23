@@ -2690,63 +2690,63 @@
   },
   {
     "name": "Arthur",
-    "length": "N/A (Série)",
+    "length": "1h43min",
     "type": "Série",
-    "genre": "Enfantin / Animation",
+    "genre": "Aventure / Fantastique / Animation / Enfantin",
     "platforms": [
       "disque dur"
     ],
     "id": 46,
-    "image_url": "/img/posters/Arthur.png",
-    "trailer_url": "https://www.youtube.com/watch?v=nwYpQF4ESks",
+    "image_url": "/img/posters/Arthur.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=xIzKgO3C6Z8",
     "intrigue": "Arthur, un garçon de 10 ans, découvre que sa maison de famille est menacée par un promoteur immobilier. Pour trouver le trésor caché de son grand-père disparu et sauver sa grand-mère, il rétrécit pour entrer dans le monde des Minimoys, de minuscules créatures, et affronte le terrible M le Maudit.",
-    "tmdb_id": 2153,
-    "tmdb_media": "tv",
+    "tmdb_id": 9992,
+    "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Jodie Resther",
-        "c": "Francine Frensky (voix)",
-        "p": "/d9pLLSYIwrXVKFbHjg0ZEA2XaBG.jpg"
+        "a": "Freddie Highmore",
+        "c": "Arthur Montgomery",
+        "p": "/9larfGVg8ALIVFkr7cZzv4Emh1F.jpg"
       },
       {
-        "a": "Daniel Brochu",
-        "c": "Buster Baxter (voix)",
-        "p": "/u1Y4I2b3LhjAHTBMdNh7jgN6NED.jpg"
+        "a": "Madonna",
+        "c": "Princess Selenia (voice)",
+        "p": "/9x6yiKyf0LGdZACxAnMPVdC7UGu.jpg"
       },
       {
-        "a": "Melissa Altro",
-        "c": "Muffy Crosswire (voix)",
-        "p": "/hW3NYUu64UvFoA08ZA8GxqoarSc.jpg"
+        "a": "Mia Farrow",
+        "c": "Daisy Suchot",
+        "p": "/ApgaJRoRrEzmMLlYW5VJ0tcFqPY.jpg"
       },
       {
-        "a": "Tracy Braunstein",
-        "c": "Baby Kate (voix)",
-        "p": "/1t7IeR6IzQUx4tn6YrbMOQHef2M.jpg"
+        "a": "Adam LeFevre",
+        "c": "Davido",
+        "p": "/5PHvUM9YwGbwAZIxNHBeSadesnL.jpg"
       },
       {
-        "a": "Simon Peacock",
-        "c": "Pal (voix)",
-        "p": "/aVC6rpy2V8Y1PUyNCasXjNkbPG2.jpg"
+        "a": "Doug Rand",
+        "c": "Arthur's Father",
+        "p": "/kBDawasRQXDvZThX75bMEgl1xcd.jpg"
       },
       {
-        "a": "Tamar Kozlov",
-        "c": "Prunella (voix)",
-        "p": ""
+        "a": "Penny Balfour",
+        "c": "Rose Montgomery",
+        "p": "/66EMHluc98i66jefTOg8BzvP14c.jpg"
       },
       {
-        "a": "Bruce Dinsmore",
-        "c": "Mr. Read (voix)",
-        "p": "/zuKafzVF84hopqckfyePw60gpBu.jpg"
+        "a": "Ron Crawford",
+        "c": "Archibald Suchot",
+        "p": "/gnqzq1wLyv5KmF86nStCQBcLqej.jpg"
       },
       {
-        "a": "Patricia Rodríguez",
-        "c": "Sue Ellen Armstrong (voix)",
-        "p": "/7HDLxDQ54HnrP9okxGdVa40IDPL.jpg"
+        "a": "David Bowie",
+        "c": "Maltazard (voice)",
+        "p": "/8NHhlyuj9CJq7Q5gSCo9rQ6pbf3.jpg"
       }
     ],
-    "title_en": "Arthur",
+    "title_en": "Arthur and the Invisibles",
     "tmdb_verifie": true,
-    "annee": "1996"
+    "annee": "2006"
   },
   {
     "name": "Asterix aux Jeux Olympiques",
@@ -13888,15 +13888,15 @@
   },
   {
     "name": "Hitman",
-    "length": "1h40min",
+    "length": "1h32min",
     "type": "Film",
-    "genre": "Action / Thriller",
+    "genre": "Action / Thriller / Drame",
     "platforms": [
       "disque dur"
     ],
     "id": 234,
-    "image_url": "/img/posters/Hitman.png",
-    "trailer_url": "https://www.youtube.com/watch?v=9meOZ7nyhHE",
+    "image_url": "/img/posters/Hitman.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=TZTJXUWsH2w",
     "intrigue": "Un tueur à gages génétiquement modifié est trahi par ses employeurs et doit se venger tout en protégeant une jeune femme.",
     "tmdb_id": 1620,
     "tmdb_media": "movie",
@@ -20606,63 +20606,63 @@
   },
   {
     "name": "Labyrinthe",
-    "length": "1h41min",
+    "length": "1h54min",
     "type": "Film",
-    "genre": "Fantastique / Aventure / Enfantin",
+    "genre": "Action / Thriller / Science-Fiction",
     "platforms": [
       "disque dur"
     ],
     "id": 347,
-    "image_url": "/img/posters/Labyrinthe.png",
-    "trailer_url": "https://www.youtube.com/watch?v=5KInH8C5PyU",
-    "intrigue": "Un groupe d'adolescents amnésiques doit s'échapper d'un labyrinthe mortel peuplé de créatures monstrueuses.",
-    "tmdb_id": 13597,
+    "image_url": "/img/posters/Labyrinthe.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=EMP5ECniJ6U",
+    "intrigue": "Thomas, 16 ans, se réveille dans un ascenseur. Il ne sait plus qui il est ni d'où il vient, et ne semble se rappeler que de son prénom. Lorsque l'ascenseur s'ouvre, il est accueilli par d'autres garçons de son âge dans la clairière, un monde mystérieux entouré par un labyrinthe impénétrable, et où personne ne sait pourquoi il est là.",
+    "tmdb_id": 198663,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "David Bowie",
-        "c": "Jareth",
-        "p": "/8NHhlyuj9CJq7Q5gSCo9rQ6pbf3.jpg"
+        "a": "Dylan O'Brien",
+        "c": "Thomas",
+        "p": "/xN3GdvIlqsR838gDoblhPH0numP.jpg"
       },
       {
-        "a": "Jennifer Connelly",
-        "c": "Sarah",
-        "p": "/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg"
+        "a": "Kaya Scodelario",
+        "c": "Teresa Agnes",
+        "p": "/4SgZ9Th41WpzUYMyfy0NnJodRtE.jpg"
       },
       {
-        "a": "Toby Froud",
-        "c": "Toby",
-        "p": "/zN9o7ZBa0a3L9eCyh5uwHXN1QcX.jpg"
+        "a": "Thomas Brodie-Sangster",
+        "c": "Newt",
+        "p": "/tapXeOg3wnezcjm2ENox0lL2b25.jpg"
       },
       {
-        "a": "Shelley Thompson",
-        "c": "Stepmother",
-        "p": "/j7iDsBO46wsR7ZDxo305fcpk6fi.jpg"
+        "a": "Ki Hong Lee",
+        "c": "Minho",
+        "p": "/Ws4cNaHHX4tNddh7mw4zIBZyPb.jpg"
       },
       {
-        "a": "Christopher Malcolm",
-        "c": "Father",
-        "p": "/AnhTtLUKeuViqHQMBGdvYRqJlsC.jpg"
+        "a": "Will Poulter",
+        "c": "Gally",
+        "p": "/9blYMaj79VGC6BHTLmJp3V5S8r3.jpg"
       },
       {
-        "a": "Brian Henson",
-        "c": "Hoggle (voix)",
-        "p": "/3YSu2Zvvf4SLmRJ1nU5KgoIVH8e.jpg"
+        "a": "Aml Ameen",
+        "c": "Alby",
+        "p": "/46V5p1lIsWu1A1nCiJAFJ5dOiPq.jpg"
       },
       {
-        "a": "David Shaughnessy",
-        "c": "Didymus",
-        "p": "/pjevZtJQKWwwYGQa2pph409ePP3.jpg"
+        "a": "Patricia Clarkson",
+        "c": "Ava Paige",
+        "p": "/rHHM9G83fpBAcFathbSyV4Tot5j.jpg"
       },
       {
-        "a": "Ron Mueck",
-        "c": "Ludo (voix)",
-        "p": ""
+        "a": "Blake Cooper",
+        "c": "Chuck",
+        "p": "/mFGnJZk83mOEF7duAi4uiaCcYvw.jpg"
       }
     ],
-    "title_en": "Labyrinth",
+    "title_en": "The Maze Runner",
     "tmdb_verifie": true,
-    "annee": "1986"
+    "annee": "2014"
   },
   {
     "name": "Lafesse dans l'Camion",
