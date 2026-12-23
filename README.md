@@ -132,7 +132,9 @@ Il n'est pas destiné aux amis ni à des personnes extérieures : ne partagez pa
 ## Panneau admin (app Mac uniquement)
 
 Bouton « 🛠 Admin » : activité récente (commentaires, épingles, notes), tri par type et par personne, suppression d'un
-commentaire ou de tous ceux d'une IP, bannissement et débannissement, fermeture des nouveaux commentaires.
+commentaire ou de tous ceux d'une IP, bannissement et débannissement, fermeture des nouveaux commentaires,
+surnoms pour les IP (onglet « IP et bannis ») et « Historique » : annuler une suppression ou un bannissement, ou l'effacer
+définitivement.
 Bannir une IP bloque tous les appareils de la même connexion, et la personne peut revenir en changeant de réseau.
 Les adresses IP des auteurs sont enregistrées et visibles seulement dans ce panneau.
 
