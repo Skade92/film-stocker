@@ -54,6 +54,7 @@ Elle affiche le site depuis le dossier `film-stocker` du Mac, avec en plus :
   permet de les voir, puis envoie sur GitHub après confirmation.
 - **🧹 Ménage** (app seulement) : affiches douteuses (image différente de celles de TMDB, ou deux fiches sur le
   même film TMDB), fiches sans bande-annonce et DVD sans description de boîtier, avec correction sur place.
+  Cliquer sur une affiche ou un titre ouvre la fiche ; « ← Retour au ménage » ramène à la liste.
   Ce qui a déjà été vérifié est gardé dans `~/.cineclub-menage.json`.
 - **🛠 Admin** : voir « Panneau admin ».
 
