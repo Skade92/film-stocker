@@ -39,6 +39,9 @@ Dans les fenêtres « Ajouter » et « Modifier » de l'app, le bouton d'enregis
 
 ## Idées écartées (à ne pas proposer ni ajouter)
 
+- Âge conseillé sur les fiches.
+- Langues et sous-titres des DVD.
+- Page des sagas : « Afficher les manquants » le fait déjà.
 - Récemment ajoutés (tri ou rangée « Nouveautés »).
 - « Prêté à… » (suivi des DVD prêtés).
 - « Déjà vu » et filtre « pas encore vu ».
@@ -74,7 +77,8 @@ Elle affiche le site depuis le dossier `film-stocker` du Mac, avec en plus :
   même film TMDB), fiches sans bande-annonce et DVD sans description de boîtier, avec correction sur place.
   Cliquer sur une affiche ou un titre ouvre la fiche ; « ← Retour au ménage » ramène à la liste.
   « 🚫 Ne plus afficher » retire un film des listes « bande-annonce » ou « boîtier » (par exemple s'il n'a
-  aucune bande-annonce) ; « Réafficher les films masqués » les fait revenir. « 📋 Copier les titres » copie les noms des films de la liste affichée, un par ligne. Ce qui a déjà été vérifié est gardé dans `~/.cineclub-menage.json`.
+  aucune bande-annonce) ; « Réafficher les films masqués » les fait revenir. « 📋 Copier les titres » copie les noms des films de la liste affichée, un par ligne. Pour les films sans bande-annonce, « 🔎 Proposer une vidéo » cherche sur YouTube (avec `fix_trailers.py`) et
+  on valide. La catégorie « Bandes-annonces cassées » les vérifie (avec `check_trailers.py`). Ce qui a déjà été vérifié est gardé dans `~/.cineclub-menage.json`.
 - **🛠 Admin** : voir « Panneau admin ».
 
 Les ajouts et modifications écrivent dans `public/data/movies.json` et `public/img/posters/` : ils ne sont
@@ -251,7 +255,7 @@ Le petit serveur `python3 -m http.server` n'exécute pas cette fonction.
 ## Appliquer une mise à jour
 
 Chaque mise à jour est livrée avec un zip (`cineclub-maj-N.zip`, dans Téléchargements, où `N` augmente à chaque livraison) et cette commande.
-Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `9`) :
+Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `10`) :
 
 ```bash
 cd ~/Desktop/Perso/film-stocker && unzip -o ~/Downloads/cineclub-maj-N.zip && bash maj.sh
