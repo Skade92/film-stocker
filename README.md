@@ -198,6 +198,7 @@ surnoms communs de départ (à ne pas relancer : il remettrait ceux supprimés).
 `scripts/boitiers.py` a rempli `dvd_look` d'après les photos de l'étagère ; les corrections se font dans l'app.
 `scripts/emplacements.py` pose l'emplacement des DVD (`emplacement`, ex. `2-haut`) ; les visiteurs peuvent
 le signaler ou le corriger sur chaque fiche (enregistré en ligne, prioritaire sur `movies.json`).
+`scripts/annees.py` ajoute l'année de sortie (`annee`) avec la clé TMDB de l'app.
 `scripts/boitiers2.py` en ajoute une deuxième série, sans toucher aux fiches déjà remplies ou vidées.
 
 Les scripts Python (sans clé, depuis `film-stocker/`) :
@@ -258,7 +259,7 @@ Le petit serveur `python3 -m http.server` n'exécute pas cette fonction.
 ## Appliquer une mise à jour
 
 Chaque mise à jour est livrée avec un zip (`cineclub-maj-N.zip`, dans Téléchargements, où `N` augmente à chaque livraison) et cette commande.
-Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `13`) :
+Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `15`) :
 
 ```bash
 cd ~/Desktop/Perso/film-stocker && unzip -o ~/Downloads/cineclub-maj-N.zip && bash maj.sh

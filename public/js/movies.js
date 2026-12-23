@@ -400,7 +400,7 @@ function movieCardHtml(m) {
       </div>
       <div class="movie-card__body">
         <p class="movie-card__title">${escapeHtml(m.name)}</p>
-        <p class="movie-card__meta">${escapeHtml(m.type || '')}${m.genre ? ' · ' + escapeHtml(splitGenres(m.genre)[0] || '') : ''}</p>
+        <p class="movie-card__meta">${m.annee ? escapeHtml(m.annee) + ' · ' : ''}${escapeHtml(m.type || '')}${m.genre ? ' · ' + escapeHtml(splitGenres(m.genre)[0] || '') : ''}</p>
       </div>
     </div>
   `;
@@ -881,6 +881,7 @@ function movieModalHtml(m) {
         ${m.extern ? '<p class="modal__missing">NON POSSÉDÉ</p>' : ''}
         ${m.title_en && normalizeTitle(m.title_en) !== normalizeTitle(m.name) ? `<p class="modal__subtitle">🇬🇧 ${escapeHtml(m.title_en)}</p>` : ''}
         <div class="modal__tags">
+          ${m.annee ? `<span class="tag">${escapeHtml(m.annee)}</span>` : ''}
           ${m.type ? `<span class="tag tag-gold">${escapeHtml(m.type)}</span>` : ''}
           ${genres.map(g => `<span class="tag">${escapeHtml(g)}</span>`).join('')}
           ${platformTagsHtml(m.platforms)}
