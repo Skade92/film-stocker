@@ -124,6 +124,18 @@ Les scripts Python (sans clé, depuis `film-stocker/`) :
 
 Chaque script qui modifie `movies.json` en fait d'abord une sauvegarde `.bak`.
 
+## Pour qui
+
+CinéClub est **seulement pour ma famille et moi, quand on est dans la même maison** (la maison à la campagne).
+Il n'est pas destiné aux amis ni à des personnes extérieures : ne partagez pas le lien.
+
+## Panneau admin (app Mac uniquement)
+
+Bouton « 🛠 Admin » : activité récente (commentaires, épingles, notes), tri par type et par personne, suppression d'un
+commentaire ou de tous ceux d'une IP, bannissement et débannissement, fermeture des nouveaux commentaires.
+Bannir une IP bloque tous les appareils de la même connexion, et la personne peut revenir en changeant de réseau.
+Les adresses IP des auteurs sont enregistrées et visibles seulement dans ce panneau.
+
 ## Comptes
 
 Bouton « 👤 Compte » en bas à gauche : Clovis, Thais, Arthus, Isaure, Alix, Julie, Jean-Philippe, sans mot de passe.
