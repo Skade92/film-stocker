@@ -71,7 +71,7 @@
       "disque dur"
     ],
     "id": 2,
-    "image_url": "/img/posters/1001%20Pattes.png",
+    "image_url": "/img/posters/1001_Pattes.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=DTx41c3suSs",
     "intrigue": "Une colonie de fourmis fait appel à des insectes de cirque pour se défendre contre une bande de sauterelles tyranniques.",
     "tmdb_id": 9487,
@@ -2259,63 +2259,63 @@
   },
   {
     "name": "Angry Birds",
-    "length": "1h37min",
+    "length": "1h38min",
     "type": "Dessin Animé",
-    "genre": "Enfantin / Animation / Comédie",
+    "genre": "Animation / Aventure / Comédie / Enfantin",
     "platforms": [
       "disque dur"
     ],
     "id": 38,
     "image_url": "/img/posters/Angry%20Birds.png",
-    "trailer_url": "https://www.youtube.com/watch?v=2GFLHA1UhUI",
-    "intrigue": "Sur une île peuplée d'oiseaux pacifiques, un oiseau grincheux découvre un complot de cochons venus voler leurs œufs.",
-    "tmdb_id": 1300926,
+    "trailer_url": "https://www.youtube.com/watch?v=xH1Y4yMWHyo",
+    "intrigue": "Ce film nous amène sur une île entièrement peuplée d’oiseaux heureux et qui ne volent pas – ou presque. Dans ce paradis, Red, un oiseau avec un problème de colère, le très pressé Chuck, et l’imprévisible Bomb ont toujours été mis à l’écart. Mais lorsqu’arrivent des cochons verts mystérieux sur l’île, ce sera la mission de ce groupe de parias de découvrir ce que trament les cochons.",
+    "tmdb_id": 153518,
     "tmdb_media": "movie",
     "cast": [
       {
         "a": "Jason Sudeikis",
-        "c": "Red (voix)",
+        "c": "Red (voice)",
         "p": "/uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg"
       },
       {
         "a": "Josh Gad",
-        "c": "Chuck (voix)",
+        "c": "Chuck (voice)",
         "p": "/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
       },
       {
-        "a": "Rachel Bloom",
-        "c": "Silver (voix)",
-        "p": "/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
-      },
-      {
-        "a": "Emma Myers",
-        "c": "June (voix)",
-        "p": "/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
-      },
-      {
-        "a": "Walker Scobell",
-        "c": "Glider (voix)",
-        "p": "/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
-      },
-      {
         "a": "Danny McBride",
-        "c": "Bomb (voix)",
+        "c": "Bomb (voice)",
         "p": "/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
       },
       {
-        "a": "Marcello Hernández",
-        "c": "Kurt (voix)",
-        "p": "/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
+        "a": "Maya Rudolph",
+        "c": "Matilda (voice)",
+        "p": "/bpEVMFMyHEQ8wLdii9WKB279w8p.jpg"
       },
       {
-        "a": "Tim Robinson",
-        "c": "Porkchop (voix)",
-        "p": "/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
+        "a": "Bill Hader",
+        "c": "Leonard (voice)",
+        "p": "/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg"
+      },
+      {
+        "a": "Peter Dinklage",
+        "c": "Mighty Eagle (voice)",
+        "p": "/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
+      },
+      {
+        "a": "Sean Penn",
+        "c": "Terence (voice)",
+        "p": "/9glqNTVpFpdN1nFklKaHPUyCwR6.jpg"
+      },
+      {
+        "a": "Keegan-Michael Key",
+        "c": "Judge Peckinpah (voice)",
+        "p": "/xmdzYXP9j87a43FSiL138nLesuS.jpg"
       }
     ],
-    "title_en": "The Angry Birds Movie 3",
+    "title_en": "The Angry Birds Movie",
     "tmdb_verifie": true,
-    "annee": "2026"
+    "annee": "2016"
   },
   {
     "name": "Annie",
@@ -2503,50 +2503,54 @@
   },
   {
     "name": "Archie",
-    "length": "1h30min",
-    "type": "Film",
-    "genre": "Enfantin",
+    "length": "1h10min",
+    "type": "Dessin Animé",
+    "genre": "Animation / Aventure / Enfantin",
     "platforms": [
       "DVD"
     ],
     "id": 42,
-    "image_url": "/img/posters/Archie.png",
-    "trailer_url": "https://www.youtube.com/watch?v=Lm4SxKfZ4sk",
-    "intrigue": "Un chien facétieux vit des aventures pleines de tendresse aux côtés de sa famille adoptive.",
-    "tmdb_id": 495157,
-    "tmdb_media": "movie",
+    "image_url": "/img/posters/Archie.jpg",
+    "intrigue": "À Riverdale, l'essai de la nouvelle chaudière géothermique du lycée libère de la glace un homme des cavernes. Archie et ses amis se retrouvent avec la préhistoire sur les bras.",
+    "tmdb_id": 3747,
+    "tmdb_media": "tv",
     "cast": [
       {
-        "a": "Tom Bonington",
-        "c": "Clerk of the Court",
-        "p": "/2atuaW9Aw0bNKebJoRrX0ZGkqlz.jpg"
+        "a": "Andrew Rannells",
+        "c": "Archie Andrews (voice)",
+        "p": "/wOXFZssfq3wymBwuiMNVNBpPENB.jpg"
       },
       {
-        "a": "Simon Brandon",
-        "c": "Solicitor",
-        "p": "/hvcxsIUwqAGkM9xFNvKX1poTKDI.jpg"
+        "a": "America Young",
+        "c": "Betty Cooper (voice)",
+        "p": "/xxAr9L5Cto6q4H0nnxvhnnre1Qe.jpg"
       },
       {
-        "a": "Julia Papp",
-        "c": "Anna Delaney",
-        "p": "/nvnIqHV8WCGE2Gyk5u5Cyf61GD0.jpg"
+        "a": "Camille Schmidt",
+        "c": "Veronica Lodge (voice)",
+        "p": ""
       },
       {
-        "a": "Honey Holmes",
-        "c": "Miss Benson",
-        "p": "/kbpKYderMit9855ReoxvAkWuxY0.jpg"
+        "a": "Chris Lundquist",
+        "c": "Jughead Jones (voice)",
+        "p": ""
       },
       {
-        "a": "Leo Fellann",
-        "c": "Tom",
+        "a": "Paul Sosso",
+        "c": "Reggie Mantle (voice)",
+        "p": ""
+      },
+      {
+        "a": "Ben Beck",
+        "c": "Dilton Doiley (voice)",
         "p": ""
       }
     ],
-    "title_en": "Archie",
+    "title_en": "Archie's Weird Mysteries",
     "tmdb_verifie": true,
     "dvd_look": "Tranche turquoise, titre rouge",
     "emplacement": "3-haut",
-    "annee": "2015"
+    "annee": "1999"
   },
   {
     "name": "Arrête moi si tu peux",
@@ -2873,7 +2877,7 @@
       "disque dur"
     ],
     "id": 49,
-    "image_url": "/img/posters/Asterix%20et%20le%20domaine%20des%20Dieux.png",
+    "image_url": "/img/posters/Asterix_et_le_domaine_des_Dieux.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=U6y63JW_qv0",
     "intrigue": "Les Romains construisent une résidence de luxe près du village gaulois pour tenter de romaniser les irréductibles.",
     "tmdb_id": 170522,
@@ -2994,7 +2998,7 @@
       "disque dur"
     ],
     "id": 51,
-    "image_url": "/img/posters/Astérix Et Obélix - Asterix Et La Surprise de César.png",
+    "image_url": "/img/posters/Asterix_Et_Obelix_Asterix_Et_La_Surprise_de_Cesar.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=JtmtLxZswYE",
     "intrigue": "César organise un jeu du cirque pour piéger les Gaulois et impressionner le sénat romain.",
     "tmdb_id": 8868,
@@ -3355,66 +3359,67 @@
   },
   {
     "name": "Aux Yeux de Tous",
-    "length": "1h38min",
+    "length": "1h25min",
     "type": "Film",
-    "genre": "Thriller",
+    "genre": "Drame / Thriller",
     "platforms": [
       "DVD",
       "YouTube"
     ],
     "id": 57,
     "image_url": "/img/posters/Aux_Yeux_de_Tous.png",
-    "trailer_url": "https://www.youtube.com/watch?v=SMehUGVqnhw",
-    "intrigue": "Un hacker anonyme prend le contrôle du réseau de caméras de surveillance de Paris et mène sa propre enquête informatique à la suite d'un attentat terroriste survenu à la gare d'Austerlitz.",
-    "tmdb_id": 290751,
+    "trailer_url": "https://www.youtube.com/watch?v=9v34aS_AKJs",
+    "intrigue": "673'000 caméras de surveillance et des millions de webcams en France. Un hacker anonyme a piraté toutes les caméras de Paris et observe la ville à son insu. Petits délits et moments d'intimité volés, il voit tout. Jusqu’au jour où un attentat dévaste la gare d’Austerlitz. La police se met sur la piste d’un groupe satellite d’Al-Qaïda. Le hacker réussit, lui, à trouver les images de l’explosion et découvre que c’est un jeune couple qui a posé la bombe. À l’aide des caméras de la ville, il décide de traquer les coupables. Sans le savoir il va mettre le doigt dans un terrible engrenage.",
+    "tmdb_id": 98277,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Chiwetel Ejiofor",
-        "c": "Ray",
-        "p": "/kq5DDnqqofoRI0t6ddtRlsJnNPT.jpg"
+        "a": "Mélanie Doutey",
+        "c": "Nora",
+        "p": "/xgLVvAhEOIY9Wsrcwpiw7mykmDB.jpg"
       },
       {
-        "a": "Nicole Kidman",
-        "c": "Claire",
-        "p": "/zR2319gcYHvCJTVQahxnSPfWEBN.jpg"
+        "a": "Olivier Barthélémy",
+        "c": "Sam",
+        "p": "/UxyVO9AEWjdU9ASUadXaBNkkNm.jpg"
       },
       {
-        "a": "Julia Roberts",
-        "c": "Jess",
-        "p": "/fQacAdIa1WUNChQ6FgEko13eqOA.jpg"
+        "a": "Francis Renaud",
+        "c": "Otar",
+        "p": "/ihtkdXp9RG8tznS914bUQYKTx1C.jpg"
       },
       {
-        "a": "Dean Norris",
-        "c": "Bumpy",
-        "p": "/mKRrEbsxAX3ro700HsViFArRM7l.jpg"
+        "a": "Valérie Sibilia",
+        "c": "Marie",
+        "p": "/2WbIjmCAjzdBrqUeUhoC7U4hC3i.jpg"
       },
       {
-        "a": "Alfred Molina",
-        "c": "Martin Morales",
-        "p": "/nJo91Czesn6z0d0pkfbDoVZY3sg.jpg"
+        "a": "Féodor Atkine",
+        "c": "Nikola",
+        "p": "/qCpSPJyM7v9p3fGBJV8ZqGETBr0.jpg"
       },
       {
-        "a": "Michael Kelly",
-        "c": "Siefert",
-        "p": "/8V6RKWbbx8lyt3Xxz9B1OAPvHRt.jpg"
+        "a": "Alain Zef",
+        "c": "L'agent Satellite",
+        "p": "/rMktxaAnkyKFwZLOylfWBG7NOku.jpg"
       },
       {
-        "a": "Joe Cole",
-        "c": "Marzin",
-        "p": "/tJ4g1Zit0IqAhKiImTwAQrHHKuA.jpg"
+        "a": "Ruth Elkrief",
+        "c": "Une journaliste BFM",
+        "p": "/SVD4wDekNuyy2qfojMAxhdHsFI.jpg"
       },
       {
-        "a": "Zoe Graham",
-        "c": "Carolyn",
-        "p": "/rrpk2zcnopTAmpHzMY1N8CrgTmK.jpg"
+        "a": "Thomas Misrachi",
+        "c": "Un journaliste BFM",
+        "p": "/pts5IgMcv4IBVxVr4E9aT3P7sgi.jpg"
       }
     ],
-    "title_en": "Secret in Their Eyes",
+    "title_en": "Paris Under Watch",
     "tmdb_verifie": true,
     "dvd_look": "Tranche noire, titre blanc",
     "emplacement": "2-bas",
-    "annee": "2015"
+    "annee": "2012",
+    "title_orig": "Aux yeux de tous"
   },
   {
     "name": "Avant toi",
@@ -3844,65 +3849,65 @@
   },
   {
     "name": "Bad Boys",
-    "length": "1h59",
+    "length": "1h59min",
     "type": "Film",
-    "genre": "Action / Comédie",
+    "genre": "Action / Comédie / Policier",
     "platforms": [
       "DVD"
     ],
     "id": 65,
-    "image_url": "/img/posters/BadBoys.png",
-    "trailer_url": "https://www.youtube.com/watch?v=P9-EBg4QGEY",
-    "intrigue": "Deux inspecteurs de la brigade des stupéfiants de Miami aux caractères diamétralement opposés ont 72 heures pour récupérer une cargaison d'héroïne valant 100 millions de dollars volée dans leur propre commissariat.",
-    "tmdb_id": 13633,
+    "image_url": "/img/posters/Bad_Boys.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=n4PA-z54c6M",
+    "intrigue": "Si Mike Lowrey est un séducteur invétéré, héritier d'une fortune et policier par passion, son collègue et ami Marcus Burnett est un homme rangé, marié et père de famille. Leur amitié ne les empêche pas d'avoir des méthodes parfaitement différentes. Mais la disparition de cent kilos d'héroïne, dérobés dans les locaux mêmes de la brigade des stups, va leur faire oublier leur concept sur la façon d'exercer leur métier, pour se lancer à la poursuite des voleurs.",
+    "tmdb_id": 9737,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Sean Penn",
-        "c": "Mick O'Brien",
-        "p": "/9glqNTVpFpdN1nFklKaHPUyCwR6.jpg"
+        "a": "Will Smith",
+        "c": "Mike Lowrey",
+        "p": "/8TlKqbXYgHmmaEoPBJ7djJ8Rxxa.jpg"
       },
       {
-        "a": "Reni Santoni",
-        "c": "Ramon Herrera",
-        "p": "/pA8RHgo7dDMSBcBwWmDITjuZGIe.jpg"
+        "a": "Martin Lawrence",
+        "c": "Marcus Burnett",
+        "p": "/y3SQzIPUPJpdueb1DkbTYph68nk.jpg"
       },
       {
-        "a": "Jim Moody",
-        "c": "Gene Daniels",
-        "p": "/dsaBehyeEOCrlmrITfXnU37wXMI.jpg"
+        "a": "Téa Leoni",
+        "c": "Julie Mott",
+        "p": "/vWijsKTlNs9bgKdUVgsr2w4msGo.jpg"
       },
       {
-        "a": "Eric Gurry",
-        "c": "Horowitz",
-        "p": "/jXJJp80dhGAjRIzwMe39bdzOG3V.jpg"
+        "a": "Tchéky Karyo",
+        "c": "Fouchet",
+        "p": "/EcpFzLMmfz6fm4FrpamfFQ51pz.jpg"
       },
       {
-        "a": "Esai Morales",
-        "c": "Paco Moreno",
-        "p": "/cNYciYzUzxraGlw0BPql1QePi5H.jpg"
+        "a": "Joe Pantoliano",
+        "c": "Captain Howard",
+        "p": "/3OHUI3nX4SYGGItDk3xqeIvWtIf.jpg"
       },
       {
-        "a": "Ally Sheedy",
-        "c": "J. C. Walenski",
-        "p": "/dV6eGZm2HNEN2sfa4abTa2QtwOH.jpg"
+        "a": "Theresa Randle",
+        "c": "Theresa Burnett",
+        "p": "/myBU9qG6wXHJfYF9cl07rvQmhUB.jpg"
       },
       {
-        "a": "Clancy Brown",
-        "c": "Viking Lofgren",
-        "p": "/1JeBRNG7VS7r64V9lOvej9bZXW5.jpg"
+        "a": "Marg Helgenberger",
+        "c": "Alison Sinclair",
+        "p": "/wPfXSAsk1l9Ry2sqN1Ei8GwjI9E.jpg"
       },
       {
-        "a": "Robert Lee Rush",
-        "c": "Tweety",
-        "p": ""
+        "a": "Nestor Serrano",
+        "c": "Detective Sanchez",
+        "p": "/imqFSX2BA87gifjGpNJApRaDC3V.jpg"
       }
     ],
     "title_en": "Bad Boys",
     "tmdb_verifie": true,
     "dvd_look": "Tranche orange, titre blanc",
     "emplacement": "4-bas",
-    "annee": "1983"
+    "annee": "1995"
   },
   {
     "name": "Bad Boys 2",
@@ -3975,7 +3980,7 @@
       "disque dur"
     ],
     "id": 67,
-    "image_url": "/img/posters/Balto.png",
+    "image_url": "/img/posters/Balto.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=t5wRVfUsCrk",
     "intrigue": "Un chien loup métis brave le blizzard de l'Alaska pour livrer un sérum vital et sauver des enfants malades.",
     "tmdb_id": 21032,
@@ -4167,63 +4172,63 @@
   },
   {
     "name": "Barbie - Fairytopia",
-    "length": "1h15min",
+    "length": "1h10min",
     "type": "Dessin Animé",
-    "genre": "Enfantin / Animation / Fantastique",
+    "genre": "Animation / Enfantin",
     "platforms": [
       "disque dur"
     ],
     "id": 71,
     "image_url": "/img/posters/Barbie_Fairytopia.png",
-    "trailer_url": "https://www.youtube.com/watch?v=0fbTQqkGtqI",
-    "intrigue": "Une fée sans ailes part sauver son royaume magique menacé par une sorcière maléfique.",
-    "tmdb_id": 13285,
+    "trailer_url": "https://www.youtube.com/watch?v=pITEecVKOeE",
+    "intrigue": "Elina est une belle fée des fleurs qui rêve d’avoir des ailes. Elle vit au pays de Fairytopia, au détour d’un arc-en-ciel. Sa maison est une grande fleur située dans la Prairie Magique, où elle vit avec Bibble, un petit animal capricieux mais très attachant. Un jour, Elina découvre que sa maison est malade et que ses amis ne peuvent plus voler ! Elle décide alors de prendre son courage à deux mains et d’apporter son aide…",
+    "tmdb_id": 13284,
     "tmdb_media": "movie",
     "cast": [
       {
         "a": "Kelly Sheridan",
-        "c": "Elina (voix)",
+        "c": "Elina / Mermaid #2 (voice)",
         "p": "/sxg2oRxwAEWd2Y8baJarjwC1XPA.jpg"
       },
       {
         "a": "Lee Tockar",
-        "c": "Bibble (voix)",
+        "c": "Bibble / Fungus / Happy Trolls (voice)",
         "p": "/wHmR1ZPTmuwCaVcvVBerjE3M8c8.jpg"
       },
       {
-        "a": "Christopher Gaze",
-        "c": "Fungus Maximus (voix)",
-        "p": "/rwdA9L7cHdMXI2GdzfyDG1wiU9I.jpg"
+        "a": "Tabitha St. Germain",
+        "c": "Dandelion / Topaz / Mermaid #1 (voice)",
+        "p": "/bscsV3Gg7bmaZvvcbyS1265QaVT.jpg"
       },
       {
         "a": "Kathleen Barr",
-        "c": "Laverna (voix)",
+        "c": "Laverna / Pixie #2 / Pixie #4 (voice)",
         "p": "/8n8xGngPwrfNVMdWlEWSMzbK4qW.jpg"
       },
       {
+        "a": "Venus Terzo",
+        "c": "Azura (voice)",
+        "p": "/pzDAljgejPs0lieYRE8dGPt3Xdl.jpg"
+      },
+      {
+        "a": "Britt McKillip",
+        "c": "Pixie #1 (voice)",
+        "p": "/qUa6360myhK6b9jz2XShMkaioLE.jpg"
+      },
+      {
+        "a": "Nancy Sorel",
+        "c": "Pixie #5 / Enchantress (voice)",
+        "p": "/sD3BLIPrIxkxkFTpq6CFReVOCnf.jpg"
+      },
+      {
         "a": "Chiara Zanni",
-        "c": "Nori (voix)",
+        "c": "Dahlia / Pixie #3 (voice)",
         "p": "/dq1rqHIpRV9F5guFupyxglIix4a.jpg"
-      },
-      {
-        "a": "Andrea Libman",
-        "c": "Sea Butterfly (voix)",
-        "p": "/6R2ekkbQ7OFsktfasLvXzhd0IJ.jpg"
-      },
-      {
-        "a": "Brittney Wilson",
-        "c": "Yellow Merfairy (voix)",
-        "p": "/3XFIqSRlPSQpFfmeHfA41HMFT2o.jpg"
-      },
-      {
-        "a": "Pam Hyatt",
-        "c": "Wise Fish (voix)",
-        "p": "/yWZeZ22BnLYU35dX5QgjOhwtY0r.jpg"
       }
     ],
-    "title_en": "Barbie Fairytopia: Mermaidia",
+    "title_en": "Barbie: Fairytopia",
     "tmdb_verifie": true,
-    "annee": "2006"
+    "annee": "2005"
   },
   {
     "name": "Barbie - Le Secret Des Fées",
@@ -4474,7 +4479,7 @@
       "disque dur"
     ],
     "id": 76,
-    "image_url": "/img/posters/Barbie_A_fashion_fairytale.png",
+    "image_url": "/img/posters/Barbie_A_fashion_fairytale.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=Ph094YzC9-A",
     "intrigue": "Barbie se retrouve propulsée dans le monde de la mode parisienne pour aider une créatrice en difficulté.",
     "tmdb_id": 44874,
@@ -4534,7 +4539,7 @@
       "disque dur"
     ],
     "id": 77,
-    "image_url": "/img/posters/Barbie_Au_Bal_Des_12_Princesses.png",
+    "image_url": "/img/posters/Barbie_Au_Bal_Des_12_Princesses.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=CGGFrdcXAbI",
     "intrigue": "Douze princesses sœurs s'échappent chaque nuit de leur château pour danser dans un royaume magique.",
     "tmdb_id": 13002,
@@ -4787,7 +4792,7 @@
       "disque dur"
     ],
     "id": 82,
-    "image_url": "/img/posters/Barbie_et_le_secret_des_Sirenes.png",
+    "image_url": "/img/posters/Barbie_et_le_secret_des_Sirenes.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=9EDMBzet9x4",
     "intrigue": "Barbie découvre un royaume sous-marin peuplé de sirènes qu'elle doit aider à sauver.",
     "tmdb_id": 34134,
@@ -4907,7 +4912,7 @@
       "disque dur"
     ],
     "id": 84,
-    "image_url": "/img/posters/Barbie_et_les_chiots.png",
+    "image_url": "/img/posters/Barbie_et_les_chiots.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=7QQ6KpON8Cs",
     "intrigue": "Barbie et ses adorables chiots vivent de nouvelles aventures pleines de tendresse.",
     "tmdb_id": 361380,
@@ -4967,7 +4972,7 @@
       "disque dur"
     ],
     "id": 85,
-    "image_url": "/img/posters/Barbie_la_princesse_et_la_popstar.png",
+    "image_url": "/img/posters/Barbie_la_princesse_et_la_popstar.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=LARyUnLqWyQ",
     "intrigue": "Une princesse et une popstar échangent leurs vies le temps d'une aventure pleine de surprises.",
     "tmdb_id": 129533,
@@ -5027,7 +5032,7 @@
       "disque dur"
     ],
     "id": 86,
-    "image_url": "/img/posters/Barbie_princesse_charm_school_2011.png",
+    "image_url": "/img/posters/Barbie_princesse_charm_school_2011.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=yUTdYydbeNc",
     "intrigue": "Une jeune fille ordinaire découvre qu'elle est en réalité une princesse et intègre une école de charme royale.",
     "tmdb_id": 73456,
@@ -5142,64 +5147,64 @@
   },
   {
     "name": "Belle Et Sebastien",
-    "length": "1h38min",
+    "length": "1h44min",
     "type": "Film",
-    "genre": "Aventure / Drame",
+    "genre": "Aventure",
     "platforms": [
       "disque dur"
     ],
     "id": 88,
     "image_url": "/img/posters/Belle_Et_Sebastien.png",
     "trailer_url": "https://www.youtube.com/watch?v=00cPmZTPyjw",
-    "intrigue": "Un jeune garçon des Alpes se lie d'amitié avec un chien-loup sauvage accusé à tort d'attaquer les troupeaux.",
-    "tmdb_id": 893364,
+    "intrigue": "Ça se passe là‐haut, dans les Alpes. Ça se passe là où la neige est immaculée, là où les chamois coursent les marmottes, là où les sommets tutoient les nuages. Ça se passe dans un village paisible jusqu’à l’arrivée des Allemands. C’est la rencontre d’un enfant solitaire et d’un chien sauvage. C’est l’histoire de Sébastien qui apprivoise Belle. C’est l’aventure d’une amitié indéfectible. C’est le récit extraordinaire d’un enfant débrouillard et attendrissant au cœur de la Seconde Guerre mondiale. C’est l’odyssée d’un petit garçon à la recherche de sa mère, d’un vieil homme à la recherche de son passé, d’un résistant à la recherche de l’amour, d’une jeune femme en quête d’aventures, d’un lieutenant allemand à la recherche du pardon. C’est la vie de Belle et Sébastien…",
+    "tmdb_id": 204668,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Robinson Mensah-Rouanet",
+        "a": "Félix Bossuet",
         "c": "Sébastien",
-        "p": "/qCWBvo9BCg2cUQmeuLmhE3renHd.jpg"
+        "p": "/7abJSqc46FOeUzrchr0MS3x7oRe.jpg"
       },
       {
-        "a": "Caroline Anglade",
-        "c": "Cécile",
-        "p": "/4tyUsgfkUih5CU8uoIeK2wYvEcH.jpg"
+        "a": "Tchéky Karyo",
+        "c": "César",
+        "p": "/EcpFzLMmfz6fm4FrpamfFQ51pz.jpg"
       },
       {
-        "a": "Alice David",
-        "c": "Noémie",
-        "p": "/oKYn16jBsj9glgT9xy1Xz3TZzYd.jpg"
+        "a": "Dimitri Storoge",
+        "c": "Guillaume Cimaz",
+        "p": "/iOKXXQW3bn1BKAZQbTaztWfw8sJ.jpg"
       },
       {
-        "a": "Michèle Laroque",
-        "c": "Corinne",
-        "p": "/v4BquPOwY3z9tD3g8QW3yX288ou.jpg"
+        "a": "Mehdi El Glaoui",
+        "c": "André",
+        "p": "/bHG4xvf7WpHn4MIuSZvSsb6oBHx.jpg"
       },
       {
-        "a": "Aurélien Recoing",
-        "c": "Yves",
-        "p": "/slDvlNa3l9eadFF2sANRk7jcjCl.jpg"
+        "a": "Andreas Pietschmann",
+        "c": "Lieutenant Peter",
+        "p": "/72Srjd11dwvovxe1tyUKU0ml04u.jpg"
       },
       {
-        "a": "Syrus Shahidi",
-        "c": "Gas",
-        "p": ""
+        "a": "Urbain Cancelier",
+        "c": "Mayor",
+        "p": "/zN1V9NmbaX6uNTjSgu1ilURaN3b.jpg"
       },
       {
-        "a": "Lou Lambrecht",
-        "c": "Salomé",
-        "p": ""
+        "a": "Margaux Chatelier",
+        "c": "Angélina",
+        "p": "/cX5Ok8hQvxB4T1RCBtHI24jOUTq.jpg"
       },
       {
-        "a": "Noa Faure-Duval",
-        "c": "Lucas",
+        "a": "Paloma Palma",
+        "c": "Esther",
         "p": ""
       }
     ],
-    "title_en": "Belle and Sebastian: Next Generation",
-    "title_orig": "Belle et Sébastien - Nouvelle génération",
+    "title_en": "Belle and Sebastian",
     "tmdb_verifie": true,
-    "annee": "2022"
+    "annee": "2013",
+    "title_orig": "Belle et Sébastien"
   },
   {
     "name": "Ben-Hur",
@@ -5210,7 +5215,7 @@
       "DVD"
     ],
     "id": 89,
-    "image_url": "/img/posters/Ben_Hur.png",
+    "image_url": "/img/posters/Ben_Hur.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=_uJ7ZE9iaWw",
     "intrigue": "Un prince juif trahi par son ami d'enfance romain devient esclave puis champion de course de chars pour se venger.",
     "tmdb_id": 665,
@@ -6125,7 +6130,7 @@
       "DVD"
     ],
     "id": 104,
-    "image_url": "/img/posters/Brice_de_Nice.png",
+    "image_url": "/img/posters/Brice_de_Nice.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=uRYtvSMfMR0",
     "intrigue": "Un jeune homme obsédé par le surf et le film Point Break se prend pour le meilleur surfeur de Nice, malgré des vagues quasi inexistantes.",
     "tmdb_id": 17350,
@@ -6371,7 +6376,7 @@
       "DVD"
     ],
     "id": 108,
-    "image_url": "/img/posters/Camping.png",
+    "image_url": "/img/posters/Camping.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=JAKzzI1XAsM",
     "intrigue": "Une bande de vacanciers hétéroclites se retrouve chaque été dans le même camping pour des vacances mouvementées.",
     "tmdb_id": 13043,
@@ -6551,63 +6556,63 @@
   },
   {
     "name": "Cars",
-    "length": "N/A (Série)",
-    "type": "Série",
-    "genre": "Enfantin / Animation",
+    "length": "1h51min",
+    "type": "Dessin Animé",
+    "genre": "Animation / Aventure / Comédie / Enfantin",
     "platforms": [
       "disque dur"
     ],
     "id": 111,
-    "image_url": "/img/posters/Cars.png",
-    "trailer_url": "https://www.youtube.com/watch?v=OWR123cfyPw",
-    "intrigue": "Dans un monde peuplé de voitures vivantes, une bolide de course apprend l'amitié et l'humilité dans une petite ville oubliée de la Route 66.",
-    "tmdb_id": 2379,
-    "tmdb_media": "tv",
+    "image_url": "/img/posters/Cars.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=OFWMrNpzATk",
+    "intrigue": "Un champion de course, Flash McQueen vit à cent à l'heure jusqu’à ce qu’un détour le mène à Radiator Springs, une petite ville oubliée sur la Route 66. Il y rencontre Sally, Martin, Doc Hudson et un tas de personnages amusants qui l’aident à découvrir que la vie vaut plus que les trophées et la célébrité.",
+    "tmdb_id": 920,
+    "tmdb_media": "movie",
     "cast": [
       {
-        "a": "James Ellis",
-        "c": "Bert Lynch",
-        "p": "/9VjLPl6nOehloS103Z9dYbo3cwO.jpg"
+        "a": "Owen Wilson",
+        "c": "Lightning McQueen (voice)",
+        "p": "/5A46lNOwmpX77jAdhyKxU7e2Hub.jpg"
       },
       {
-        "a": "Douglas Fielding",
-        "c": "Sgt. Alec Quilley",
-        "p": ""
+        "a": "Paul Newman",
+        "c": "Doc Hudson (voice)",
+        "p": "/5K9gQEzuQ0DeNO6KKEb5xK8iOVD.jpg"
       },
       {
-        "a": "John Slater",
-        "c": "DS Tom Stone",
-        "p": "/hZ6uPRgU61k7yARO8Yk6ybJq6s8.jpg"
+        "a": "Bonnie Hunt",
+        "c": "Sally Carrera (voice)",
+        "p": "/tT9C6uLztgN8OxJULq6F9iEzqlA.jpg"
       },
       {
-        "a": "Ian Cullen",
-        "c": "DC Joe Skinner",
-        "p": ""
+        "a": "Larry the Cable Guy",
+        "c": "Mater (voice)",
+        "p": "/34pX2sQj9DddaQWRBGukSWYdXxS.jpg"
       },
       {
-        "a": "Joseph Brady",
-        "c": "PC John \"Jock\" Weir",
-        "p": ""
+        "a": "Cheech Marin",
+        "c": "Ramone (voice)",
+        "p": "/eecHDNRn9K80ZcuSocsMhQb2G1i.jpg"
       },
       {
-        "a": "Derek Waring",
-        "c": "DI Neil Goss",
-        "p": "/u9y1xoIaC0YUkaO5cgBiHp1G8np.jpg"
+        "a": "Tony Shalhoub",
+        "c": "Luigi (voice)",
+        "p": "/1zfBSuAmOr1xXjNg4WzFWPm5B0Z.jpg"
       },
       {
-        "a": "Jennie Goossens",
-        "c": "BD Girl",
-        "p": "/knSJ115d387y8t3BmWX8NchMABo.jpg"
+        "a": "Guido Quaroni",
+        "c": "Guido (voice)",
+        "p": "/ie2Q3UcrASkiDKqJOMlhaRaSgFS.jpg"
       },
       {
-        "a": "David Daker",
-        "c": "PC Owen Culshaw",
-        "p": "/drB6K4NzeYKstqC9PsBstBaaYon.jpg"
+        "a": "Jenifer Lewis",
+        "c": "Flo (voice)",
+        "p": "/htrTYcoJQQpSYo6BrRehe3h46vo.jpg"
       }
     ],
-    "title_en": "Z-Cars",
+    "title_en": "Cars",
     "tmdb_verifie": true,
-    "annee": "1962"
+    "annee": "2006"
   },
   {
     "name": "Cars 3",
@@ -7174,7 +7179,7 @@
       "DVD"
     ],
     "id": 121,
-    "image_url": "/img/posters/CharlieEtSesDrolesDeDames.png",
+    "image_url": "/img/posters/Charlie_et_ses_droles_de_dames.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=qrcTDuCS55g",
     "intrigue": "Natalie, Dylan et Alex sont trois détectives privées d'élite travaillant pour l'énigmatique Charlie. Elles sont chargées d'enquêter sur le kidnapping d'un génie de l'informatique et d'empêcher le vol d'un logiciel de reconnaissance vocale révolutionnaire.",
     "tmdb_id": 4327,
@@ -7538,7 +7543,7 @@
       "DVD"
     ],
     "id": 127,
-    "image_url": "/img/posters/Coach_Carter.png",
+    "image_url": "/img/posters/Coach_Carter.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=MV5v0zNDrlE",
     "intrigue": "Un entraîneur de basket prend la tête de l'équipe d'un lycée défavorisé et exige de ses joueurs des résultats scolaires irréprochables.",
     "tmdb_id": 7214,
@@ -8025,7 +8030,7 @@
       "disque dur"
     ],
     "id": 135,
-    "image_url": "/img/posters/Coup_de_foudre_a_Notting_Hill.png",
+    "image_url": "/img/posters/Coup_de_foudre_a_Notting_Hill.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=KCc0Tqv0YZs",
     "intrigue": "Un libraire londonien discret voit sa vie bouleversée par sa rencontre avec une célèbre actrice américaine.",
     "tmdb_id": 509,
@@ -8930,7 +8935,7 @@
       "disque dur"
     ],
     "id": 151,
-    "image_url": "/img/posters/Destination_finale_2.png",
+    "image_url": "/img/posters/Destination_finale_2.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=cKLzfxrmY0Q",
     "intrigue": "Un an après le premier drame évité, un nouveau groupe échappe à un carambolage avant d'être traqué par la Mort.",
     "tmdb_id": 9358,
@@ -8990,7 +8995,7 @@
       "disque dur"
     ],
     "id": 152,
-    "image_url": "/img/posters/Destination_finale_3.png",
+    "image_url": "/img/posters/Destination_finale_3.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=rtCZuZHg6Hc",
     "intrigue": "Après avoir évité un accident de montagnes russes, des lycéens sont à nouveau pourchassés par la Mort.",
     "tmdb_id": 9286,
@@ -10882,7 +10887,7 @@
       "disque dur"
     ],
     "id": 185,
-    "image_url": "/img/posters/Encanto.png",
+    "image_url": "/img/posters/Encanto.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=olGiihACcvc",
     "intrigue": "Dans une famille colombienne où chaque enfant reçoit un don magique, une jeune fille sans pouvoir découvre que la magie familiale est en péril.",
     "tmdb_id": 568124,
@@ -11253,7 +11258,7 @@
       "DVD"
     ],
     "id": 191,
-    "image_url": "/img/posters/Fast_Furious_3_Tokyo_Drift.png",
+    "image_url": "/img/posters/Fast_Furious_3_Tokyo_Drift.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=KPiJgEc7Ux8",
     "intrigue": "Un adolescent envoyé au Japon découvre l'univers de la course de dérapage et affronte le milieu de la pègre locale.",
     "tmdb_id": 9615,
@@ -12493,7 +12498,7 @@
       "disque dur"
     ],
     "id": 211,
-    "image_url": "/img/posters/Ghostbusters_3.png",
+    "image_url": "/img/posters/Ghostbusters_3.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=yLWuoSdt8mY",
     "intrigue": "Une nouvelle génération de chasseurs de fantômes reprend le flambeau pour affronter une menace surnaturelle.",
     "tmdb_id": 425909,
@@ -12720,7 +12725,7 @@
       "DVD"
     ],
     "id": 215,
-    "image_url": "/img/posters/Golden_Eyes.png",
+    "image_url": "/img/posters/Golden_Eyes.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=_PMD6YenOEg",
     "intrigue": "James Bond affronte un ancien agent du MI6 devenu un dangereux ennemi maniant une arme satellite dévastatrice.",
     "tmdb_id": 710,
@@ -12908,7 +12913,7 @@
       "DVD"
     ],
     "id": 218,
-    "image_url": "/img/posters/Grease.png",
+    "image_url": "/img/posters/Grease.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=SqvEo9ewytE",
     "intrigue": "Dans les années 50, deux lycéens aux styles très différents tombent amoureux durant l'été et se retrouvent à la rentrée dans le même établissement.",
     "tmdb_id": 621,
@@ -13030,7 +13035,7 @@
       "disque dur"
     ],
     "id": 220,
-    "image_url": "/img/posters/Gruffalo.png",
+    "image_url": "/img/posters/Gruffalo.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=AshvrAG-mC8",
     "intrigue": "Une petite souris invente un monstre imaginaire, le Gruffalo, pour effrayer ses prédateurs dans la forêt, avant de le rencontrer pour de vrai.",
     "tmdb_id": 28118,
@@ -13073,63 +13078,63 @@
   },
   {
     "name": "Hancock",
-    "length": "1h32min",
+    "length": "1h42min",
     "type": "Film",
-    "genre": "Action / Comédie / Fantastique",
+    "genre": "Fantastique / Action",
     "platforms": [
       "disque dur"
     ],
     "id": 221,
     "image_url": "/img/posters/Hancock.png",
-    "trailer_url": "https://www.youtube.com/watch?v=mCMGVTz8hPw",
-    "intrigue": "Un super-héros alcoolique et impopulaire tente de redorer son image publique grâce à l'aide d'un attaché de presse.",
-    "tmdb_id": 35995,
+    "trailer_url": "https://www.youtube.com/watch?v=OTPZVYmN1VA",
+    "intrigue": "Il y a les héros, les super-héros et il y a… Hancock. Ses super pouvoirs lui ont souvent permis de sauver d’innombrables vies, mais les dégâts monstrueux qu’il fait au passage ont fini par le rendre impopulaire. Les habitants de Los Angeles n’en peuvent plus et se demandent ce qu’ils ont bien pu faire pour mériter un « héros » pareil. Hancock est une tête de mule irascible qui n’est pas du genre à se soucier de ce que pensent les gens… du moins jusqu’à ce qu’il sauve la vie de Ray Embrey, un spécialiste des relations publiques. Le super-héros le plus détesté au monde commence alors à réaliser qu’il n’est pas aussi insensible qu’il voudrait le faire croire…",
+    "tmdb_id": 8960,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Herbie Hancock",
-        "c": "Self",
-        "p": "/xjXWB5vdaiU9wUiOAkQeRY0cwob.jpg"
+        "a": "Will Smith",
+        "c": "John Hancock",
+        "p": "/8TlKqbXYgHmmaEoPBJ7djJ8Rxxa.jpg"
       },
       {
-        "a": "Sting",
-        "c": "Self",
-        "p": "/zKlFqVNMDwiGL95r1UUw3I1sK08.jpg"
+        "a": "Charlize Theron",
+        "c": "Mary",
+        "p": "/gd7ShD0yt4bsR2STeQ19KQ6hvXL.jpg"
       },
       {
-        "a": "Annie Lennox",
-        "c": "Self",
-        "p": "/utbFloozQ01pd8gLolqkRqwtTKO.jpg"
+        "a": "Jason Bateman",
+        "c": "Ray",
+        "p": "/8e6mt0vGjPo6eW52gqRuXy5YnfN.jpg"
       },
       {
-        "a": "Jonny Lang",
-        "c": "Self",
-        "p": "/jUnWilbQC52RRA6by6eaAjTooLy.jpg"
+        "a": "Jae Head",
+        "c": "Aaron",
+        "p": "/nNh2DiYXZneyeiYDitKT6s1AwEy.jpg"
       },
       {
-        "a": "Joss Stone",
-        "c": "Self",
-        "p": "/kFbmkxR4RjvEhKQ4Ad7LFVoevR4.jpg"
+        "a": "Eddie Marsan",
+        "c": "Red",
+        "p": "/9atfOgIxhfOKvv2be8HEp6SzOct.jpg"
       },
       {
-        "a": "Trey Anastasio",
-        "c": "Self",
-        "p": "/mb8V0njbIYRMA2URkMT0SyiqwnS.jpg"
+        "a": "David Mattey",
+        "c": "Man Mountain",
+        "p": "/elz9J0KJEiKj1F3d106628m4wc8.jpg"
       },
       {
-        "a": "Carlos Santana",
-        "c": "Self",
-        "p": "/x1SNrrKObL6pYvKa1YmoI6p5Rml.jpg"
+        "a": "Maetrix Fitten",
+        "c": "Matrix",
+        "p": "/yTe5coMkP9b0GObdCYkZIWQaQK.jpg"
       },
       {
-        "a": "Christina Aguilera",
-        "c": "Self",
-        "p": "/y36ML9yZNsIWnnLBBecNorsyzk0.jpg"
+        "a": "Thomas Lennon",
+        "c": "Mike",
+        "p": "/s8pw7BfuMxN7P0p5XJ9POfod7zW.jpg"
       }
     ],
-    "title_en": "Herbie Hancock: Possibilities",
+    "title_en": "Hancock",
     "tmdb_verifie": true,
-    "annee": "2006"
+    "annee": "2008"
   },
   {
     "name": "Harry Potter 1 - à l'École des sorciers",
@@ -14243,68 +14248,68 @@
   },
   {
     "name": "Hulk",
-    "length": "2h18",
+    "length": "2h20min",
     "type": "Film",
-    "genre": "Action / Science-Fiction",
+    "genre": "Science-Fiction / Action / Drame / Aventure",
     "platforms": [
       "DVD"
     ],
     "id": 240,
     "image_url": "/img/posters/Hulk.png",
-    "trailer_url": "https://www.youtube.com/watch?v=JoODSGN0Ozk",
-    "intrigue": "Le scientifique Bruce Banner est accidentellement exposé à une dose massive de rayons gamma. À la suite de cette mutation, il se transforme en une créature verte gigantesque et indestructible lorsqu'il ressent de la colère ou de la peur.",
-    "tmdb_id": 1724,
+    "trailer_url": "https://www.youtube.com/watch?v=oVhkWPbNdoM",
+    "intrigue": "Au cours d'une opération scientifique qui a mal tourné, le docteur Bruce Banner est exposé à une surdose de radiations nucléaires. Miraculeusement indemne, il sort néanmoins affecté de cette douloureuse expérience et développe le pouvoir de se transformer en Hulk, un monstre vert à la force surhumaine et à la rage incontrôlable. Cette créature ne se manifeste que lorsque ce dernier est soumis à une intense émotion. Mis au ban de la société, le docteur Banner est obligé de se cacher pour ne pas faire subir aux autres sa métamorphose. Le général Ross, le père de Betty, l'ex-petite amie de Bruce, est chargé de stopper le monstre par tous les moyens. Glenn Talbot, rival scientifique de Banner, est également sur les traces de Hulk. Lorsque Betty découvre que la créature a un rapport avec les recherches du père de Bruce, elle devient la seule à pouvoir comprendre ce qu'est Hulk...",
+    "tmdb_id": 1927,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Edward Norton",
+        "a": "Eric Bana",
         "c": "Bruce Banner",
-        "p": "/8nytsqL59SFJTVYVrN72k6qkGgJ.jpg"
+        "p": "/l9yoDgw3YFC2gMD1HTo5djGOwSY.jpg"
       },
       {
-        "a": "Liv Tyler",
+        "a": "Jennifer Connelly",
         "c": "Betty Ross",
-        "p": "/hXFKqlOPVjtfBSPlmQwFnJvhvmU.jpg"
+        "p": "/wdmcJagSRJ65AuJ4IUCzuHAdvgy.jpg"
       },
       {
-        "a": "Tim Roth",
-        "c": "Emil Blonsky",
-        "p": "/qSizF2i9gz6c6DbAC5RoIq8sVqX.jpg"
+        "a": "Sam Elliott",
+        "c": "Ross",
+        "p": "/zE1fpXlIUo7fcujlVlGvHdDiCv6.jpg"
       },
       {
-        "a": "William Hurt",
-        "c": "General 'Thunderbolt' Ross",
-        "p": "/j3mjmuHLBW4XQSw53C8Sh0Lh3ZQ.jpg"
+        "a": "Josh Lucas",
+        "c": "Talbot",
+        "p": "/ueR4CH32f22DGjFxuhnW1o3YKB3.jpg"
       },
       {
-        "a": "Tim Blake Nelson",
-        "c": "Samuel Sterns",
-        "p": "/rWuTGiAMaaHIJ30eRkQS23LbRSW.jpg"
+        "a": "Nick Nolte",
+        "c": "Father",
+        "p": "/jpYzFBi6zfn8CHVaXmqgiOTas4V.jpg"
       },
       {
-        "a": "Ty Burrell",
-        "c": "Leonard",
-        "p": "/4dwlnG1dcEPAf2cjNsYbYJn5E8Y.jpg"
+        "a": "Paul Kersey",
+        "c": "Young David Banner",
+        "p": "/l6yMPZRKUdMqjet9xZeApLarfCS.jpg"
       },
       {
-        "a": "Christina Cabot",
-        "c": "Major Kathleen Sparr",
-        "p": "/h1vwbOfITSvDvDq8E9MVvWqMYSr.jpg"
+        "a": "Todd Tesen",
+        "c": "Young Ross",
+        "p": "/wzAFRAEBCbn9zOxKR52v9qnQ2Ol.jpg"
       },
       {
-        "a": "Peter Mensah",
-        "c": "General Joe Greller",
-        "p": "/2MIJcPMn5JgtMKYaXmvxanoKAmD.jpg"
+        "a": "Cara Buono",
+        "c": "Edith Banner",
+        "p": "/A6ndzjkovf8l4GUthLk5INwBsSQ.jpg"
       }
     ],
-    "title_en": "The Incredible Hulk",
+    "title_en": "Hulk",
     "tmdb_verifie": true,
     "nicknames": [
       "marvel"
     ],
     "dvd_look": "Tranche noire, titre vert",
     "emplacement": "4-haut",
-    "annee": "2008"
+    "annee": "2003"
   },
   {
     "name": "Hunger Games",
@@ -15726,7 +15731,7 @@
       "disque dur"
     ],
     "id": 264,
-    "image_url": "/img/posters/Jumanji.png",
+    "image_url": "/img/posters/Jumanji.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=0QJM5WctfPI",
     "intrigue": "Un jeu de société magique libère des dangers de la jungle dans le monde réel à chaque tour joué.",
     "tmdb_id": 8844,
@@ -15786,7 +15791,7 @@
       "disque dur"
     ],
     "id": 265,
-    "image_url": "/img/posters/Jumanji_2.png",
+    "image_url": "/img/posters/Jumanji_2.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=f6ZEL7tIVLM",
     "intrigue": "Quatre adolescents sont aspirés dans un jeu vidéo et doivent terminer la partie pour retrouver le monde réel.",
     "tmdb_id": 353486,
@@ -16029,7 +16034,7 @@
       "DVD"
     ],
     "id": 269,
-    "image_url": "/img/posters/Jurassic_World.png",
+    "image_url": "/img/posters/Jurassic_World.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=wmzAfqhphq8",
     "intrigue": "Vingt-deux ans après Jurassic Park, un nouveau parc à dinosaures tourne au chaos avec la création d'un hybride incontrôlable.",
     "tmdb_id": 135397,
@@ -16448,33 +16453,63 @@
   },
   {
     "name": "L'âge de glace",
-    "length": "N/A (Série)",
-    "type": "Série",
-    "genre": "Enfantin / Animation / Comédie",
+    "length": "1h21min",
+    "type": "Dessin Animé",
+    "genre": "Animation / Comédie / Enfantin / Aventure",
     "platforms": [
       "disque dur"
     ],
     "id": 276,
     "image_url": "/img/posters/L%27%C3%A2ge%20de%20glace.png",
-    "trailer_url": "https://www.youtube.com/watch?v=e54fmsllNwg",
-    "intrigue": "Un mammouth, un tigre à dents de sabre et un paresseux forment un trio improbable pendant l'ère glaciaire.",
-    "tmdb_id": 158307,
-    "tmdb_media": "tv",
+    "trailer_url": "https://www.youtube.com/watch?v=i4noiCRJRoE",
+    "intrigue": "Vingt mille ans avant notre ère, lorsque Scrat, un rongeur obstiné, fend la banquise et déclenche un nouvel Âge de Glace, une vaste cohorte de mammifères s’assemble et commence à émigrer vers le sud. Manny, un mammouth solitaire qui n’en fait qu’à sa tête, choisit d’aller vers le nord et se voit bientôt rejoint par Sid, un petit paresseux volubile en quête de protecteur. Ce dernier l’oblige bientôt à recueillir un bébé humain, Roshan, que sa mère leur a confié avant de mourir, et à ramener celui‐ci à son père, chasseur nomade parti vers le nord. Sur leur chemin, les deux compères devront protéger Roshan de Diego, un tigre aux dents de sabre chargé par son chef Soto de capturer le bébé.",
+    "tmdb_id": 425,
+    "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Chris Wedge",
-        "c": "Scrat (voix)",
-        "p": "/jsROWtAPougLiYZeCelUpmSGFFX.jpg"
+        "a": "Ray Romano",
+        "c": "Manfred 'Manny' (voice)",
+        "p": "/zWT03QvuVYySlrjmHCojKrNYjoC.jpg"
       },
       {
-        "a": "Kari Wahlgren",
-        "c": "Baby Scrat (voix)",
-        "p": "/kc0BOnSdzCfq8w9qoNVEm5K12x1.jpg"
+        "a": "John Leguizamo",
+        "c": "Sid (voice)",
+        "p": "/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg"
+      },
+      {
+        "a": "Denis Leary",
+        "c": "Diego (voice)",
+        "p": "/ph4hP11V1GpiOegnSklflqdo62G.jpg"
+      },
+      {
+        "a": "Goran Višnjić",
+        "c": "Soto (voice)",
+        "p": "/2jFpq46QPjCbRmmGYdW9WSVC47W.jpg"
+      },
+      {
+        "a": "Jack Black",
+        "c": "Zeke (voice)",
+        "p": "/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg"
+      },
+      {
+        "a": "Cedric the Entertainer",
+        "c": "Rhino (voice)",
+        "p": "/s6UrY5uofyxXsU5PydWBoLFReK0.jpg"
+      },
+      {
+        "a": "Stephen Root",
+        "c": "Rhino / Start (voice)",
+        "p": "/2Zwi6AydqQQ9InVdhjYcfJXNzkp.jpg"
+      },
+      {
+        "a": "Diedrich Bader",
+        "c": "Saber-Toothed Tiger (voice)",
+        "p": "/z7CctykPTuXDfAs7pkAA7vW4b3T.jpg"
       }
     ],
-    "title_en": "Ice Age: Scrat Tales",
+    "title_en": "Ice Age",
     "tmdb_verifie": true,
-    "annee": "2022"
+    "annee": "2002"
   },
   {
     "name": "L'Âge de glace 4 : La dérive des continents",
@@ -18431,7 +18466,7 @@
       "disque dur"
     ],
     "id": 310,
-    "image_url": "/img/posters/la_fee_clochette.png",
+    "image_url": "/img/posters/la_fee_clochette.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=L_ZtJaqO5s0",
     "intrigue": "Une petite fée maladroite, douée pour la bricole, doit prouver son utilité au sein du monde des fées de Pixie Hollow.",
     "tmdb_id": 13179,
@@ -18551,7 +18586,7 @@
       "disque dur"
     ],
     "id": 312,
-    "image_url": "/img/posters/La_fee_Clochette_et_le_secret_des_fees.png",
+    "image_url": "/img/posters/La_fee_Clochette_et_le_secret_des_fees.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=iS-a6PxhIgA",
     "intrigue": "Clochette découvre un secret bien gardé sur ses origines et le monde des fées d'hiver.",
     "tmdb_id": 75258,
@@ -18671,7 +18706,7 @@
       "disque dur"
     ],
     "id": 314,
-    "image_url": "/img/posters/La_fee_clochette_et_les_pirates.png",
+    "image_url": "/img/posters/La_fee_clochette_et_les_pirates.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=17gQOXZ_0_o",
     "intrigue": "Clochette et ses amies affrontent une bande de pirates venus s'emparer d'une poussière de fée magique.",
     "tmdb_id": 175112,
@@ -19673,7 +19708,7 @@
       "disque dur"
     ],
     "id": 331,
-    "image_url": "/img/posters/La_Petite_Sirene_2.png",
+    "image_url": "/img/posters/La_Petite_Sirene_2.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=5s1AcGQzF0o",
     "intrigue": "La fille d'Ariel, fascinée par l'océan malgré l'interdiction de sa mère, part à l'aventure sous les mers.",
     "tmdb_id": 10898,
@@ -21120,18 +21155,18 @@
   },
   {
     "name": "Le Coeur Des Hommes",
-    "length": "1h51min",
+    "length": "1h47min",
     "type": "Film",
-    "genre": "Comédie / Drame / Romance",
+    "genre": "Comédie / Romance",
     "platforms": [
       "disque dur",
       "DVD"
     ],
     "id": 357,
-    "image_url": "/img/posters/Le_Coeur_Des_Hommes.png",
-    "trailer_url": "https://www.youtube.com/watch?v=l7BQ3N2ZkpE",
-    "intrigue": "Trois amis que tout oppose partagent leurs états d'âme sur l'amour, l'amitié et la quarantaine.",
-    "tmdb_id": 215303,
+    "image_url": "/img/posters/Le_Coeur_Des_Hommes.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=5TGN51WLRrA",
+    "intrigue": "Alex, Antoine, Jeff et Manu, quatre amis à la fois solides et immatures, sont au tournant de leur vie d'adulte. Ils se voient régulièrement, aiment tchatcher, s'engueuler et rire ensemble. Issus de milieux populaires, ils ont atteint leurs objectifs professionnels : Alex et Jeff ont créé un petit groupe de presse sportive qui marche bien, Antoine est prof de gym dans un grand lycée parisien, Manu a une boutique charcuterie-traiteur qui ne désemplit pas. Ce printemps-là, une série d'événements, la mort d'un père, l'infidélité d'une femme, le mariage d'une fille, les touche et les rapproche encore davantage. Confrontés à des situations qu'ils ne maîtrisent pas, ils se font des confidences, s'expliquent, s'aident, s'affrontent et se remettent en question. Leur rapport aux femmes est au cœur de tous leurs problèmes, de toutes leurs conversations, de tous leurs conflits...",
+    "tmdb_id": 19099,
     "tmdb_media": "movie",
     "cast": [
       {
@@ -21140,14 +21175,14 @@
         "p": "/cILI8cr9ZLQVdgHSNCktpi7gGO6.jpg"
       },
       {
+        "a": "Gérard Darmon",
+        "c": "Jeff",
+        "p": "/nYup2VXH5zZunl0WoQFy1dTlu1s.jpg"
+      },
+      {
         "a": "Jean-Pierre Darroussin",
         "c": "Manu",
         "p": "/bFIJ3bdn5bjx3r5Tm4VPjlaxwfr.jpg"
-      },
-      {
-        "a": "Éric Elmosnino",
-        "c": "Jean",
-        "p": "/tBiMY94OLEUWbBaH7GJtAZ3TY37.jpg"
       },
       {
         "a": "Marc Lavoine",
@@ -21155,14 +21190,14 @@
         "p": "/8kL2Xqoe31Ys4ls1E9QI5sjdhV6.jpg"
       },
       {
-        "a": "Florence Thomassin",
-        "c": "Juliette",
-        "p": "/olgTml2VB0uEdmp4cbyc0obGKfX.jpg"
+        "a": "Ludmila Mikaël",
+        "c": "Françoise",
+        "p": "/1qAx1pFxi6vFSPjocKtKPkkXygJ.jpg"
       },
       {
-        "a": "Catherine Wilkening",
-        "c": "Nanou",
-        "p": "/jVHrATav41qzL9gqSYFtmWD6uPz.jpg"
+        "a": "Fabienne Babe",
+        "c": "Lili",
+        "p": "/cOny64DetoolafEsbqinPxdTmIN.jpg"
       },
       {
         "a": "Zoé Félix",
@@ -21170,17 +21205,17 @@
         "p": "/ftOyA1t6EPSxlOQVBD0v2opqFXd.jpg"
       },
       {
-        "a": "Lucie Phan",
-        "c": "Estelle",
-        "p": "/N6uptdYlFBpvgK7ldR3iELjg3B.jpg"
+        "a": "Florence Thomassin",
+        "c": "Juliette",
+        "p": "/olgTml2VB0uEdmp4cbyc0obGKfX.jpg"
       }
     ],
-    "title_en": "Frenchmen 3",
-    "title_orig": "Le Cœur des hommes 3",
+    "title_en": "Frenchmen",
     "tmdb_verifie": true,
     "dvd_look": "Tranche noire, titre blanc",
     "emplacement": "3-milieu",
-    "annee": "2013"
+    "annee": "2003",
+    "title_orig": "Le Cœur des hommes"
   },
   {
     "name": "Le contrat",
@@ -21497,7 +21532,7 @@
       "disque dur"
     ],
     "id": 363,
-    "image_url": "/img/posters/Le_discours_d_un_roi.png",
+    "image_url": "/img/posters/Le_discours_d_un_roi.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=6bYSTuUA23g",
     "intrigue": "Le roi George VI, atteint de bégaiement, travaille avec un orthophoniste peu conventionnel pour surmonter son handicap.",
     "tmdb_id": 45269,
@@ -23520,7 +23555,7 @@
       "disque dur"
     ],
     "id": 396,
-    "image_url": "/img/posters/Le_Royaume_de_Ga_Hoole.png",
+    "image_url": "/img/posters/Le_Royaume_de_Ga_Hoole.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=temGgapbPAM",
     "intrigue": "De jeunes chouettes doivent sauver leur royaume d'une armée maléfique cherchant à en éliminer les plus faibles.",
     "tmdb_id": 41216,
@@ -23955,65 +23990,65 @@
   },
   {
     "name": "Le Substitut",
-    "length": "1h54",
+    "length": "1h54min",
     "type": "Film",
-    "genre": "Action / Thriller / Policier",
+    "genre": "Action / Policier / Drame / Thriller",
     "platforms": [
       "DVD"
     ],
     "id": 403,
     "image_url": "/img/posters/LeSubstitut1.png",
-    "trailer_url": "https://www.youtube.com/watch?v=b2owHczd-Us",
-    "intrigue": "Un ancien mercrenaire du nom de Shale se fait engager comme professeur remplaçant dans le lycée difficile où sa fiancée s'est fait agresser, afin d'y démanteler le réseau de drogue dirigé par le proviseur.",
-    "tmdb_id": 10393,
+    "trailer_url": "https://www.youtube.com/watch?v=J38GrshMyLA",
+    "intrigue": "Le mercenaire Shale est envoyé en remplacement de sa fiancée Jane au lycée Colombus de Miami. La professeure s'est faite agressée par un gang qui sème la terreur dans l'établissement. Shale entend bien restaurer l'ordre.",
+    "tmdb_id": 20762,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Keanu Reeves",
-        "c": "Shane Falco",
-        "p": "/8RZLOyYGsoRe9p44q3xin9QkMHv.jpg"
+        "a": "Tom Berenger",
+        "c": "Jonathan Shale",
+        "p": "/8PSsSsFI1EpEvxifq8rPe3412iv.jpg"
       },
       {
-        "a": "Gene Hackman",
-        "c": "Jimmy McGinty",
-        "p": "/zDlv9vXjnRsvwNI0bARG0uOt5CJ.jpg"
+        "a": "Raymond Cruz",
+        "c": "Joey Six",
+        "p": "/ndhc53yEQeeFn01QoOxtPa6GroU.jpg"
       },
       {
-        "a": "Brooke Langton",
-        "c": "Annabelle Farrell",
-        "p": "/7vNdKFRgedVWfRiZps26PlaVwtI.jpg"
+        "a": "Marc Anthony",
+        "c": "Juan Lacas",
+        "p": "/mOkqbV5iiusOLEOVPmepQcAGF8K.jpg"
       },
       {
-        "a": "Orlando Jones",
-        "c": "Clifford Franklin",
-        "p": "/ypN7IS7lXOAij4rfMd4NlcF7f6R.jpg"
+        "a": "William Forsythe",
+        "c": "Hollan",
+        "p": "/g9lvl6Gz8Tbx4Uxd4FwFxJKpduY.jpg"
       },
       {
-        "a": "Faizon Love",
-        "c": "Jamal Jackson",
-        "p": "/dK3hUGpG3SzmqTCy6rQzyK6YaCy.jpg"
+        "a": "Luis Guzmán",
+        "c": "Rem",
+        "p": "/kSdxUckOJj9R5VKrLUnRy14YhNV.jpg"
       },
       {
-        "a": "Jon Favreau",
-        "c": "Daniel Bateman",
-        "p": "/8MtRRnEHaBSw8Ztdl8saXiw1egP.jpg"
+        "a": "Diane Venora",
+        "c": "Jane Hetzko",
+        "p": "/mZWVEZ18jMiJuS3A56tejPipdo8.jpg"
       },
       {
-        "a": "Rhys Ifans",
-        "c": "Nigel 'The Leg' Gruff",
-        "p": "/5X8XcIqCDxsQYyHdx7mBwPVkSTs.jpg"
+        "a": "Ernie Hudson",
+        "c": "Claude Rolle",
+        "p": "/kgAdQA2ItCDVvKXufeDHc6Omiso.jpg"
       },
       {
-        "a": "Keith David",
-        "c": "Lindell",
-        "p": "/jJLJuR7FNHYL1fB5igjj7IXzOel.jpg"
+        "a": "Richard Brooks",
+        "c": "Wellman",
+        "p": "/eL51q3GpEtkdXWE6nE56PQ9kOkK.jpg"
       }
     ],
-    "title_en": "The Replacements",
+    "title_en": "The Substitute",
     "tmdb_verifie": true,
     "dvd_look": "Tranche noire, titre rouge style tag",
     "emplacement": "5-milieu",
-    "annee": "2000"
+    "annee": "1996"
   },
   {
     "name": "Le Substitut 2 : La Vengeance",
@@ -25314,7 +25349,7 @@
       "disque dur"
     ],
     "id": 425,
-    "image_url": "/img/posters/Les_figures_de_l_ombre.png",
+    "image_url": "/img/posters/Les_figures_de_l_ombre.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=h4aFS2t74oE",
     "intrigue": "Trois mathématiciennes afro-américaines jouent un rôle clé dans la conquête spatiale américaine des années 60, malgré la ségrégation.",
     "tmdb_id": 381284,
@@ -25434,7 +25469,7 @@
       "disque dur"
     ],
     "id": 427,
-    "image_url": "/img/posters/Les_Indestructibles_2.png",
+    "image_url": "/img/posters/Les_Indestructibles_2.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=sXsr_7Una_A",
     "intrigue": "La famille de super-héros doit à nouveau protéger la ville, tandis qu'Elastigirl part en mission et que Bob s'occupe des enfants.",
     "tmdb_id": 260513,
@@ -25556,7 +25591,7 @@
       "disque dur"
     ],
     "id": 429,
-    "image_url": "/img/posters/Les_Minions.png",
+    "image_url": "/img/posters/Les_Minions.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=9iLgsjeFq6s",
     "intrigue": "De petites créatures jaunes cherchent le maître le plus méchant possible à servir à travers l'histoire.",
     "tmdb_id": 211672,
@@ -25676,7 +25711,7 @@
       "disque dur"
     ],
     "id": 431,
-    "image_url": "/img/posters/Les_mondes_de_Ralph.png",
+    "image_url": "/img/posters/Les_mondes_de_Ralph.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=igpNoKG_QO0",
     "intrigue": "Un méchant de jeu vidéo, las de son rôle, part à travers différents jeux pour devenir un héros.",
     "tmdb_id": 82690,
@@ -25736,7 +25771,7 @@
       "disque dur"
     ],
     "id": 432,
-    "image_url": "/img/posters/Les%20myst%C3%A9rieuses%20cit%C3%A9s%20d%27or.png",
+    "image_url": "/img/posters/Les_mysterieuses_cites_d_or.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=uRgyvYXLDx4",
     "intrigue": "Deux enfants et leurs amis traversent l'Amérique du Sud du XVIe siècle à la recherche de sept cités légendaires en or.",
     "tmdb_id": 11285,
@@ -26166,63 +26201,63 @@
   },
   {
     "name": "Madagascar",
-    "length": "N/A (Série)",
-    "type": "Série",
-    "genre": "Enfantin / Animation / Comédie / Aventure",
+    "length": "1h23min",
+    "type": "Dessin Animé",
+    "genre": "Aventure / Animation / Comédie / Enfantin",
     "platforms": [
       "disque dur"
     ],
     "id": 440,
     "image_url": "/img/posters/Madagascar.png",
-    "trailer_url": "https://www.youtube.com/watch?v=Naz_O4NQfWA",
-    "intrigue": "Quatre animaux du zoo de Central Park se retrouvent naufragés sur l'île de Madagascar après une évasion ratée.",
-    "tmdb_id": 7869,
-    "tmdb_media": "tv",
+    "trailer_url": "https://www.youtube.com/watch?v=fq5zU9T_Hl4",
+    "intrigue": "Lorsqu’un lion, un zèbre, une girafe, un hippopotame et une poignée de pingouins psychotiques fuient leur zoo new‐yorkais pour secourir l’un des leurs, l’aventure s’écrit avec un grand A. Et lorsque le destin les réunit sur l’île de Madagascar, ils doivent apprendre en formation accélérée les rudiments de la vie à l’air libre.",
+    "tmdb_id": 953,
+    "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Tom McGrath",
-        "c": "Skipper (voix)",
-        "p": "/83lSBvaRShYObPvhE89UDUkUfWo.jpg"
+        "a": "Ben Stiller",
+        "c": "Alex (voice)",
+        "p": "/scgpxhI05JpdNXXfmpK6z0rPOWN.jpg"
       },
       {
-        "a": "Jeff Bennett",
-        "c": "Kowalski (voix)",
-        "p": "/6Fq3Q1e0Oz0j2J2fnFSl7fKCHd9.jpg"
+        "a": "Chris Rock",
+        "c": "Marty (voice)",
+        "p": "/5lILFeBvX3sC0EfbHhrvMEc7bPD.jpg"
       },
       {
-        "a": "John DiMaggio",
-        "c": "Rico (voix)",
-        "p": "/qcbQe71nSlULDsP1OxTqltEKFbl.jpg"
+        "a": "David Schwimmer",
+        "c": "Melman (voice)",
+        "p": "/XtKzJ9lM5Xwa7vCmE4xNHy6Owf.jpg"
       },
       {
-        "a": "Danny Jacobs",
-        "c": "King Julien XIII (voix)",
-        "p": "/rhhWcMSrnHdJUAkJrbIu8iDjZma.jpg"
+        "a": "Jada Pinkett Smith",
+        "c": "Gloria (voice)",
+        "p": "/3RyvVVSlgRbZANDFkYiAsRMaHW.jpg"
       },
       {
-        "a": "Kevin Michael Richardson",
-        "c": "Maurice (voix)",
-        "p": "/xXt9Nh7RAT5bOen66TaXreNYmCl.jpg"
+        "a": "Sacha Baron Cohen",
+        "c": "King Julien (voice)",
+        "p": "/bGzXHu8zwWqUY5gEExSh3deQd2j.jpg"
+      },
+      {
+        "a": "Cedric the Entertainer",
+        "c": "Maurice (voice)",
+        "p": "/s6UrY5uofyxXsU5PydWBoLFReK0.jpg"
       },
       {
         "a": "Andy Richter",
-        "c": "Mort (voix)",
+        "c": "Mort (voice)",
         "p": "/5Qr7N6TzC8cI0ULxDm6EC5GpZ4C.jpg"
       },
       {
-        "a": "Nicole Sullivan",
-        "c": "Marlene (voix)",
-        "p": "/ttNPeB0AldfptvYCfPAgcxk0E4q.jpg"
-      },
-      {
-        "a": "James Patrick Stuart",
-        "c": "Private (voix)",
-        "p": "/sFDP6Ahkr3LuMr1kTsLzwB5jV93.jpg"
+        "a": "Tom McGrath",
+        "c": "Skipper / Fossa / Panicky Man on Subway (voice)",
+        "p": "/83lSBvaRShYObPvhE89UDUkUfWo.jpg"
       }
     ],
-    "title_en": "The Penguins of Madagascar",
+    "title_en": "Madagascar",
     "tmdb_verifie": true,
-    "annee": "2008"
+    "annee": "2005"
   },
   {
     "name": "Madagascar 3",
@@ -27097,7 +27132,7 @@
       "disque dur"
     ],
     "id": 455,
-    "image_url": "/img/posters/Merlin_L_enchanteur.png",
+    "image_url": "/img/posters/Merlin_L_enchanteur.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=Y9TrjKkqGOs",
     "intrigue": "Le jeune Arthur est formé par le magicien Merlin, qui utilise la magie pour lui enseigner des leçons de vie essentielles.",
     "tmdb_id": 9078,
@@ -27262,7 +27297,7 @@
       "disque dur"
     ],
     "id": 460,
-    "image_url": "/img/posters/Mickey_et_les_mechants.png",
+    "image_url": "/img/posters/Mickey_et_les_mechants.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=Zntr20f8WTU",
     "intrigue": "Les grands méchants Disney tentent de reprendre le contrôle de leur propre histoire face aux héros.",
     "tmdb_id": 22643,
@@ -27764,7 +27799,7 @@
       "disque dur"
     ],
     "id": 469,
-    "image_url": "/img/posters/Moi_moche_et_mechant.png",
+    "image_url": "/img/posters/Moi_moche_et_mechant.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=OPf1YYSKxBs",
     "intrigue": "Un super-vilain adopte trois orphelines pour mener à bien son plan machiavélique, mais s'attache finalement à elles.",
     "tmdb_id": 20352,
@@ -28071,7 +28106,7 @@
       "disque dur"
     ],
     "id": 474,
-    "image_url": "/img/posters/Monstre_and_Cie.png",
+    "image_url": "/img/posters/Monstre_and_Cie.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=NBZiPFOxoyA",
     "intrigue": "Deux monstres travaillent dans une usine qui récolte les cris d'enfants pour produire de l'énergie, jusqu'à ce qu'une fillette s'infiltre chez eux.",
     "tmdb_id": 585,
@@ -28556,7 +28591,7 @@
       "DVD"
     ],
     "id": 482,
-    "image_url": "/img/posters/Ne_le_dis_a_personne.png",
+    "image_url": "/img/posters/Ne_le_dis_a_personne.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=Kg8HA-fVHTo",
     "intrigue": "Huit ans après le meurtre de sa femme, un médecin reçoit un e-mail anonyme contenant une vidéo récente montrant celle-ci vivante.",
     "tmdb_id": 10795,
@@ -28671,63 +28706,63 @@
   },
   {
     "name": "Norman",
-    "length": "1h33min",
+    "length": "1h27min",
     "type": "Dessin Animé",
-    "genre": "Fantastique / Animation / Comédie",
+    "genre": "Enfantin / Animation / Aventure / Comédie",
     "platforms": [
       "disque dur"
     ],
     "id": 484,
     "image_url": "/img/posters/Norman.png",
-    "trailer_url": "https://www.youtube.com/watch?v=OJ3URTvFnhw",
-    "intrigue": "Un garçon capable de parler aux morts doit sauver sa ville d'une malédiction de zombies.",
-    "tmdb_id": 50590,
+    "trailer_url": "https://www.youtube.com/watch?v=kj9Ek30Ef4E",
+    "intrigue": "Une petite ville est prise d'assaut par une armée de zombies. Qui peut-on appeler à la rescousse ? Le seul garçon du coin capable de parler avec les morts : Norman. Pour sauver ses congénères d'une malédiction vieille de plusieurs siècles, Norman va devoir combattre zombies, fantômes, sorcières et, les plus effrayants de tous, une tribu d'adultes demeurés. Mais ce garçon marginal aux penchants morbides va voir ses pouvoirs paranormaux poussés dans leurs derniers retranchements.",
+    "tmdb_id": 77174,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Dan Byrd",
-        "c": "Norman Long",
-        "p": "/kUna0GNGKOjzIG7QhTYhvmAF57P.jpg"
+        "a": "Kodi Smit-McPhee",
+        "c": "Norman Babcock (voice)",
+        "p": "/sesCWba9NwPDYDZzbVLs7OgLOti.jpg"
       },
       {
-        "a": "Emily VanCamp",
-        "c": "Emily Parrish",
-        "p": "/zTl2KVglr7D7jnBLjbqe1BbbJiV.jpg"
+        "a": "Tucker Albrizzi",
+        "c": "Neil Downe (voice)",
+        "p": "/axLJZS98UNbbrMChyDqu0gSZWwK.jpg"
       },
       {
-        "a": "Richard Jenkins",
-        "c": "Doug Long",
-        "p": "/muT3RZG9hiKaKojD751RcQ5tGEy.jpg"
+        "a": "Anna Kendrick",
+        "c": "Courtney Babcock (voice)",
+        "p": "/i2HIJQcBsUQ3o9HwEeDwou45D60.jpg"
       },
       {
-        "a": "Adam Goldberg",
-        "c": "Mr. Angelo",
-        "p": "/itmV0tx1LptECxqFGfyPeVl6lM4.jpg"
+        "a": "Casey Affleck",
+        "c": "Mitch Downe (voice)",
+        "p": "/304ilSygaCRWykoBWAL67TOw8g9.jpg"
       },
       {
-        "a": "Billy Lush",
-        "c": "James",
-        "p": "/AaBYif3S889qOxXYnPZ4TAoYUWt.jpg"
+        "a": "Christopher Mintz-Plasse",
+        "c": "Alvin (voice)",
+        "p": "/dnj2qyxmPt5JF5uurbXQLegppAx.jpg"
       },
       {
-        "a": "Sewell Whitney",
-        "c": "Dr. Malloy",
-        "p": "/aF9NquOtzoy7C0nnQs1tuowSUr8.jpg"
+        "a": "Leslie Mann",
+        "c": "Sandra Babcock (voice)",
+        "p": "/x3OS9RL3qsv50kzRtpR2OhbuTkr.jpg"
       },
       {
-        "a": "John Aylward",
-        "c": "Robert Bessent",
-        "p": "/5FLmm3GsLgLYsdrTlEja8nIfkJj.jpg"
+        "a": "Jeff Garlin",
+        "c": "Perry Babcock (voice)",
+        "p": "/8shJOwynglerVVxhOKbvDYTThBd.jpg"
       },
       {
-        "a": "Camille Mana",
-        "c": "Helen Black",
-        "p": "/pnIj3uR4AD5WRdFoljUT4qtaopI.jpg"
+        "a": "Elaine Stritch",
+        "c": "Grandma Babcock (voice)",
+        "p": "/wvk8ZzqVo2Y6Nbosy6HI5DSr4M6.jpg"
       }
     ],
-    "title_en": "Norman",
+    "title_en": "ParaNorman",
     "tmdb_verifie": true,
-    "annee": "2010"
+    "annee": "2012"
   },
   {
     "name": "Number 4",
@@ -29035,63 +29070,64 @@
   },
   {
     "name": "One Piece - Le Film",
-    "length": "0h55min",
+    "length": "50min",
     "type": "Dessin Animé",
-    "genre": "Aventure / Animation / Comédie / Fantastique",
+    "genre": "Action / Animation / Aventure / Comédie / Fantastique",
     "platforms": [
       "disque dur"
     ],
     "id": 490,
     "image_url": "/img/posters/One_Piece_Le_Film.png",
     "trailer_url": "https://www.youtube.com/watch?v=peumO_fzbXM",
-    "intrigue": "L'équipage du chapeau de paille part affronter un puissant ennemi pirate menaçant leurs alliés.",
-    "tmdb_id": 44725,
+    "intrigue": "Le pirate Woonan est connu sous le nom du grand pirate d'or, sa légende raconte qu'il aurait amassé 1/3 de l'or du monde et qu'il aurait disparu sur une île avec son trésor. À bord du Vogue Merry, Luffy et son équipage meurent de faim, pour couronner le tout ils sont attaqués par trois pillards. Luffy n'en fait qu'une bouchée et sauve leur otage, un jeune garçon nommé Tobio. C'est alors qu'apparaît le pirate El Drago, le chef des pillards, avec son pouvoir de Fruit du Démon il attaque le bateau et l'équipage est séparé.Après plusieurs circonstances différentes, Zoro et Luffy accoste sur l'île de Woonan avec Tobio qui compte bien trouver le trésor du grand pirate grâce à une carte dessiné par Woonan lui-même. El Drago, qui ne cache pas son amour pour l'or, a aussi accosté à la recherche du trésor, suivi par Nami et Ussop qui sont à la recherche de leurs compagnons.",
+    "tmdb_id": 19576,
     "tmdb_media": "movie",
     "cast": [
       {
         "a": "Mayumi Tanaka",
-        "c": "Monkey D. Luffy (voix)",
+        "c": "Monkey D. Luffy (voice)",
         "p": "/by4t1tYtEXsfbFj9TvOjozBmQla.jpg"
       },
       {
         "a": "Kazuya Nakai",
-        "c": "Roronoa Zoro (voix)",
+        "c": "Roronoa Zoro (voice)",
         "p": "/cOHSa0FBrG3u9P6g8A56sInkvod.jpg"
       },
       {
         "a": "Akemi Okamura",
-        "c": "Nami (voix)",
+        "c": "Nami (voice)",
         "p": "/qEwVfsrA23SCzRZMSlghw2sHctQ.jpg"
       },
       {
         "a": "Kappei Yamaguchi",
-        "c": "Usopp (voix)",
+        "c": "Usopp (voice)",
         "p": "/mJyxKRZxLv9D7LH5KcNSkjSKYOB.jpg"
       },
       {
-        "a": "Hiroaki Hirata",
-        "c": "Sanji (voix)",
-        "p": "/mMWEdlssJm3TVuXW4Wb7pQeX20Z.jpg"
+        "a": "Yuka Imai",
+        "c": "Tobio (voice)",
+        "p": "/SivuDZuk3GsYVm9kYdSKcnQQ9I.jpg"
       },
       {
-        "a": "Ikue Ôtani",
-        "c": "Tony Tony Chopper (voix)",
-        "p": "/my8LBLQ4MsK4hRz1PAATIqtieaI.jpg"
+        "a": "Takeshi Aono",
+        "c": "Ganzo (voice)",
+        "p": "/e3IaulH39g31sTIZuiUsXXc5iZj.jpg"
       },
       {
-        "a": "Ai Orikasa",
-        "c": "Mobambi (voix)",
-        "p": "/6ztt20jMc4oprKbixp2sNrR2ykK.jpg"
+        "a": "松野太紀",
+        "c": "Young Ganzo (voice)",
+        "p": "/pgoNHpHWcnEA9k6qriLsZJCcMMf.jpg"
       },
       {
-        "a": "藤田淑子",
-        "c": "Karasuke (voix)",
-        "p": "/2u93ywtn7Xax1dEALrjOGGHg5hL.jpg"
+        "a": "野沢那智",
+        "c": "Woonan (voice)",
+        "p": "/ymSdVvxobpqzCYxcmNLfzvyIGl2.jpg"
       }
     ],
-    "title_en": "One Piece: Chopper's Kingdom in the Strange Animal Island",
+    "title_en": "One Piece: The Movie",
     "tmdb_verifie": true,
-    "annee": "2002"
+    "annee": "2000",
+    "title_orig": "ワンピース"
   },
   {
     "name": "One Piece 2 - L'aventure de l'île de l'horloge",
@@ -29477,64 +29513,64 @@
     "name": "Pan",
     "length": "1h51min",
     "type": "Film",
-    "genre": "Fantastique / Aventure / Enfantin",
+    "genre": "Fantastique / Aventure / Enfantin / Action",
     "platforms": [
       "disque dur",
       "DVD"
     ],
     "id": 498,
     "image_url": "/img/posters/Pan.png",
-    "trailer_url": "https://www.youtube.com/watch?v=xZWRV4Ltcy0",
-    "intrigue": "Un jeune orphelin est enlevé et emmené au Pays Imaginaire, où il découvre sa destinée de héros face au terrible Barbe Noire.",
-    "tmdb_id": 10601,
+    "trailer_url": "https://www.youtube.com/watch?v=o2HmU2D0_Rc",
+    "intrigue": "Proposant un nouveau regard sur l'origine des personnages légendaires créés par J.M. Barrie, le film s'attache à l'histoire d'un orphelin enlevé au Pays Imaginaire. Là-bas, il vivra une aventure palpitante et bravera maints dangers, tout en découvrant son destin : devenir le héros connu dans le monde entier sous le nom de Peter Pan.",
+    "tmdb_id": 266647,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Jeremy Sumpter",
+        "a": "Levi Miller",
         "c": "Peter Pan",
-        "p": "/pycR7N2pLA1fYFdySq1fP2wW7rN.jpg"
+        "p": "/5ovVnN2ffAWzwhZQKZWZWUgf6tZ.jpg"
       },
       {
-        "a": "Jason Isaacs",
+        "a": "Garrett Hedlund",
         "c": "James Hook",
-        "p": "/s6XRFjqUsrDJfDQuXPOoExAYPmb.jpg"
+        "p": "/9zec61HuFJgiUEzPSt0NfPIj0Xv.jpg"
       },
       {
-        "a": "Rachel Hurd-Wood",
-        "c": "Wendy Darling",
-        "p": "/9OMWHFdFAk45dF00BgZR4BcjANI.jpg"
+        "a": "Hugh Jackman",
+        "c": "Blackbeard",
+        "p": "/4Xujtewxqt6aU0Y81tsS9gkjizk.jpg"
       },
       {
-        "a": "Ludivine Sagnier",
-        "c": "Tinker Bell",
-        "p": "/hd4fLjgtgNEidJOjuLNGfK1sOhm.jpg"
+        "a": "Rooney Mara",
+        "c": "Tiger Lily",
+        "p": "/zT6UyHFHEQ9RcKykplWCycKBnoS.jpg"
       },
       {
-        "a": "Olivia Williams",
-        "c": "Mary Darling",
-        "p": "/gnL7XGfLiAbhqIjV4jAGIZgySJh.jpg"
+        "a": "Adeel Akhtar",
+        "c": "Sam \"Smee\" Smiegel",
+        "p": "/jfIWHAJKleTGWyPyEBYyx50kPHF.jpg"
       },
       {
-        "a": "Harry Newell",
-        "c": "John Darling",
-        "p": "/mOF8kETEd7rYBtDHVqMWIEEm9J7.jpg"
+        "a": "Nonso Anozie",
+        "c": "Bishop",
+        "p": "/5V5EGRRftkAMPAwRP3a0tu0Nlwe.jpg"
       },
       {
-        "a": "Freddie Popplewell",
-        "c": "Michael Darling",
-        "p": ""
+        "a": "Amanda Seyfried",
+        "c": "Mary",
+        "p": "/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg"
       },
       {
-        "a": "Lynn Redgrave",
-        "c": "Aunt Millicent",
-        "p": "/jIre1bJ2unStloUDFJNkUIpzA45.jpg"
+        "a": "Kathy Burke",
+        "c": "Mother Barnabas",
+        "p": "/q3z7nP1ryyGuwixShrBmghcmm0F.jpg"
       }
     ],
-    "title_en": "Peter Pan",
+    "title_en": "Pan",
     "tmdb_verifie": true,
     "dvd_look": "Tranche bleu foncé, titre gris clair",
     "emplacement": "5-milieu",
-    "annee": "2003"
+    "annee": "2015"
   },
   {
     "name": "Pas un Mot",
@@ -29791,7 +29827,7 @@
       "DVD"
     ],
     "id": 503,
-    "image_url": "/img/posters/Peter_Pan.png",
+    "image_url": "/img/posters/Peter_Pan.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=Nx_ecjxP7zI",
     "intrigue": "Un garçon qui refuse de grandir emmène trois enfants au Pays Imaginaire, où ils affrontent le pirate Capitaine Crochet.",
     "tmdb_id": 10693,
@@ -29853,7 +29889,7 @@
       "disque dur"
     ],
     "id": 504,
-    "image_url": "/img/posters/Picsou.png",
+    "image_url": "/img/posters/Picsou.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=S0AGoE4TLBI",
     "intrigue": "Le canard le plus riche du monde vit des aventures rocambolesques à la recherche de trésors.",
     "tmdb_id": 10837,
@@ -29968,17 +30004,17 @@
   },
   {
     "name": "Pirates des Caraïbes - Le Secret du coffre maudit",
-    "length": "N/A (Série)",
-    "type": "Série",
-    "genre": "Aventure / Action / Fantastique / Comédie",
+    "length": "2h30min",
+    "type": "Film",
+    "genre": "Aventure / Fantastique / Action",
     "platforms": [
       "DVD",
       "disque dur"
     ],
     "id": 506,
-    "image_url": "/img/posters/Pirates_des_Caraibes.png",
-    "trailer_url": "https://www.youtube.com/watch?v=Ds5iN5rA9Xk",
-    "intrigue": "Le pirate rusé Jack Sparrow navigue de trésors en malédictions à travers les Caraïbes.",
+    "image_url": "/img/posters/Pirates_des_Caraibes_Le_Secret_du_coffre_maudit.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=ZJwdTWd8o_w",
+    "intrigue": "Le pirate Jack Sparrow est confronté à son passé. Treize ans auparavant, il signait un pacte avec Davey Jones, le maléfique maître des sept mers. En échange de son âme, ce dernier lui promettait le commandement du mythique Black Pearl… Aujourd’hui, Jones vient donc récupérer sa dette.",
     "tmdb_id": 58,
     "tmdb_media": "movie",
     "cast": [
@@ -30350,7 +30386,7 @@
       "disque dur"
     ],
     "id": 512,
-    "image_url": "/img/posters/Poucelina.png",
+    "image_url": "/img/posters/Poucelina.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=4qva09gnAZk",
     "intrigue": "Une minuscule fillette née d'une fleur vit de nombreuses péripéties à la recherche d'un endroit où elle pourrait enfin s'épanouir.",
     "tmdb_id": 28032,
@@ -32359,7 +32395,7 @@
       "DVD"
     ],
     "id": 545,
-    "image_url": "/img/posters/S_W_A_T.png",
+    "image_url": "/img/posters/S_W_A_T.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=K27unNEIrg0",
     "intrigue": "Une unité d'élite de la police de Los Angeles doit escorter un dangereux criminel dont la capture a fait l'objet d'une prime record.",
     "tmdb_id": 9257,
@@ -32421,7 +32457,7 @@
       "disque dur"
     ],
     "id": 546,
-    "image_url": "/img/posters/Safe_House.png",
+    "image_url": "/img/posters/Safe_House.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=y_0HweUMLA4",
     "intrigue": "Un jeune agent de la CIA doit protéger un ancien agent renégat traqué par des mercenaires impitoyables.",
     "tmdb_id": 59961,
@@ -34570,7 +34606,7 @@
       "DVD"
     ],
     "id": 582,
-    "image_url": "/img/posters/Snake_Eyes.png",
+    "image_url": "/img/posters/Snake_Eyes.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=q5BSp8tmoII",
     "intrigue": "Un policier corrompu enquête sur l'assassinat d'un ministre lors d'un match de boxe, découvrant un vaste complot.",
     "tmdb_id": 8688,
@@ -35436,63 +35472,63 @@
   },
   {
     "name": "Spirit",
-    "length": "1h23min",
+    "length": "1h17min",
     "type": "Dessin Animé",
-    "genre": "Aventure / Animation / Enfantin",
+    "genre": "Aventure / Animation / Drame / Enfantin",
     "platforms": [
       "disque dur"
     ],
     "id": 596,
     "image_url": "/img/posters/Spirit.png",
     "trailer_url": "https://www.youtube.com/watch?v=p5xFd4AsYj4",
-    "intrigue": "Un fougueux étalon sauvage lutte pour préserver sa liberté face aux hommes qui tentent de le dompter.",
-    "tmdb_id": 637693,
+    "intrigue": "L'étalon sauvage Spirit naît dans les plaines vierges de l'Ouest américain, aux premières années de la Conquête. Son enfance est tout entière placée sous le signe du jeu et de l'aventure. Spirit découvre avec émerveillement l'immensité, les ressources infinies, la beauté majestueuse de sa terre natale. Jeune adulte, il devient le chef de sa bande.Un soir, Spirit rencontre l'Homme. Pris au lasso, livré à un colonel sadique, il refuse de se faire dompter...",
+    "tmdb_id": 9023,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "Isabela Merced",
-        "c": "Lucky Prescott (voix)",
-        "p": "/7O5GWIH8IHwU4kGZIhC3JkGDiZr.jpg"
+        "a": "Matt Damon",
+        "c": "Spirit (voice)",
+        "p": "/aCvBXTAR9B1qRjIRzMBYhhbm1fR.jpg"
       },
       {
-        "a": "Julianne Moore",
-        "c": "Aunt Cora (voix)",
-        "p": "/3YF19rWusxWfEI59ZM33dFhasRq.jpg"
+        "a": "James Cromwell",
+        "c": "The Colonel (voice)",
+        "p": "/vpNQQbM5PtxsYmVm4oh79SGFyUK.jpg"
       },
       {
-        "a": "Marsai Martin",
-        "c": "Prudence Granger (voix)",
-        "p": "/hYErUiiesrm9jmiY1JTbwlxcN7l.jpg"
+        "a": "Daniel Studi",
+        "c": "Little Creek (voice)",
+        "p": "/5Ycuiy54DqSZiUWb8CvlZBZcZO5.jpg"
       },
       {
-        "a": "Mckenna Grace",
-        "c": "Abigail Stone (voix)",
-        "p": "/xDu93HDRDCKuzotH1Ojz2gXPjmc.jpg"
+        "a": "Chopper Bernet",
+        "c": "Sgt. Adams (voice)",
+        "p": "/jNmwdVV7Q34iuzpGNElCIsdVeWO.jpg"
       },
       {
-        "a": "Walton Goggins",
-        "c": "Hendricks (voix)",
-        "p": "/5lcVMJbWrNDFiWa1WxK4oR8zwev.jpg"
+        "a": "Jeff LeBeau",
+        "c": "Murphy / Railroad Foreman (voice)",
+        "p": "/cm2mHWblcKbblJ0NIPR7ZihmWa6.jpg"
       },
       {
-        "a": "Jake Gyllenhaal",
-        "c": "Jim Prescott (voix)",
-        "p": "/ct2Gh2sJSxd4yaMrSsqSt1HpIC3.jpg"
+        "a": "John Rubano",
+        "c": "Soldier (voice)",
+        "p": ""
       },
       {
-        "a": "Gary A. Hecker",
-        "c": "Horse Vocals (voix)",
-        "p": "/r0onsTOEbxfg7pXRkhA0J0YjEDg.jpg"
+        "a": "Richard McGonagle",
+        "c": "Bill (voice)",
+        "p": "/eso1WgiZiqwOb1vp2sOF6uJyJn1.jpg"
       },
       {
-        "a": "Eiza González",
-        "c": "Milagro Navarro Prescott (voix)",
-        "p": "/v8CnaoJqdPwkQhJeGwgJDnESOd6.jpg"
+        "a": "Matt Levin",
+        "c": "Joe (voice)",
+        "p": "/tqlNtLMiIwFp59EpCnGeTCV4xiS.jpg"
       }
     ],
-    "title_en": "Spirit Untamed",
+    "title_en": "Spirit: Stallion of the Cimarron",
     "tmdb_verifie": true,
-    "annee": "2021"
+    "annee": "2002"
   },
   {
     "name": "Spy kids",
@@ -35872,7 +35908,7 @@
       "disque dur"
     ],
     "id": 603,
-    "image_url": "/img/posters/Star_Wars_4_Un_nouvel_espoir.png",
+    "image_url": "/img/posters/Star_Wars_4_Un_nouvel_espoir.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=PNyht4iTMX8",
     "intrigue": "Un jeune fermier rejoint la rébellion pour sauver une princesse et détruire l'arme ultime de l'Empire, l'Étoile de la Mort.",
     "tmdb_id": 11,
@@ -35992,7 +36028,7 @@
       "disque dur"
     ],
     "id": 605,
-    "image_url": "/img/posters/Star_Wars_6_Le_retour_du_Jedi.png",
+    "image_url": "/img/posters/Star_Wars_6_Le_retour_du_Jedi.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=5QSEJx3R968",
     "intrigue": "Luke Skywalker affronte l'Empereur et Dark Vador lors de la bataille finale pour libérer la galaxie.",
     "tmdb_id": 1892,

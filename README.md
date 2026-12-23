@@ -12,6 +12,20 @@ Le site est fait de HTML, CSS et JavaScript, sans étape de build. Les fiches de
 Netlify (dossier `netlify/`). Le site est publié sur Netlify à chaque envoi sur GitHub.
 Il existe aussi en app Mac, qui ajoute la gestion de la collection (voir « L'app Mac »).
 
+## Gros travaux (assistant IA)
+
+Une demande longue (beaucoup de fiches ou d'affiches à vérifier, grosse refonte) risque d'épuiser les tokens
+avant la fin. Dans ce cas, l'assistant :
+
+1. découpe le travail en **5 parts** ;
+2. à la fin de **chaque cinquième**, livre un rendu utilisable tout seul (zip `cineclub-maj-N.zip`, voir
+   « Appliquer une mise à jour ») ;
+3. joint à chaque rendu un **prompt prêt à copier pour un autre Claude** : ce qui est fait, ce qui reste
+   (liste complète), la méthode et les cas à demander à la famille.
+
+Les rendus sont cumulatifs : appliquer seulement le dernier suffit. Le prompt de relais est livré à part
+(`PROMPT-SUITE.md`).
+
 ## Ce que fait le site
 
 - **Recherche** par titre français **ou anglais** (« frozen » trouve *La Reine des neiges*).
@@ -117,6 +131,7 @@ film-stocker/
     add.js                     → boutons et fenêtres propres à l'app
     installer.command          → construit CineClub.app
   scripts/                     → complètent movies.json (voir plus bas)
+                                (affiches.py : affiches douteuses)
                                 (boitiers.py : descriptions des boîtiers, posées une fois par maj.sh)
   check_trailers.py, fix_trailers.py, fix_posters.py → outils bandes-annonces et affiches
   maj.sh                       → applique une mise à jour livrée en zip
@@ -202,6 +217,8 @@ surnoms communs de départ (à ne pas relancer : il remettrait ceux supprimés).
 `scripts/emplacements.py` pose l'emplacement des DVD (`emplacement`, ex. `2-haut`) ; les visiteurs peuvent
 le signaler ou le corriger sur chaque fiche (enregistré en ligne, prioritaire sur `movies.json`).
 `scripts/annees.py` ajoute l'année de sortie (`annee`) avec la clé TMDB de l'app.
+`scripts/affiches.py` corrige les affiches douteuses vérifiées avec les photos des DVD (mauvais film TMDB ou
+mauvaise image), avec la clé TMDB de l'app ; `maj.sh` le lance, et une fiche modifiée depuis dans l'app n'est pas retouchée.
 `scripts/boitiers2.py` en ajoute une deuxième série, sans toucher aux fiches déjà remplies ou vidées.
 
 Les scripts Python (sans clé, depuis `film-stocker/`) :
@@ -262,13 +279,14 @@ Le petit serveur `python3 -m http.server` n'exécute pas cette fonction.
 ## Appliquer une mise à jour
 
 Chaque mise à jour est livrée avec un zip (`cineclub-maj-N.zip`, dans Téléchargements, où `N` augmente à chaque livraison) et cette commande.
-Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `20`) :
+Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `26`) :
 
 ```bash
 cd ~/Desktop/Perso/film-stocker && unzip -o ~/Downloads/cineclub-maj-N.zip && bash maj.sh
 ```
 
-`maj.sh` applique les changements de données sans écraser `movies.json`, crée le commit et reconstruit l'app.
+`maj.sh` applique les changements de données sans écraser `movies.json`, crée le commit (affiches de
+`public/img/posters/` comprises) et reconstruit l'app.
 Il ne reste qu'à faire **Push**.
 
 ## Voir le site en local avant de publier

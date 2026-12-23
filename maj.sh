@@ -10,12 +10,14 @@ python3 scripts/boitiers2.py
 python3 scripts/emplacements.py
 # Année de sortie, demandée à TMDB pour les fiches qui ne l'ont pas
 python3 scripts/annees.py
+# Affiches douteuses vérifiées avec les photos des DVD
+python3 scripts/affiches.py
 # Une fiche par DVD Franklin
 python3 scripts/franklin.py
 python3 scripts/franklin_images.py
 # Surnoms de départ : seulement la première fois, pour ne pas remettre ceux que tu as supprimés
 grep -q '"nicknames"' public/data/movies.json || python3 scripts/surnoms.py
-FILES=(README.md maj.sh public/index.html public/css/style.css public/js/movies.js public/data/movies.json netlify/functions/tmdb.mjs netlify/functions/commentaires.mjs public/js/comments.js package.json netlify/functions/admin.mjs netlify/shared/guard.mjs netlify/functions/profils.mjs public/js/profiles.js scripts/surnoms.py scripts/boitiers.py scripts/boitiers2.py scripts/emplacements.py scripts/annees.py scripts/franklin.py scripts/franklin_images.py public/js/emplacements.js netlify/functions/emplacements.mjs)
+FILES=(README.md maj.sh public/index.html public/css/style.css public/js/movies.js public/data/movies.json netlify/functions/tmdb.mjs netlify/functions/commentaires.mjs public/js/comments.js package.json netlify/functions/admin.mjs netlify/shared/guard.mjs netlify/functions/profils.mjs public/js/profiles.js scripts/surnoms.py scripts/boitiers.py scripts/boitiers2.py scripts/emplacements.py scripts/annees.py scripts/affiches.py scripts/franklin.py scripts/franklin_images.py public/js/emplacements.js netlify/functions/emplacements.mjs public/img/posters)
 git add -- "${FILES[@]}"
 git diff --cached --quiet -- "${FILES[@]}" || git commit -m "Mise à jour CinéClub" -- "${FILES[@]}"
 # L'app a besoin de l'adresse du site pour lire et écrire les commentaires
