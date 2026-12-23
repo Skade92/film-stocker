@@ -6302,64 +6302,65 @@
   },
   {
     "name": "Caillou",
-    "length": "1h",
+    "length": "30min",
     "type": "Dessin Animé",
-    "genre": "Enfantin / Animation",
+    "genre": "Animation / Enfantin",
     "platforms": [
       "disque dur"
     ],
     "id": 107,
-    "image_url": "/img/posters/Caillou.png",
+    "image_url": "/img/posters/Caillou.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=kmg9GUpoKFY",
-    "intrigue": "Un petit garçon curieux de quatre ans découvre le monde qui l'entoure à travers des histoires simples et joyeuses.",
-    "tmdb_id": 964832,
-    "tmdb_media": "movie",
+    "intrigue": "Caillou est un petit garçon de quatre ans. Il a la tête ronde et chauve, tout à fait gentil, curieux et un peu peureux parfois. Il cherche à comprendre le monde qui l'entoure, à grandir et à s'amuser. Avec Caillou, les petits événements du quotidien se changent vite en grandes aventures : Non, il n'est pas en train de grimper une simple échelle, mais d'escalader une immense montagne. Caillou est aussi un petit garçon responsable, qui prend bien soin de sa petite sœur Mousseline et lui apprend beaucoup de choses.",
+    "tmdb_id": 3218,
+    "tmdb_media": "tv",
     "cast": [
       {
-        "a": "Thomas Parigi",
-        "c": "Jacky Caillou",
+        "a": "Claudia-Laurie Corbeil",
+        "c": "Caillou (voice)",
         "p": ""
       },
       {
-        "a": "Edwige Blondiau",
-        "c": "Gisèle Caillou",
+        "a": "Violette Chauveau",
+        "c": "Mousseline / Clémentine (voice)",
+        "p": "/7vcaFHjOyvbkHuQTMCb4jt4Hu7o.jpg"
+      },
+      {
+        "a": "Nathalie Coupal",
+        "c": "Doris (voice)",
+        "p": "/yWIJxy89hPLpOM14nRXWHp4FqOD.jpg"
+      },
+      {
+        "a": "Gilbert Lachance",
+        "c": "Boris / Rexy / Gilbert (voice)",
+        "p": "/nbjbfAwlM7L31PvOUtvGO1neNK2.jpg"
+      },
+      {
+        "a": "Mario Desmarais",
+        "c": "Grandfather (voice)",
         "p": ""
       },
       {
-        "a": "Lou Lampros",
-        "c": "Elsa",
-        "p": "/934IjhOif2xWeGnyV6KT1Vfj19w.jpg"
+        "a": "Johanne Garneau",
+        "c": "Léo / André / Miss Martin / Jonathan / Sébastien (voice)",
+        "p": "/4xDphuX3jwoGDn0qnroNMVB6xfS.jpg"
       },
       {
-        "a": "Jean-Louis Coulloc'h",
-        "c": "Hervé",
-        "p": "/iOpX699s4qVKnnV6Kx9ioS0Owhh.jpg"
+        "a": "Hugolin Chevrette",
+        "c": "Nounours (voice)",
+        "p": "/qnLFyt88G5MLxskXlhLTNUvHH8C.jpg"
       },
       {
-        "a": "Romain Laguna",
-        "c": "Mathieu",
-        "p": ""
-      },
-      {
-        "a": "Jean-Marc Ravera",
-        "c": "Le maire",
-        "p": "/2NXRJMyB5T9HwO2OFcRuSEVNKDU.jpg"
-      },
-      {
-        "a": "Georges Isnard",
-        "c": "Monsieur Bert",
-        "p": ""
-      },
-      {
-        "a": "Sivan Garavagno",
-        "c": "Loïc",
-        "p": ""
+        "a": "Ellen David",
+        "c": "Miss Martin (voice)",
+        "p": "/kODfwKI8AD5ZI3Yb9IcAeOxxMKQ.jpg"
       }
     ],
     "title_en": "The Strange Case of Jacky Caillou",
-    "title_orig": "Jacky Caillou",
     "tmdb_verifie": true,
-    "annee": "2022"
+    "annee": "1997",
+    "dvd_look": "",
+    "nicknames": []
   },
   {
     "name": "Camping",
@@ -11946,7 +11947,7 @@
     "annee": "2000"
   },
   {
-    "name": "Franklin",
+    "name": "Franklin et le Trésor du Lac",
     "length": "1h20min",
     "type": "Film",
     "genre": "Enfantin / Animation",
@@ -11978,9 +11979,9 @@
     ],
     "title_en": "Franklin",
     "tmdb_verifie": true,
-    "dvd_look": "Plusieurs boîtiers (bleu, vert, orange), « Franklin » sur une étiquette blanche",
-    "emplacement": "1-milieu",
-    "annee": "2022"
+    "dvd_look": "Tranche verte, titre sur étiquette blanche",
+    "emplacement": "3-haut",
+    "annee": "2006"
   },
   {
     "name": "Free guy",
@@ -20763,48 +20764,63 @@
   },
   {
     "name": "Le boss",
-    "length": "1h39min",
+    "length": "1h25min",
     "type": "Film",
-    "genre": "Comédie",
+    "genre": "Action / Comédie / Policier",
     "platforms": [
       "disque dur"
     ],
     "id": 352,
-    "image_url": "/img/posters/Le_boss.png",
-    "trailer_url": "https://www.youtube.com/watch?v=RA6_2lqLGzI",
-    "intrigue": "Un cadre tyrannique et sans scrupules doit apprendre à se remettre en question après un accident.",
-    "tmdb_id": 221062,
+    "image_url": "/img/posters/Le_boss.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=uKryYt2bWlk",
+    "intrigue": "Sale temps pour l'agent fédéral Derrick Vann... Son coéquipier, mouillé dans un gigantesque vol d'armes, vient d'être retrouvé assassiné. Soupçonné à son tour, Vann n'a que quelques heures pour coincer le gang et retrouver l'arsenal, qui va être revendu et dispersé... Cette mission s'annonçait déjà assez compliquée sans que Vann soit en plus obligé de faire équipe avec un malheureux représentant en matériel dentaire, Andy Fiddler, que les trafiquants ont pris par erreur pour l'acheteur du butin... Vann n'a pas le choix : pour piéger les redoutables criminels, lui, le pro, va devoir s'associer avec un civil gaffeur et trop bavard. Prendre des risques était son métier, mais rien ne l'avait préparé à en prendre autant avec un boulet pareil...",
+    "tmdb_id": 9074,
     "tmdb_media": "movie",
     "cast": [
       {
-        "a": "龍方",
-        "c": "",
-        "p": "/nrCMF0nY7cx1ctF4DsbJaMLsa04.jpg"
+        "a": "Samuel L. Jackson",
+        "c": "Derrick Vann",
+        "p": "/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
       },
       {
-        "a": "Chan Sing",
-        "c": "Boss Lam Kin See",
-        "p": "/ipHYxKTAa1VM8DBGZlRTVoUbWJx.jpg"
+        "a": "Eugene Levy",
+        "c": "Andy Fiddler",
+        "p": "/epZE1ZohKhEFCdCKYFyvtJEj0I7.jpg"
       },
       {
-        "a": "Cheng Kang-Yeh",
-        "c": "",
-        "p": "/c8apoYIqQJQlgo8TAzV5GDCPwUV.jpg"
+        "a": "Miguel Ferrer",
+        "c": "Agent Peters",
+        "p": "/n6VZ8OQmozHmnJQRwR55gBH8Tl0.jpg"
       },
       {
-        "a": "Chen Kuan-tai",
-        "c": "",
-        "p": "/3YdfSpsrj7pjtmN1GwSS8WNL3QT.jpg"
+        "a": "Luke Goss",
+        "c": "Joey Kane",
+        "p": "/umjHJpsrNxxDqUxGyvLAaR1oub0.jpg"
       },
       {
-        "a": "Chen Chen",
-        "c": "",
-        "p": "/oHt9xhSyVAqRdLpdGR3K4J9u2bq.jpg"
+        "a": "Susie Essman",
+        "c": "Lieutenant Rita Carbone",
+        "p": "/xeVB4LdahB3dvia0WqThHKoqwtH.jpg"
+      },
+      {
+        "a": "Anthony Mackie",
+        "c": "Booty",
+        "p": "/vecvTm7SimizluJkyIwBxeLbvRm.jpg"
+      },
+      {
+        "a": "Gigi Rice",
+        "c": "Susan",
+        "p": "/5m2kjcp4c0woNQgeEg7uFczookt.jpg"
+      },
+      {
+        "a": "Rachael Crawford",
+        "c": "Dara Vann",
+        "p": "/7YtWW02HKyxx1sGpVnRxVgZyEoE.jpg"
       }
     ],
-    "title_en": "Big Boss of Shanghai",
+    "title_en": "The Man",
     "tmdb_verifie": true,
-    "annee": "1979"
+    "annee": "2005"
   },
   {
     "name": "Le bunker",
@@ -32147,65 +32163,55 @@
   },
   {
     "name": "Rules of Engagement",
-    "length": "2h08min",
+    "length": "21min",
     "type": "Film",
-    "genre": "Action / Drame / Guerre / Thriller",
+    "genre": "Comédie",
     "platforms": [
       "DVD"
     ],
     "id": 543,
-    "image_url": "/img/posters/Rules_of_Engagement.png",
+    "image_url": "/img/posters/Rules_of_Engagement.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=sNV6WJ3_Md8",
-    "intrigue": "Un colonel des Marines est jugé pour avoir ordonné de tirer sur une foule lors d'une opération d'évacuation au Yémen.",
-    "tmdb_id": 10479,
-    "tmdb_media": "movie",
+    "intrigue": "Comment gérer les relations entre hommes et femmes lorsque l'on est un couple marié, un jeune couple venant de se fiancer et un célibataire endurci ?",
+    "tmdb_id": 2755,
+    "tmdb_media": "tv",
     "cast": [
       {
-        "a": "Tommy Lee Jones",
-        "c": "Col. Hayes Lawrence \"Hodge\" Hodges II",
-        "p": "/mCiZNRAzbnPojJEZwVZWLw9kzxR.jpg"
+        "a": "Patrick Warburton",
+        "c": "Jeff Bingham",
+        "p": "/nDoOii5HaGwPxYa28xFC2sDkF8y.jpg"
       },
       {
-        "a": "Samuel L. Jackson",
-        "c": "Col. Terry L. Childers",
-        "p": "/qdfRtvPCj51C9Uy5VEgjgj69JyV.jpg"
+        "a": "David Spade",
+        "c": "Russell Dunbar",
+        "p": "/8tv638lAMLmYh8bSLICqPzbW3tv.jpg"
       },
       {
-        "a": "Guy Pearce",
-        "c": "Maj. Mark Biggs",
-        "p": "/vTqk6Nh3WgqPubkS23eOlMAwmwa.jpg"
+        "a": "Megyn Price",
+        "c": "Audrey Bingham",
+        "p": "/yCP4b1F0Q78NwtMajGZmpar4uSh.jpg"
       },
       {
-        "a": "Ben Kingsley",
-        "c": "Ambassador Mourain",
-        "p": "/vQtBqpF2HDdzbfXHDzR4u37i1Ac.jpg"
+        "a": "Bianca Kajlich",
+        "c": "Jennifer Morgan",
+        "p": "/mJdcpCgnR4nJLcCivk3E4jThuNn.jpg"
       },
       {
-        "a": "Bruce Greenwood",
-        "c": "National Security Advisor Bill Sokal",
-        "p": "/AmfylDaijUHq8cHMq002xfkW7Vk.jpg"
+        "a": "Oliver Hudson",
+        "c": "Adam Rhodes",
+        "p": "/kvRmZBKs7xMZwsTu37adKPF8PKG.jpg"
       },
       {
-        "a": "Anne Archer",
-        "c": "Mrs. Mourain",
-        "p": "/y1uFANprVvJ9cCqVKSl0umIpIXw.jpg"
-      },
-      {
-        "a": "Blair Underwood",
-        "c": "Capt. Lee",
-        "p": "/3e6my8gZYS3L2OP4ZTN1psQDYIT.jpg"
-      },
-      {
-        "a": "Philip Baker Hall",
-        "c": "Gen. H. Lawrence Hodges",
-        "p": "/mC1wmuGSCyIQ7ABkfRe1jJV1FGV.jpg"
+        "a": "Adhir Kalyan",
+        "c": "Timmy Patel",
+        "p": "/4AY2qSCB9EtzKwDOPEHS3E1lA8t.jpg"
       }
     ],
     "title_en": "Rules of Engagement",
     "tmdb_verifie": true,
     "dvd_look": "Tranche noire, titre blanc",
     "emplacement": "2-milieu",
-    "annee": "2000"
+    "annee": "2007"
   },
   {
     "name": "Ryan Initiative",
@@ -46055,5 +46061,62 @@
     "dvd_look": "Tranche bleue, titre doré",
     "emplacement": "6-milieu",
     "annee": "2004"
+  },
+  {
+    "name": "Super Franklin",
+    "length": "",
+    "type": "Dessin Animé",
+    "genre": "Enfantin / Animation",
+    "image_url": "/img/posters/Franklin.png",
+    "platforms": [
+      "DVD"
+    ],
+    "id": 770,
+    "trailer_url": "",
+    "intrigue": "DVD d'épisodes de la série Franklin (1997).",
+    "annee": "1997",
+    "nicknames": [
+      "Franklin"
+    ],
+    "emplacement": "2-haut",
+    "dvd_look": "Tranche bleue, titre sur étiquette blanche"
+  },
+  {
+    "name": "Franklin fait du vélo",
+    "length": "",
+    "type": "Dessin Animé",
+    "genre": "Enfantin / Animation",
+    "image_url": "/img/posters/Franklin.png",
+    "platforms": [
+      "DVD"
+    ],
+    "id": 771,
+    "trailer_url": "",
+    "intrigue": "DVD d'épisodes de la série Franklin (1997).",
+    "annee": "1997",
+    "nicknames": [
+      "Franklin"
+    ],
+    "emplacement": "3-haut",
+    "dvd_look": "Tranche verte, titre sur étiquette blanche"
+  },
+  {
+    "name": "Franklin va à l'école",
+    "length": "",
+    "type": "Dessin Animé",
+    "genre": "Enfantin / Animation",
+    "image_url": "/img/posters/Franklin.png",
+    "platforms": [
+      "DVD"
+    ],
+    "id": 772,
+    "trailer_url": "",
+    "intrigue": "DVD d'épisodes de la série Franklin (1997).",
+    "annee": "1997",
+    "nicknames": [
+      "Franklin"
+    ],
+    "emplacement": "1-milieu",
+    "dvd_look": "Tranche orange, titre sur étiquette blanche"
   }
 ]
