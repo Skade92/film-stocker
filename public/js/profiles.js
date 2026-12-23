@@ -1,4 +1,4 @@
-// profiles.js — comptes sans mot de passe : épingles, étoiles, notes perso, surnoms perso
+// profiles.js — comptes sans mot de passe : épingles, étoiles, notes perso
 (() => {
   const NAMES = ['Clovis', 'Thais', 'Arthus', 'Isaure', 'Alix', 'Julie', 'Jean-Philippe'];
   const app = document.querySelector('script[data-token]'); // présent seulement dans l'app Mac
@@ -20,33 +20,47 @@
   }
   let known = {}; // derniers comptes reçus (noms choisis et photos)
   const label = id => (known[id] && known[id].display) || id;
+  const COLORS = ['#e2a53d', '#e0707e', '#6fb3d9', '#8fc47f', '#b296e0', '#e8905a', '#5ec4b0'];
   const avatar = id => known[id] && known[id].pfp ? `<img class="pfp" src="${escapeHtml(known[id].pfp)}" alt="">`
-    : `<span class="pfp">${escapeHtml((label(id) || '?').slice(0, 1).toUpperCase())}</span>`;
+    : `<span class="pfp" style="background:${COLORS[NAMES.indexOf(id)] || 'var(--line)'};color:#1a1510">${escapeHtml((label(id) || '?').slice(0, 1).toUpperCase())}</span>`;
   const load = async () => (known = (await call()).profiles);
   window.family = { load, label, avatar };
-  // Surnoms perso du compte choisi : la recherche (movies.js) les ajoute aux surnoms communs
-  window.myNicks = m => (known[me] && known[me].nicks && known[me].nicks[keyOf(m)]) || [];
-  const nicksChanged = () => document.dispatchEvent(new Event('nicks'));
   const stars = n => '★'.repeat(n) + '☆'.repeat(5 - n);
 
   document.head.insertAdjacentHTML('beforeend', `<style>
-    .pfp{display:inline-block;width:28px;height:28px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:6px;background:var(--line);text-align:center;line-height:28px;font-weight:700}
-    #account .who .pfp{display:block;width:48px;height:48px;line-height:48px;margin:0 auto 4px}
-    #account label{display:block;margin:10px 0}
-    .modal__mine .chip{margin:0 6px 6px 0}
-    .modal__mine .nick-add{display:flex;gap:8px;margin:4px 0}
-    .modal__mine .nick-add input{flex:1;min-width:0;padding:8px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;font:inherit}
-    .modal__mine .nick-saga label{display:flex;align-items:center;gap:8px;margin:6px 0}
-    .modal__mine .nick-saga input{width:auto;margin:0}
-    #account-btn{position:fixed;left:16px;bottom:16px;z-index:40;background:var(--bg-raised);box-shadow:0 4px 18px #000a}
-    #account{width:min(900px,94vw);max-height:86vh;background:var(--bg-raised);color:var(--text);border:1px solid var(--line);border-radius:14px;padding:20px}
-    #account .who{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
-    #account .on{border-color:var(--gold);color:var(--gold)}
-    .modal__mine{padding:0 32px 20px}
+    .pfp{display:inline-flex;align-items:center;justify-content:center;flex:none;width:28px;height:28px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:6px;font-weight:700}
+    #account-btn{position:fixed;left:16px;bottom:16px;z-index:40;background:var(--bg-raised);box-shadow:0 4px 18px #000a;padding:6px 16px 6px 8px}
+    #account-btn .pfp{margin:0}
+    #account{margin:auto;width:min(720px,94vw);max-height:88vh;box-sizing:border-box;background:var(--bg-raised);color:var(--text);border:1px solid var(--line);border-radius:20px;padding:24px}
+    #account::backdrop{background:rgba(5,4,6,.8)}
+    #account .head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+    #account h2{margin:0;font-family:var(--font-display)}
+    #account h4{margin:20px 0 10px}
+    #account .tabs{display:flex;gap:4px;padding:4px;background:var(--bg);border-radius:999px;margin-bottom:20px}
+    #account .tabs button{flex:1;padding:9px;border:0;border-radius:999px;background:none;color:var(--text-dim);font:inherit;cursor:pointer}
+    #account .tabs [aria-pressed=true]{background:var(--line);color:var(--text);font-weight:600}
+    #account .who{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px}
+    #account .tile{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 6px;background:none;border:1px solid transparent;border-radius:16px;color:var(--text);font:inherit;cursor:pointer;overflow-wrap:anywhere}
+    #account .tile:hover{background:var(--bg-card);border-color:var(--line)}
+    #account .tile .pfp{width:68px;height:68px;margin:0;font-size:28px}
+    #account .tile[aria-pressed=true]{background:var(--bg-card);border-color:var(--gold)}
+    #account .tile small{color:var(--gold);margin-top:-6px}
+    #account .foot{display:flex;justify-content:center;margin-top:18px}
+    #account .profile{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+    #account .profile .pfp{width:84px;height:84px;margin:0;font-size:34px}
+    #account .row{display:flex;gap:8px;margin-bottom:20px}
+    #account .row input{flex:1;min-width:0}
+    #account .switch{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:14px;color:var(--text);cursor:pointer}
+    #account .switch input{appearance:none;flex:none;width:44px;height:26px;padding:0;border-radius:999px;background:radial-gradient(circle at 13px 50%,#fff 9px,transparent 10px) var(--line);cursor:pointer}
+    #account .switch input:checked{background:radial-gradient(circle at 31px 50%,#fff 9px,transparent 10px) var(--gold-dim)}
+    .modal__mine{margin:0 32px 20px;padding:16px;background:var(--bg-card);border:1px solid var(--line);border-radius:14px}
     .modal.actor-view>.modal__mine,.modal.playing>.modal__mine{display:none}
-    .modal__mine .star{background:none;border:0;color:var(--gold);font-size:26px;cursor:pointer;padding:2px}
-    .modal__mine textarea{width:100%;box-sizing:border-box;margin:8px 0;padding:8px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;font:inherit}
-    @media (max-width:600px){.modal__mine{padding:0 20px 20px}}
+    .modal__mine .others{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+    .modal__mine .others span.chip{display:inline-flex;align-items:center;padding:4px 12px 4px 4px;border:1px solid var(--line);border-radius:999px;font-size:13px}
+    .modal__mine .mine-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+    .modal__mine .star{background:none;border:0;color:var(--gold);font-size:30px;line-height:1;cursor:pointer;padding:2px 3px}
+    .modal__mine textarea{box-sizing:border-box;margin:12px 0 8px}
+    @media (max-width:600px){.modal__mine{margin:0 20px 20px}}
   </style>`);
   document.body.insertAdjacentHTML('beforeend', `<button type="button" class="btn" id="account-btn">👤 ${me || 'Compte'}</button><dialog id="account"></dialog>`);
   const dialog = document.getElementById('account');
@@ -59,30 +73,37 @@
   }
 
   const button = () => { document.getElementById('account-btn').innerHTML = me ? avatar(me) + escapeHtml(label(me)) : '👤 Compte'; };
-  async function show(viewed) {
+  const head = title => `<div class="head"><h2>${title}</h2><button type="button" class="btn btn-sm" data-close aria-label="Fermer">✕</button></div>`;
+  const closable = () => { dialog.querySelector('[data-close]').onclick = () => dialog.close(); };
+
+  // Deux onglets : changer de compte, ou regarder les listes de quelqu'un
+  async function show(tab = 'who', viewed = me) {
     try { await load(); } catch (e) {} // hors ligne : noms d'origine
-    const who = (attr, list) => list.map(n => `<button type="button" class="btn${n === (attr === 'me' ? me : viewed) ? ' on' : ''}" data-${attr}="${n}">${n ? avatar(n) + escapeHtml(label(n)) : 'Sans compte'}</button>`).join('');
-    dialog.innerHTML = `<h2>Qui es-tu ?</h2><div class="who">${who('me', ['', ...NAMES])}</div>
-      ${me ? '<p><button type="button" class="btn" data-settings>⚙️ Réglages</button></p>' : ''}
-      <h3>Voir un compte</h3><div class="who">${who('see', NAMES)}</div>
-      <div id="account-view"></div><button type="button" class="btn" data-close>← Retour</button>`;
-    dialog.querySelectorAll('[data-me]').forEach(b => { b.onclick = () => choose(b.dataset.me); });
-    dialog.querySelectorAll('[data-see]').forEach(b => { b.onclick = () => show(b.dataset.see); });
-    dialog.querySelector('[data-close]').onclick = () => dialog.close();
+    const tile = (n, on) => `<button type="button" class="tile" data-name="${n}" aria-pressed="${on}">${n ? avatar(n) : '<span class="pfp" style="border:2px dashed var(--line)">?</span>'}<span>${n ? escapeHtml(label(n)) : 'Sans compte'}</span>${n && n === me ? '<small>toi</small>' : ''}</button>`;
+    const tabButton = (id, text) => `<button type="button" data-tab="${id}" aria-pressed="${tab === id}">${text}</button>`;
+    dialog.innerHTML = head('Comptes') + `<div class="tabs">${tabButton('who', 'Qui es-tu ?')}${tabButton('lists', 'Listes de la famille')}</div>` +
+      (tab === 'who'
+        ? `<div class="who">${[...NAMES, ''].map(n => tile(n, n === me)).join('')}</div>${me ? '<div class="foot"><button type="button" class="btn" data-settings>⚙️ Mes réglages</button></div>' : ''}`
+        : `<div class="who">${NAMES.map(n => tile(n, n === viewed)).join('')}</div><div id="account-view"></div>`);
+    closable();
+    dialog.querySelectorAll('[data-tab]').forEach(b => { b.onclick = () => show(b.dataset.tab); });
+    dialog.querySelectorAll('[data-name]').forEach(b => {
+      b.onclick = () => tab === 'who' ? choose(b.dataset.name) : show('lists', b.dataset.name);
+    });
     const gear = dialog.querySelector('[data-settings]');
     if (gear) gear.onclick = settingsView;
     if (!dialog.open) dialog.showModal();
-    if (!viewed) return;
+    if (tab !== 'lists' || !viewed) return;
     const view = dialog.querySelector('#account-view');
     view.textContent = 'Chargement…';
     try {
       const p = (await call()).profiles[viewed];
       const films = keys => keys.map(k => ALL_MOVIES.find(m => keyOf(m) === k)).filter(Boolean);
-      const section = (title, list, extra) => `<h4>${title} (${list.length})</h4><div class="movie-grid">${list.map(m => `<div>${movieCardHtml(m)}<small>${extra ? escapeHtml(extra(m)) : ''}</small></div>`).join('')}</div>`;
+      const section = (title, list, extra) => list.length ? `<h4>${title} (${list.length})</h4><div class="movie-grid">${list.map(m => `<div>${movieCardHtml(m)}<small>${extra ? escapeHtml(extra(m)) : ''}</small></div>`).join('')}</div>` : '';
       view.innerHTML = section('📌 À voir', films(p.pins)) +
         section('⭐ Notés', films(Object.keys(p.ratings)).sort((a, b) => p.ratings[keyOf(b)] - p.ratings[keyOf(a)]), m => stars(p.ratings[keyOf(m)])) +
-        (Object.keys(p.notes).length ? section('📝 Notes perso', films(Object.keys(p.notes)), m => p.notes[keyOf(m)]) : '') +
-        '';
+        section('📝 Notes perso', films(Object.keys(p.notes)), m => p.notes[keyOf(m)]) ||
+        `<p>Rien à voir chez ${escapeHtml(label(viewed))} pour le moment.</p>`;
       view.querySelectorAll('.movie-card').forEach(c => { c.onclick = () => { dialog.close(); openMovieModal(Number(c.dataset.id), null, { ids: [] }); }; });
     } catch (e) { view.textContent = e.message; }
   }
@@ -97,16 +118,18 @@
   function settingsView() {
     const p = known[me];
     if (!p) { alert('Réglages indisponibles pour le moment.'); return; }
-    const check = (key, text, on) => `<label><input type="checkbox" data-k="${key}"${on ? ' checked' : ''}> ${text}</label>`;
-    dialog.innerHTML = `<h2>⚙️ Réglages</h2><p>${avatar(me)}${escapeHtml(label(me))}</p>
-      <label>Nom affiché <input id="set-name" maxlength="20" value="${escapeHtml(p.display || me).replace(/"/g, '&quot;')}"></label>
-      <button type="button" class="btn" id="set-name-ok">Changer le nom</button>
-      <label>Photo de profil <input type="file" id="set-pfp" accept="image/*"></label>
-      <button type="button" class="btn" id="set-pfp-off">Retirer la photo</button>
-      ${check('shareRatings', 'Les autres peuvent voir mes notes en étoiles', p.shareRatings !== false)}
-      ${check('sharePins', 'Les autres peuvent voir mes épingles', p.sharePins !== false)}
-      ${check('share', 'Les autres peuvent voir mes notes perso', p.share)}
+    const check = (key, text, on) => `<label class="switch"><span>${text}</span><input type="checkbox" data-k="${key}"${on ? ' checked' : ''}></label>`;
+    dialog.innerHTML = head('Mes réglages') + `<div class="profile">${avatar(me)}
+        <button type="button" class="btn btn-sm" id="set-pfp-pick">Choisir une photo</button>
+        ${p.pfp ? '<button type="button" class="btn btn-sm" id="set-pfp-off">Retirer la photo</button>' : ''}
+        <input type="file" id="set-pfp" accept="image/*" hidden></div>
+      <label for="set-name">Nom affiché</label>
+      <div class="row"><input id="set-name" maxlength="20" value="${escapeHtml(p.display || me).replace(/"/g, '&quot;')}"><button type="button" class="btn" id="set-name-ok">Changer</button></div>
+      ${check('shareRatings', 'Les autres voient mes étoiles', p.shareRatings !== false)}
+      ${check('sharePins', 'Les autres voient mes épingles', p.sharePins !== false)}
+      ${check('share', 'Les autres voient mes notes perso', p.share)}
       <p role="status"></p><button type="button" class="btn" data-back>← Retour</button>`;
+    closable();
     const save = async change => {
       const status = dialog.querySelector('[role=status]');
       try { await call(change); await load(); button(); settingsView(); dialog.querySelector('[role=status]').textContent = 'Enregistré.'; }
@@ -114,15 +137,17 @@
     };
     dialog.querySelectorAll('[data-k]').forEach(c => { c.onchange = () => save({ [c.dataset.k]: c.checked }); });
     dialog.querySelector('#set-name-ok').onclick = () => save({ display: dialog.querySelector('#set-name').value });
-    dialog.querySelector('#set-pfp-off').onclick = () => save({ pfp: '' });
+    const off = dialog.querySelector('#set-pfp-off');
+    if (off) off.onclick = () => save({ pfp: '' });
+    dialog.querySelector('#set-pfp-pick').onclick = () => dialog.querySelector('#set-pfp').click();
     dialog.querySelector('#set-pfp').onchange = async e => {
       try { await save({ pfp: await shrink(e.target.files[0]) }); }
       catch (err) { dialog.querySelector('[role=status]').textContent = 'Image illisible, essaie un JPG ou un PNG.'; }
     };
-    dialog.querySelector('[data-back]').onclick = () => show(me);
+    dialog.querySelector('[data-back]').onclick = () => show();
   }
-  document.getElementById('account-btn').onclick = () => show(me);
-  if (me) load().then(() => { button(); nicksChanged(); }).catch(() => {});
+  document.getElementById('account-btn').onclick = () => show();
+  if (me) load().then(button).catch(() => {});
 
   async function mount(movie) {
     const film = keyOf(movie);
@@ -135,15 +160,15 @@
     let profiles;
     try { profiles = await load(); } catch (e) { box.textContent = e.message; return; }
     const others = NAMES.filter(n => n !== me && profiles[n].ratings[film])
-      .map(n => `${label(n)} ${stars(profiles[n].ratings[film])}`).join(' · ');
+      .map(n => `<span class="chip">${avatar(n)}${escapeHtml(label(n))}&nbsp;${stars(profiles[n].ratings[film])}</span>`).join('');
     const mine = me ? profiles[me] : null;
     let pinned = mine && mine.pins.includes(film);
     let rating = (mine && mine.ratings[film]) || 0;
-    box.innerHTML = (others ? `<p>${escapeHtml(others)}</p>` : '') + (!me ? '<p>Choisis un compte (👤) pour épingler et noter ce film.</p>' :
-      `<p class="modal__section-title">Mon avis (${escapeHtml(label(me))})</p><button type="button" class="btn pin"></button>
-       <span>${[1, 2, 3, 4, 5].map(n => `<button type="button" class="star" data-n="${n}" aria-label="${n} sur 5"></button>`).join('')}</span>
+    box.innerHTML = (others ? `<div class="others">${others}</div>` : '') + (!me ? '<p>Choisis un compte (👤) pour épingler et noter ce film.</p>' :
+      `<p class="modal__section-title">Mon avis (${escapeHtml(label(me))})</p>
+       <div class="mine-row"><span>${[1, 2, 3, 4, 5].map(n => `<button type="button" class="star" data-n="${n}" aria-label="${n} sur 5"></button>`).join('')}</span><button type="button" class="btn btn-sm pin"></button></div>
        <textarea rows="2" maxlength="1000" spellcheck="true" lang="fr" placeholder="Note perso (masquée aux autres sauf si tu la partages)">${escapeHtml(mine.notes[film] || '')}</textarea>
-       <button type="button" class="btn save">Enregistrer ma note</button> <span role="status"></span>`);
+       <button type="button" class="btn btn-sm save">Enregistrer ma note</button> <span role="status"></span>`);
     if (!me) return;
     const paint = () => {
       box.querySelector('.pin').textContent = pinned ? '📌 Épinglé (retirer)' : '📌 À voir';
@@ -158,74 +183,6 @@
       s.onclick = () => { const n = Number(s.dataset.n) === rating ? 0 : Number(s.dataset.n); save({ rating: n }, () => { rating = n; }); };
     });
     box.querySelector('.save').onclick = () => save({ note: box.querySelector('textarea').value }, () => {});
-    paint();
-    mountNicks(box, movie);
-  }
-
-  // « Mes surnoms » : ajout et suppression, avec proposition pour le reste de la saga
-  function mountNicks(box, movie) {
-    const zone = document.createElement('div');
-    zone.innerHTML = `<p class="modal__section-title">Mes surnoms (visibles par moi seulement)</p><div class="nick-list"></div>
-      <form class="nick-add"><input maxlength="40" placeholder="Un surnom pour le retrouver" aria-label="Nouveau surnom"><button class="btn">Ajouter</button></form>
-      <div class="nick-saga"></div><p class="nick-status" role="status"></p>`;
-    box.appendChild(zone);
-    const $ = s => zone.querySelector(s);
-    const status = t => { $('.nick-status').textContent = t; };
-    const has = (list, nick) => list.some(n => normalizeTitle(n) === normalizeTitle(nick));
-
-    const paint = () => {
-      $('.nick-list').replaceChildren(...myNicks(movie).map(nick => {
-        const chip = document.createElement('button');
-        chip.type = 'button';
-        chip.className = 'btn chip';
-        chip.textContent = nick + ' ✕';
-        chip.setAttribute('aria-label', 'Supprimer le surnom ' + nick);
-        chip.onclick = () => ask(nick, true);
-        return chip;
-      }));
-    };
-    const save = async (films, nick, remove) => {
-      status('Enregistrement…');
-      try {
-        await call({ films: films.map(keyOf), nick, remove });
-        await load();
-        $('.nick-saga').innerHTML = '';
-        $('input').value = '';
-        paint();
-        nicksChanged();
-        status(`« ${nick} » ${remove ? 'retiré' : 'ajouté'}${films.length > 1 ? ` (${films.length} films)` : ''}.`);
-      } catch (e) { status(e.message); }
-    };
-    function ask(nick, remove) {
-      // ajout : les films qui n'ont pas ce surnom ; suppression : ceux où je l'ai mis
-      const concerned = m => remove ? has(myNicks(m), nick) : !has([...(m.nicknames || []), ...myNicks(m)], nick);
-      const here = concerned(movie) ? [movie] : [];
-      const others = getRelatedMovies(movie).filter(m => m.id > 0 && concerned(m));
-      $('.nick-saga').innerHTML = '';
-      status('');
-      if (!others.length) {
-        if (here.length) save(here, nick, remove);
-        else status('Ce film a déjà ce surnom.');
-        return;
-      }
-      $('.nick-saga').innerHTML = `<p>${remove ? 'Retirer' : 'Ajouter'} « ${escapeHtml(nick)} » ${remove ? 'de' : 'à'} ces films de la saga aussi ?</p>
-        ${others.map(m => `<label><input type="checkbox" value="${m.id}" checked> ${escapeHtml(m.name)}</label>`).join('')}
-        <button type="button" class="btn btn-gold" data-a="yes">Valider avec les films cochés</button>
-        ${here.length ? '<button type="button" class="btn" data-a="one">Seulement ce film</button>' : ''}
-        <button type="button" class="btn" data-a="back">Annuler</button>`;
-      const on = (a, fn) => { const b = $(`[data-a="${a}"]`); if (b) b.onclick = fn; };
-      on('yes', () => {
-        const films = [...here, ...others.filter(m => $(`.nick-saga input[value="${m.id}"]`).checked)];
-        if (films.length) save(films, nick, remove); else status('Aucun film coché.');
-      });
-      on('one', () => save(here, nick, remove));
-      on('back', () => { $('.nick-saga').innerHTML = ''; });
-    }
-    $('form').onsubmit = e => {
-      e.preventDefault();
-      const nick = $('input').value.trim();
-      if (normalizeTitle(nick)) ask(nick, false); else status('Écris un surnom avec des lettres ou des chiffres.');
-    };
     paint();
   }
 

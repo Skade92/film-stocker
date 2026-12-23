@@ -36,18 +36,11 @@ Il existe aussi en app Mac, qui ajoute la gestion de la collection (voir « L'ap
 
 ## Surnoms
 
-La recherche trouve aussi les films par leurs surnoms (« batman » → *The Dark Knight*). Il y en a deux sortes :
-
-| | Communs | Personnels |
-|---|---|---|
-| Pour qui | tout le monde | seulement le compte qui les a ajoutés |
-| Où les gérer | app Mac : fiche → « ✎ Modifier » (ou à l'ajout d'un film) | site ou app : fiche → « Mes surnoms », avec un compte choisi |
-| Enregistrés dans | `movies.json` (champ `nicknames`) | le compte, sur Netlify |
-| Visibles pour les autres après | un Push | jamais (visibles immédiatement pour soi) |
-
-Les surnoms communs ne s'affichent pas sur le site. Quand un film fait partie d'une saga, l'ajout **et**
-la suppression d'un surnom proposent de faire pareil sur les autres films de la saga, au choix.
-Un compte ne peut pas retirer un surnom commun.
+La recherche trouve aussi les films par leurs surnoms (« batman » → *The Dark Knight*). Ils sont communs à
+tout le monde, ne s'affichent pas sur le site et se gèrent **seulement dans l'app Mac** : fiche →
+« ✎ Modifier » (ou à l'ajout d'un film). Ils sont enregistrés dans `movies.json` (champ `nicknames`) et
+sont en ligne après un Push. Pour un film de saga, l'ajout **et** la suppression d'un surnom proposent de
+faire pareil sur les autres films de la saga, au choix.
 
 ## L'app Mac
 
@@ -76,7 +69,7 @@ film-stocker/
     js/movies.js               → chargement, recherche, filtres, fiche, acteurs
     js/sagas.js                → liste des sagas, numéros, films manquants
     js/comments.js             → commentaires et correcteur d'orthographe
-    js/profiles.js             → comptes : épingles, étoiles, notes, surnoms perso, réglages
+    js/profiles.js             → comptes : épingles, étoiles, notes, réglages
     js/nav.js                  → la barre du haut
     data/movies.json           → LES DONNÉES : un objet par film possédé
     data/manquants.json        → fiches des films de saga non possédés (clé « Saga|numéro »)
@@ -189,7 +182,7 @@ Il n'est pas destiné aux amis ni à des personnes extérieures : ne partagez pa
 
 ## Panneau admin (app Mac uniquement)
 
-Bouton « 🛠 Admin » : activité récente (commentaires, épingles, notes, surnoms), tri par type et par personne, suppression d'un
+Bouton « 🛠 Admin » : activité récente (commentaires, épingles, notes), tri par type et par personne, suppression d'un
 commentaire ou de tous ceux d'une IP, bannissement et débannissement, fermeture des nouveaux commentaires,
 surnoms pour les IP (onglet « IP et bannis ») et « Historique » : annuler une suppression ou un bannissement, ou l'effacer
 définitivement.
@@ -198,13 +191,18 @@ Les adresses IP des auteurs sont enregistrées et visibles seulement dans ce pan
 
 ## Comptes
 
-Bouton « 👤 Compte » en bas à gauche : Clovis, Thais, Arthus, Isaure, Alix, Julie, Jean-Philippe, sans mot de passe.
+Bouton « 👤 Compte » en bas à gauche, avec deux onglets (« Qui es-tu ? » et « Listes de la famille ») : Clovis, Thais, Arthus, Isaure, Alix, Julie, Jean-Philippe, sans mot de passe.
 Le choix est retenu sur l'appareil. Avec un compte : épingler (« À voir »), noter sur 5, écrire des notes perso et signer
-les commentaires (sans compte : « Anonyme »), ajouter des surnoms perso (voir « Surnoms »). On peut voir les épingles et les étoiles des autres ; les notes perso
+les commentaires (sans compte : « Anonyme »). On peut voir les épingles et les étoiles des autres ; les notes perso
 seulement si la personne l'autorise. « ⚙️ Réglages » : nom affiché, photo de profil, et qui peut voir tes étoiles, tes épingles et tes notes perso
 (enregistré dans le compte). Sans mot de passe, n'importe qui peut choisir n'importe quel compte : ce n'est pas
 un vrai secret. Données sur Netlify (`netlify/functions/profils.mjs`) ; la liste des prénoms est dans ce fichier
 et dans `public/js/profiles.js`.
+
+## Crédits Netlify
+
+Chaque mise en ligne (Push) coûte des crédits : grouper les changements en un seul Push. Les comptes, les
+commentaires et le panneau Admin ne demandent aucun Push et consomment très peu.
 
 ## Commentaires
 
@@ -266,7 +264,7 @@ dans l'adresse : `git remote set-url origin https://NOM_DU_COMPTE@github.com/NOM
 
 ## Bon à savoir
 
-- **Cache des visiteurs** : `index.html` charge les fichiers avec un numéro (`movies.js?v=11`…). Quand tu
+- **Cache des visiteurs** : `index.html` charge les fichiers avec un numéro (`movies.js?v=12`…). Quand tu
   modifies `style.css` ou un fichier de `js/`, augmente son numéro dans `index.html`.
 - **Noms d'affiches** : Netlify distingue les majuscules, pas ton Mac. Le nom du fichier dans
   `public/img/posters/` doit être exactement celui écrit dans `image_url` (majuscules et accents compris),

@@ -65,10 +65,10 @@
   <footer class="footer">CinéClub — collection privée, entre nous.</footer>
 
   <script src="/js/nav.js"></script>
-  <script src="/js/movies.js?v=11"></script>
+  <script src="/js/movies.js?v=12"></script>
   <script src="/js/sagas.js?v=3"></script>
   <script src="/js/comments.js?v=3"></script>
-  <script src="/js/profiles.js?v=3"></script>
+  <script src="/js/profiles.js?v=4"></script>
   <script>
     const grid = document.getElementById('movie-grid');
     const searchInput = document.getElementById('search-input');
@@ -148,9 +148,6 @@
       // « Nouveau filtre » rouvre la fenêtre avec les cases encore cochées
       openMovieModal(ids[0], byId('random-btn'), { ids, onNewFilter: () => surprise.showModal() });
     });
-
-    // les surnoms perso arrivent après la page : on refait la recherche en cours
-    document.addEventListener('nicks', () => { if (durationFilter && searchInput.value.trim()) applyFilters(); });
 
     document.addEventListener('DOMContentLoaded', async () => {
       await loadAllMovies();
