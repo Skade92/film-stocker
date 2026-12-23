@@ -51,6 +51,8 @@ Elle affiche le site depuis le dossier `film-stocker` du Mac, avec en plus :
   Si le film est déjà là, seule la nouvelle plateforme est ajoutée.
 - **✎ Modifier** (sur une fiche) : titre, durée, type, catégories, bande-annonce, synopsis, plateformes, surnoms communs, allure du boîtier.
   L'affiche se change aussi là : une affiche TMDB ou une image JPG/PNG du Mac (5 Mo maximum).
+  Le nom de l'image proposé est celui du film ; on peut le changer avant de l'ajouter, ou renommer l'image
+  actuelle. Les accents et espaces deviennent `_`. L'ancienne image est supprimée au Push.
 - **Push** : montre d'abord les films ajoutés, modifiés ou supprimés (avec ce qui manque sur les fiches),
   permet de les voir, puis envoie sur GitHub après confirmation. Avant l'envoi, « ⇆ Voir avant / après »
   compare une fiche avec la version en ligne, et « Revenir comme avant », « Annuler l'ajout » ou
@@ -237,7 +239,7 @@ Le petit serveur `python3 -m http.server` n'exécute pas cette fonction.
 ## Appliquer une mise à jour
 
 Chaque mise à jour est livrée avec un zip (`cineclub-maj-N.zip`, dans Téléchargements, où `N` augmente à chaque livraison) et cette commande.
-Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `3`) :
+Ferme l'app CinéClub avant de la lancer (la dernière livrée est la `4`) :
 
 ```bash
 cd ~/Desktop/Perso/film-stocker && unzip -o ~/Downloads/cineclub-maj-N.zip && bash maj.sh
