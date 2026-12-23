@@ -46,7 +46,7 @@ faire pareil sur les autres films de la saga, au choix.
 
 Elle affiche le site depuis le dossier `film-stocker` du Mac, avec en plus :
 
-- **+ Ajouter un film** : recherche sur TMDB ; titre anglais, durée, type, catégories, synopsis, cast,
+- **+ Ajouter un film** : recherche sur TMDB, avec des propositions pendant la frappe ; titre anglais, durée, type, catégories, synopsis, cast,
   affiche et bande-annonce sont remplis tout seuls. On corrige si besoin, on coche où est le film, puis on ajoute.
   Si le film est déjà là, seule la nouvelle plateforme est ajoutée.
 - **✎ Modifier** (sur une fiche) : titre, durée, type, catégories, bande-annonce, synopsis, plateformes, surnoms communs, allure du boîtier.
