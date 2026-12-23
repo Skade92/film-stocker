@@ -51,7 +51,11 @@ Elle affiche le site depuis le dossier `film-stocker` du Mac, avec en plus :
   Si le film est déjà là, seule la nouvelle plateforme est ajoutée.
 - **✎ Modifier** (sur une fiche) : titre, durée, type, catégories, bande-annonce, synopsis, plateformes, surnoms communs, allure du boîtier.
 - **Push** : montre d'abord les films ajoutés, modifiés ou supprimés (avec ce qui manque sur les fiches),
-  permet de les voir, puis envoie sur GitHub après confirmation.
+  permet de les voir, puis envoie sur GitHub après confirmation. Avant l'envoi, « ⇆ Voir avant / après »
+  compare une fiche avec la version en ligne, et « Revenir comme avant », « Annuler l'ajout » ou
+  « Restaurer » défont le changement.
+- **Confirmations** : l'app demande « Annuler / Oui » avant d'ajouter, modifier, revenir en arrière, et pour
+  les actions du Ménage et de l'Admin. La liste se met à jour sans recharger la page.
 - **🧹 Ménage** (app seulement) : affiches douteuses (image différente de celles de TMDB, ou deux fiches sur le
   même film TMDB), fiches sans bande-annonce et DVD sans description de boîtier, avec correction sur place.
   Cliquer sur une affiche ou un titre ouvre la fiche ; « ← Retour au ménage » ramène à la liste.
@@ -62,6 +66,7 @@ Les ajouts et modifications écrivent dans `public/data/movies.json` et `public/
 en ligne qu'après un **Push**. La clé TMDB, l'adresse du site et le compte choisi sont gardés dans
 `~/.cineclub.json`, hors du dépôt. Pour (re)construire l'app : `bash app/installer.command`
 (elle arrive dans `~/Applications`). Le dossier `app/` reste sur le Mac, il n'est pas dans Git.
+L'app installée lit `app/app.py` et `app/add.js` dans ce dossier : la rouvrir suffit à prendre leurs changements.
 
 ## Structure du projet
 
